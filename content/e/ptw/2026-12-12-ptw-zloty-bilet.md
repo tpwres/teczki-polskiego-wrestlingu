@@ -1,7 +1,8 @@
 +++
-title = "PTW: Wszystko Albo Nic"
+title = "PTW: Złoty Bilet"
 template = "event_page.html"
 authors = ["M3n747"]
+aliases = ["/e/ptw/2026-12-12-ptw-wszystko-albo-nic"]
 [taxonomies]
 chronology = ["ptw"]
 venue = ["szafirowy-dwor"]
@@ -12,7 +13,7 @@ has_video = false
 [extra.gallery]
 +++
 
-"Wszystko Albo Nic" (_All Or Nothing_) is an upcoming show by [Prime Time Wrestling](@/o/ptw.md).
+"Złoty Bilet" (_The Golden Ticket_) is an upcoming show by [Prime Time Wrestling](@/o/ptw.md). Initially it was announced under the name "Wszystko Albo Nic" (_All Or Nothing_).
 
 ## Build-up
 
@@ -26,4 +27,4 @@ has_video = false
 
 ## References
 
-* [Event at the ticketing website](https://stage24.pl/wydarzenia/ptwwszystkoalbonic-9763)
+* TBD
