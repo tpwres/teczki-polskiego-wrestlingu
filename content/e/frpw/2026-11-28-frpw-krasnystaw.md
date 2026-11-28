@@ -13,7 +13,7 @@ has_video = false
 [extra.gallery]
 +++
 
-The fourth show in the "Wrestling w Twoim Mieście" (_Wrestling in Your City_) series will be held in the local {{ map_pin(v="Miejski Ośrodek Sportu i Rekreacji w Krasnymstawie") }}Municipal Sports and Recreation Center in Krasnystaw. It will be the first wrestling show in Krasnystaw.
+The fourth show in the "Wrestling w Twoim Mieście" (_Wrestling in Your City_) series was held in the local {{ map_pin(v="Miejski Ośrodek Sportu i Rekreacji w Krasnymstawie") }}Municipal Sports and Recreation Center in Krasnystaw. It was the first wrestling show in Krasnystaw.
 
 ## Build-up
 
@@ -25,34 +25,29 @@ The fourth show in the "Wrestling w Twoim Mieście" (_Wrestling in Your City_) s
 * On 17.11.2026 FRPW announced [Goblin](@/w/goblin.md) vs [Jakub](@/w/jakub.md) in the first in a series of qualifying matches for the FRPW Championship tournament, to be held at [Najlepsi Z Najlepszych](@/e/frpw/2027-01-24-frpw-najlepsi-z-najlepszych.md).
 * On 24.11.2026 came the announcement of [Antoni Ocean](@/w/antoni-ocean.md) vs [Markus Paskal](@/w/markus-paskal.md).
 
-## Predicted card
+## Card
 
-{% card(predicted=true) %}
-- - '[Robert Star](@/w/robert-star.md)'
-  - '???'
-  - nc: upcoming
-- - '[Filip Fux](@/w/filip-fux.md)'
-  - '[Oskar Alexander](@/w/oskar-alexander.md)'
-  - nc: upcoming
-- - '[Max Speed](@/w/max-speed.md)'
-  - '[Jacob Crane](@/w/jacob-crane.md)'
-  - nc: upcoming
+{% card() %}
+- - '[Oskar Alexander](@/w/oskar-alexander.md)'
+  - '[Filip Fux](@/w/filip-fux.md)'
 - - 'PSY.CHO: [Tomczak](@/w/tomczak.md) & [Stowarzysz](@/w/stowarzysz.md)'
   - 'Bracia Puro: [Bartosz Plata](@/w/plata.md) & [adept Sawo](@/w/sawo.md)'
   - s: Tag Team Match
-    nc: upcoming
+- - '[Antoni Ocean](@/w/antoni-ocean.md)'
+  - '[Markus Paskal](@/w/markus-paskal.md)'
+- - '[Antoni Ocean](@/w/antoni-ocean.md) & [Max Speed](@/w/max-speed.md)'
+  - '[Markus Paskal](@/w/markus-paskal.md) & [Oskar Haller](@/w/oskar-haller.md)'
+  - s: Tag Team Match
 - - '[Kalyana](@/w/kalyana.md)'
   - '[Gloria](@/w/gloria-g-szek.md)'
   - c: 'wXw Academy Championship'
     s: '#1 Contendership Match'
-    nc: upcoming
-- - '[Goblin](@/w/goblin.md)'
-  - '[Jakub](@/w/jakub.md)'
+- - '[Jakub](@/w/jakub.md)'
+  - '[Goblin](@/w/goblin.md)'
   - s: Najlepsi Z Najlepszych Qualifying Match
-    nc: upcoming
-- - '[Antoni Ocean](@/w/antoni-ocean.md)'
-  - '[Markus Paskal](@/w/markus-paskal.md)'
-  - nc: upcoming
+- credits:
+    Host, Ring Announcer: '[Istociarz](@/w/istociarz.md)'
+    Referees: '[Sędzia Seweryn](@/w/sedzia-seweryn.md)'
 {% end %}
 
 ### Highlights
