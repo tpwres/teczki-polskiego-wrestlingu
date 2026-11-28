@@ -1,1 +1,17 @@
-002 = { path = "plus-i-minus-nawzajem-sie-znosza-wiec-na-tym-zdjeciu-nikogo-nie-ma.webp", caption = 'Image announding jedne typy vs drugie typy.', source = "Official PpW Facebook" }
+[02]
+path = "plus-i-minus-nawzajem-sie-znosza-wiec-na-tym-zdjeciu-nikogo-nie-ma.webp"
+caption = """\
+    Image announding
+    [Robert Star](@/w/robert-star.md), 
+    [Filip Fux](@/w/filip-fux.md), 
+    [Vic Golden](@/w/vic-golden.md),
+    [Oskar Alexander](@/w/oskar-alexander.md) & 
+    [Isnorr](@/w/isnorr.md)
+    vs
+    [Kondzio the Cannonball](@/w/kondzio-the-cannonball.md),
+    [Boro](@/w/boro.md),
+    [Mutant](@/w/mutant.md),
+    [Biesiad Strong](@/w/biesiad.md) & 
+    [Johnny Blade](@/w/johnny-blade.md)
+    """
+source = "Official PpW Facebook"
