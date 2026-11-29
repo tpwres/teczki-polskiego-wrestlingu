@@ -78,7 +78,7 @@ Starting with 2024, Vincent made a few appearances abroad. Most notably, he work
 ## Championships and accomplishments
 
 * [Prime Time Wrestling](@/o/ptw.md):
-  - [PTW Championship](@/c/ptw-championship.md) (1 time)
+  - [PTW Championship](@/c/ptw-championship.md) (1 time; current)
   - [PTW Tag Team Championship](@/c/ptw-tag-team-championship.md) (1 time, with [Alex Brave](@/w/alex-brave.md))
   - [Gold Rush Rumble](@/a/ptw-gold-rush-rumble.md) (2026)
   - [PTW World Cup](@/e/ptw/2026-02-21-ptw-world-cup.md) (2025) 
