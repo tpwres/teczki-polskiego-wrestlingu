@@ -5,6 +5,8 @@ authors = ["Krzysztof Zych", "Sewi The Referee"]
 [extra]
 toclevel = 3
 orgs = ["ddw", "kpw"]
+[extra.gallery]
+1 = { path = "kawaleria.jpg", caption = "Kawaleria at [KPW Arena 1](@/e/kpw/2016-02-27-kpw-arena-1.md), left to right: [Luxus](@/w/luxus.md), [Piękny Kawaler](@/w/piekny-kawaler.md) and [Greg](@/w/greg.md).", source = "kawalerwrestling @ Facebook" }
 +++
 
 Kawaleria (_The Cavalry_) was a professional wrestling stable, active in [Do Or Die Wrestling](@/o/ddw.md) and later [Kombat Pro Wrestling](@/o/kpw.md), between 2015 and 2019. The group distinguished itself by their signature facepaint, using the same entrance music as Piękny Kawaler, and dressing in black. The group's members held all of KPW's championship titles between them at various points in the federation's history.
