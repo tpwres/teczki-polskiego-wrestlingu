@@ -1,9 +1,65 @@
-01 = { path = "frpw-krasnystaw-plakat.webp", caption = "Official poster featuring [Emil Völler](@/w/emil-voeller.md) vs adeptka Yana (left) and [Max Speed](@/w/max-speed.md) (right).", source = "Heelturn.pl" }
-02 = { path = "robert-star.webp", caption = "Image announcing [Robert Star](@/w/robert-star.md).", source = "Official FRPW Facebook" }
-03 = { path = "filixander.webp", caption = "Image announcing [Filip Fux](@/w/filip-fux.md) vs [Oskar Alexander](@/w/oskar-alexander.md).", source = "Official FRPW Facebook" }
-04 = { path = "szybki-kran.webp", caption = "Image announcing [Max Speed](@/w/max-speed.md) vs [Jacob Crane](@/w/jacob-crane.md).", source = "Official FRPW Facebook" }
-05 = { path = "psycho-puro.webp", caption = "Image announcing Stowarzysz & [Tomczak](@/w/tomczak.md) vs [Bartosz Plata](@/w/plata.md) & [adept Sawo](@/w/sawo.md).", source = "Official FRPW Facebook" }
-06 = { path = "kalyana-vs-gloria.webp", caption = "Image announcing [Kalyana](@/w/kalyana.md) vs [Gloria](@/w/gloria-g-szek.md).", source = "Official FRPW Facebook" }
-07 = { path = "najgoblinsi-z-najlissich.webp", caption = "Image announcing [Goblin](@/w/goblin.md) vs [Jakub](@/w/jakub.md).", source = "Official FRPW Facebook" }
-08 = { path = "antoni-vs-markus.webp", caption = "Image announcing [Antoni Ocean](@/w/antoni-ocean.md) vs [Markus Paskal](@/w/markus-paskal.md).", source = "Official FRPW Facebook" }
-09 = { path = "sala.webp", caption = "View of the venue during the break.", source = "Krzysztof Zych" }
+0001 = { path = "frpw-krasnystaw-plakat.webp", caption = "Official poster featuring [Emil Völler](@/w/emil-voeller.md) vs [Kalyana](@/w/kalyana.md) (left) and [Max Speed](@/w/max-speed.md) (right).", source = "Heelturn.pl" }
+0002 = { path = "robert-star.webp", caption = "Image announcing [Robert Star](@/w/robert-star.md).", source = "Official FRPW Facebook" }
+0003 = { path = "filixander.webp", caption = "Image announcing [Filip Fux](@/w/filip-fux.md) vs [Oskar Alexander](@/w/oskar-alexander.md).", source = "Official FRPW Facebook" }
+0004 = { path = "szybki-kran.webp", caption = "Image announcing [Max Speed](@/w/max-speed.md) vs [Jacob Crane](@/w/jacob-crane.md).", source = "Official FRPW Facebook" }
+0005 = { path = "psycho-puro.webp", caption = "Image announcing Stowarzysz & [Tomczak](@/w/tomczak.md) vs [Bartosz Plata](@/w/plata.md) & [adept Sawo](@/w/sawo.md).", source = "Official FRPW Facebook" }
+0006 = { path = "kalyana-vs-gloria.webp", caption = "Image announcing [Kalyana](@/w/kalyana.md) vs [Gloria](@/w/gloria-g-szek.md).", source = "Official FRPW Facebook" }
+0007 = { path = "najgoblinsi-z-najlissich.webp", caption = "Image announcing [Goblin](@/w/goblin.md) vs [Jakub](@/w/jakub.md).", source = "Official FRPW Facebook" }
+0008 = { path = "antoni-vs-markus.webp", caption = "Image announcing [Antoni Ocean](@/w/antoni-ocean.md) vs [Markus Paskal](@/w/markus-paskal.md).", source = "Official FRPW Facebook" }
+0009 = { path = "sala.webp", caption = "View of the venue during the break.", source = "Krzysztof Zych" }
+[0101]
+path = "fuxtoss.webp"
+caption = "[Filip Fux](@/w/filip-fux.md) tosses away [Oskar Alexander](@/w/oskar-alexander.md)"
+source = "Krzysztof Zych"
+[0102]
+path = "fuxpins.webp"
+caption = "Filip Fux pins Oskar Alexander, [Sędzia Seweryn](@/w/sedzia-seweryn.md) counts."
+source = "Krzysztof Zych"
+[0103]
+path = "oskarflies.webp"
+caption = "[Oskar Alexander](@/w/oskar-alexander.md) mid-flight"
+source = "Krzysztof Zych"
+[0201]
+path = "platawhackers.webp"
+caption = "Puro Brothers' hype/entrance."
+source = "Krzysztof Zych"
+[0202]
+path = "psychole.webp"
+caption = "PSY.CHO: [TOMCZAK](@/w/tomczak.md), [Monster High Suzie](@/w/monster-high-suzie.md) and [Stowarzysz](@/w/stowarzysz.md)"
+source = "Krzysztof Zych"
+[0203]
+path = "shin-clothesline.webp"
+caption = "TOMCZAK clotheslines while [Stowarzysz](@/w/stowarzysz.md) kicks Sawo in the shin."
+source = "Krzysztof Zych"
+[0204]
+path = "psychocorner.webp"
+caption = "Sawo in the opposing team's corner, being mauled by [TOMCZAK](@/w/tomczak.md)."
+source = "Krzysztof Zych"
+[0401]
+path = "superkick-party.webp"
+caption = "Max Speed (red tights) & Antoni Ocean (blue) drop [Oskar Haller](@/w/oskar-haller.md) with simultaneous Superkicks."
+source = "Krzysztof Zych"
+[0402]
+path = "ocean-slaps-paskal.webp"
+caption = "[Markus Paskal](@/w/markus-paskal.md) receives a slap from [Antoni Ocean](@/w/antoni-ocean.md)."
+source = "Krzysztof Zych"
+[0403]
+path = "maxlokick.webp"
+caption = "[Max Speed](@/w/max-speed.md) with a fast lowkick to [Oskar Haller](@/w/oskar-haller.md)."
+source = "Krzysztof Zych"
+[0701]
+path = "boglin.webp"
+caption = "[Goblin](@/w/goblin.md) flying upside-down."
+source = "Krzysztof Zych"
+[0702]
+path = "goblins-entrance.webp"
+caption = "[Goblin's](@/w/goblin.md) entrance."
+source = "Krzysztof Zych"
+[0703]
+path = "foxruns.webp"
+caption = "[Jakub](@/w/jakub.md) escapes into the crowd."
+source = "Krzysztof Zych"
+[0704]
+path = "fox-meet-chair.webp"
+caption = "[Jakub](@/w/jakub.md), meet Mr Chair."
+source = "Krzysztof Zych"
