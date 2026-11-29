@@ -13,7 +13,7 @@ has_video = false
 [extra.gallery]
 +++
 
-The fourth show in the "Wrestling w Twoim Mieście" (_Wrestling in Your City_) series was held in the local {{ map_pin(v="Miejski Ośrodek Sportu i Rekreacji w Krasnymstawie") }}Municipal Sports and Recreation Center in Krasnystaw. It was the first wrestling show in Krasnystaw.
+The fourth show in the "Wrestling w Twoim Mieście" (_Wrestling in Your City_) series was held in the local {{ map_pin(v="Miejski Ośrodek Sportu i Rekreacji w Krasnymstawie") }}Municipal Sports and Recreation Center in Krasnystaw. It was the first pro wrestling show in Krasnystaw - in contrast to amateur freestyle wrestling, which the town has a strong history of.
 
 ## Build-up
 
@@ -30,32 +30,42 @@ The fourth show in the "Wrestling w Twoim Mieście" (_Wrestling in Your City_) s
 {% card() %}
 - - '[Oskar Alexander](@/w/oskar-alexander.md)'
   - '[Filip Fux](@/w/filip-fux.md)'
-- - 'PSY.CHO: [Tomczak](@/w/tomczak.md) & [Stowarzysz](@/w/stowarzysz.md)'
-  - 'Bracia Puro: [Bartosz Plata](@/w/plata.md) & [adept Sawo](@/w/sawo.md)'
+- - 'PSY.CHO: [Tomczak](@/w/tomczak.md) & [Stowarzysz](@/w/stowarzysz.md) w/ [Monster High Suzie](@/w/monster-high-suzie.md)'
+  - 'Bracia Puro: [Bartosz Plata](@/w/plata.md) & [Sawo Plata](@/w/sawo.md)'
   - s: Tag Team Match
 - - '[Antoni Ocean](@/w/antoni-ocean.md)'
   - '[Markus Paskal](@/w/markus-paskal.md)'
+  - r: DQ
 - - '[Antoni Ocean](@/w/antoni-ocean.md) & [Max Speed](@/w/max-speed.md)'
   - '[Markus Paskal](@/w/markus-paskal.md) & [Oskar Haller](@/w/oskar-haller.md)'
   - s: Tag Team Match
+- - '[Gustav Gryffin](@/w/gustav-gryffin.md)'
+  - '[Jacob Crane](@/w/jacob-crane.md)'
+  - g: "FRPW's founders promote upcoming shows, mainly in nearby [Lublin](@/e/frpw/2027-01-23-frpw-lublin-2.md)."
 - - '[Kalyana](@/w/kalyana.md)'
   - '[Gloria](@/w/gloria-g-szek.md)'
   - c: 'wXw Academy Championship'
     s: '#1 Contendership Match'
+    r: Submission
 - - '[Jakub](@/w/jakub.md)'
   - '[Goblin](@/w/goblin.md)'
   - s: Najlepsi Z Najlepszych Qualifying Match
+- - '[Jakub](@/w/jakub.md)'
+  - g: Jakub thanks the audience and closes the show.
 - credits:
     Host, Ring Announcer: '[Istociarz](@/w/istociarz.md)'
-    Referees: '[Sędzia Seweryn](@/w/sedzia-seweryn.md)'
+    Referee: '[Sędzia Seweryn](@/w/sedzia-seweryn.md)'
 {% end %}
 
 ### Highlights
 
-* TBD
+* Originally the card featured [Robert Star](@/w/robert-star.md). However he pulled out from the show, as he was [defending his DPW championship][robert-dpw] in Denmark the same day.
+* Another match pulled from the card was [Max Speed](@/w/max-speed.md) vs [Jacob Crane](@/w/jacob-crane.md). Crane was sidelined due to an arm injury. Instead, Max came to Antoni Ocean's help, then took the mic and issued a challenge to the duo of Haller & Paskal.
+* Jakub, despite working as a heel in the main event, dropped his villainous persona for the closing promo.
 
 ## References
 
 * TBD
 
 [cos-tam-ze-beda-sie-bic]: https://www.facebook.com/reel/987762787743156
+[robert-dpw]: https://www.instagram.com/p/DgPOlRco4LJ/
