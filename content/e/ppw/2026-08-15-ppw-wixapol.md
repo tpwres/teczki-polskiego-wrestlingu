@@ -30,7 +30,7 @@ Wrestling Rave Na Basenie (_Wrestling Rave at the Pool_) was an event held in co
   - '[Kalyana](@/w/kalyana.md)'
   - '[Agentka Agatka](@/w/agentka-agatka.md)'
   - s: Triple Threat Match
-- - '[Zmowa](@/tt/zmowa.md): [Mister Z](@/w/mister-z.md) & [Olgierd](@/w/olgierd.md) & [Jakub](@/w/jakub.md) w/ Gaba'
+- - '[Zmowa](@/tt/zmowa.md): [Mister Z](@/w/mister-z.md) & [Olgierd](@/w/olgierd.md) & [Jakub](@/w/jakub.md) w/ [Gaba](@/w/rozalia-nyx.md)'
   - '[Tony Sheen](@/w/riverman.md) & [Biesiad Strong](@/w/biesiad.md) & [Boro](@/w/boro.md)'
   - s: 3-vs-3 Extreme Swimming Pool Elimination Match
 - - '[Isnorr](@/w/isnorr.md)'
