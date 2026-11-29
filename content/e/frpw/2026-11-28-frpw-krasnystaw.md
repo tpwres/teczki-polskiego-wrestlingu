@@ -1,7 +1,7 @@
 +++
 title = "FRPW: Wrestling w Twoim Mieście - Krasnystaw"
 template = "event_page.html"
-authors = ["M3n747"]
+authors = ["M3n747", "Krzysztof Zych"]
 [taxonomies]
 chronology = ["frpw", "wrestling-w-twoim-miescie"]
 venue=["mosir-krasnystaw"]
@@ -59,13 +59,13 @@ The fourth show in the "Wrestling w Twoim Mieście" (_Wrestling in Your City_) s
 
 ### Highlights
 
-* Originally the card featured [Robert Star](@/w/robert-star.md). However he pulled out from the show, as he was [defending his DPW championship][robert-dpw] in Denmark the same day.
-* Another match pulled from the card was [Max Speed](@/w/max-speed.md) vs [Jacob Crane](@/w/jacob-crane.md). Crane was sidelined due to an arm injury. Instead, Max came to Antoni Ocean's help, then took the mic and issued a challenge to the duo of Haller & Paskal.
+* Originally the card featured [Robert Star](@/w/robert-star.md). However, he pulled out from the show as he was [defending his DPW championship][robert-dpw] in Denmark the same day.
+* Another cancelled match was [Max Speed](@/w/max-speed.md) vs [Jacob Crane](@/w/jacob-crane.md), as Crane was sidelined due to an arm injury. Instead, Max came to Antoni Ocean's help, then took the mic and issued a challenge to the duo of Haller & Paskal.
 * Jakub, despite working as a heel in the main event, dropped his villainous persona for the closing promo.
 
 ## References
 
-* TBD
+* [Cagematch event page](https://www.cagematch.net/?id=1&nr=468784)
 
 [cos-tam-ze-beda-sie-bic]: https://www.facebook.com/reel/987762787743156
 [robert-dpw]: https://www.instagram.com/p/DgPOlRco4LJ/
