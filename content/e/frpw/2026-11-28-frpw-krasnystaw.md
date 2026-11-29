@@ -35,7 +35,6 @@ The fourth show in the "Wrestling w Twoim Mieście" (_Wrestling in Your City_) s
   - s: Tag Team Match
 - - '[Antoni Ocean](@/w/antoni-ocean.md)'
   - '[Markus Paskal](@/w/markus-paskal.md)'
-  - r: DQ
 - - '[Antoni Ocean](@/w/antoni-ocean.md) & [Max Speed](@/w/max-speed.md)'
   - '[Markus Paskal](@/w/markus-paskal.md) & [Oskar Haller](@/w/oskar-haller.md)'
   - s: Tag Team Match
