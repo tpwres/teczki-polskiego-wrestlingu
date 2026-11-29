@@ -27,4 +27,4 @@ has_video = false
 
 ## References
 
-* TBD
+* [Cagematch event page](https://www.cagematch.net/r/?id=1&nr=468686)
