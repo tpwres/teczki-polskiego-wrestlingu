@@ -18,11 +18,16 @@ Najlepsi Z Najlepszych (_Best of the Best_) is an upcoming show by [Fundacja Roz
 ## Build-up
 
 * The first entrant in the Najlepsi Z Najlepszych tournament is [Emil Völler](@/w/emil-voeller.md), revealed on 22.11.2026.
+* Having defeated [Goblin](@/w/goblin.md) in [Krasnystaw](@/e/frpw/2026-11-28-frpw-krasnystaw.md), [Jakub](@/w/jakub.md) became the second person to participate in the tournament. He was announced on 30.11.2026.
 
 ## Predicted card
 
 {% card(predicted=true) %}
 - - '[Emil Völler](@/w/emil-voeller.md)'
+  - '???'
+  - s: Najlepsi Z Najlepszych Tournament
+    nc: upcoming
+- - '[Jakub](@/w/jakub.md)'
   - '???'
   - s: Najlepsi Z Najlepszych Tournament
     nc: upcoming
