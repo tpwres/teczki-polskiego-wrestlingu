@@ -8,6 +8,7 @@ toclevel = 2
 country = ["PL"]
 [extra.gallery]
 1 = { path = "tomasz-warchol.webp", caption = "Tomasz Warchoł at [MZW Beatdown 2016](@/e/mzw/2016-05-14-mzw-beatdown.md).", source = "TV Pogranicza" }
+2 = { path = "tuba-jednosci-represent.webp", caption = "Tomasz Warchoł during the break in [MZW Green Madness II](@/e/mzw/2026-11-20-mzw-green-madness-ii.md), holding the [Tube of Wrestling Unity](@/a/tuba-jednosci-wrestlingowej.md).", source = "M3n747 / Tomasz Warchoł @ Facebook" }
 +++
 
 Tomasz Warchoł is a pro wrestling host, announcer, commentator and ring crew member, most notably aligned with [Maniac Zone Wrestling](@/o/mzw.md) from its inception in 2014 up until 2019.

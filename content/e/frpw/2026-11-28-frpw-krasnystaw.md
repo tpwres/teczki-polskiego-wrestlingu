@@ -1,7 +1,7 @@
 +++
 title = "FRPW: Wrestling w Twoim Mieście - Krasnystaw"
 template = "event_page.html"
-authors = ["M3n747"]
+authors = ["M3n747", "Krzysztof Zych"]
 [taxonomies]
 chronology = ["frpw", "wrestling-w-twoim-miescie"]
 venue=["mosir-krasnystaw"]
@@ -10,10 +10,11 @@ orgs = ["frpw"]
 city = "Krasnystaw"
 toclevel = 2
 has_video = false
+collapse_gallery = false
 [extra.gallery]
 +++
 
-The fourth show in the "Wrestling w Twoim Mieście" (_Wrestling in Your City_) series will be held in the local {{ map_pin(v="Miejski Ośrodek Sportu i Rekreacji w Krasnymstawie") }}Municipal Sports and Recreation Center in Krasnystaw. It will be the first wrestling show in Krasnystaw.
+The fourth show in the "Wrestling w Twoim Mieście" (_Wrestling in Your City_) series was held in the local {{ map_pin(v="Miejski Ośrodek Sportu i Rekreacji w Krasnymstawie") }}Municipal Sports and Recreation Center in Krasnystaw. It was the first pro wrestling show in Krasnystaw - in contrast to amateur freestyle wrestling, which the town has a strong history of.
 
 ## Build-up
 
@@ -25,42 +26,46 @@ The fourth show in the "Wrestling w Twoim Mieście" (_Wrestling in Your City_) s
 * On 17.11.2026 FRPW announced [Goblin](@/w/goblin.md) vs [Jakub](@/w/jakub.md) in the first in a series of qualifying matches for the FRPW Championship tournament, to be held at [Najlepsi Z Najlepszych](@/e/frpw/2027-01-24-frpw-najlepsi-z-najlepszych.md).
 * On 24.11.2026 came the announcement of [Antoni Ocean](@/w/antoni-ocean.md) vs [Markus Paskal](@/w/markus-paskal.md).
 
-## Predicted card
+## Card
 
-{% card(predicted=true) %}
-- - '[Robert Star](@/w/robert-star.md)'
-  - '???'
-  - nc: upcoming
-- - '[Filip Fux](@/w/filip-fux.md)'
-  - '[Oskar Alexander](@/w/oskar-alexander.md)'
-  - nc: upcoming
-- - '[Max Speed](@/w/max-speed.md)'
-  - '[Jacob Crane](@/w/jacob-crane.md)'
-  - nc: upcoming
-- - 'PSY.CHO: [Tomczak](@/w/tomczak.md) & [Stowarzysz](@/w/stowarzysz.md)'
-  - 'Bracia Puro: [Bartosz Plata](@/w/plata.md) & [adept Sawo](@/w/sawo.md)'
+{% card() %}
+- - '[Oskar Alexander](@/w/oskar-alexander.md)'
+  - '[Filip Fux](@/w/filip-fux.md)'
+- - 'PSY.CHO: [Tomczak](@/w/tomczak.md) & [Stowarzysz](@/w/stowarzysz.md) w/ [Monster High Suzie](@/w/monster-high-suzie.md)'
+  - 'Bracia Puro: [Bartosz Plata](@/w/plata.md) & [Sawo Plata](@/w/sawo.md)'
   - s: Tag Team Match
-    nc: upcoming
+- - '[Antoni Ocean](@/w/antoni-ocean.md)'
+  - '[Markus Paskal](@/w/markus-paskal.md)'
+- - '[Antoni Ocean](@/w/antoni-ocean.md) & [Max Speed](@/w/max-speed.md)'
+  - '[Markus Paskal](@/w/markus-paskal.md) & [Oskar Haller](@/w/oskar-haller.md)'
+  - s: Tag Team Match
+- - '[Gustav Gryffin](@/w/gustav-gryffin.md)'
+  - '[Jacob Crane](@/w/jacob-crane.md)'
+  - g: "FRPW's founders promote upcoming shows, mainly in nearby [Lublin](@/e/frpw/2027-01-23-frpw-lublin-2.md)."
 - - '[Kalyana](@/w/kalyana.md)'
   - '[Gloria](@/w/gloria-g-szek.md)'
   - c: 'wXw Academy Championship'
     s: '#1 Contendership Match'
-    nc: upcoming
-- - '[Goblin](@/w/goblin.md)'
-  - '[Jakub](@/w/jakub.md)'
+    r: Submission
+- - '[Jakub](@/w/jakub.md)'
+  - '[Goblin](@/w/goblin.md)'
   - s: Najlepsi Z Najlepszych Qualifying Match
-    nc: upcoming
-- - '[Antoni Ocean](@/w/antoni-ocean.md)'
-  - '[Markus Paskal](@/w/markus-paskal.md)'
-  - nc: upcoming
+- - '[Jakub](@/w/jakub.md)'
+  - g: Jakub thanks the audience and closes the show.
+- credits:
+    Host, Ring Announcer: '[Istociarz](@/w/istociarz.md)'
+    Referee: '[Sędzia Seweryn](@/w/sedzia-seweryn.md)'
 {% end %}
 
 ### Highlights
 
-* TBD
+* Originally the card featured [Robert Star](@/w/robert-star.md). However, he pulled out from the show as he was [defending his DPW championship][robert-dpw] in Denmark the same day.
+* Another cancelled match was [Max Speed](@/w/max-speed.md) vs [Jacob Crane](@/w/jacob-crane.md), as Crane was sidelined due to an arm injury. Instead, Max came to Antoni Ocean's help, then took the mic and issued a challenge to the duo of Haller & Paskal.
+* Jakub, despite working as a heel in the main event, dropped his villainous persona for the closing promo.
 
 ## References
 
-* TBD
+* [Cagematch event page](https://www.cagematch.net/?id=1&nr=468784)
 
 [cos-tam-ze-beda-sie-bic]: https://www.facebook.com/reel/987762787743156
+[robert-dpw]: https://www.instagram.com/p/DgPOlRco4LJ/
