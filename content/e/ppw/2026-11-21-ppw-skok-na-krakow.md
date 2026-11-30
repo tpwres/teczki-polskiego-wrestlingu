@@ -74,6 +74,7 @@ Based on the "heist" naming, the official graphics resembled covers from [Grand 
 ## References
 
 * [Cagematch event page](https://www.cagematch.net/r/?id=1&nr=465061)
+* [Full show on PpW VOD](https://ppw-ewenementpl.vhx.tv/ppw-2026/videos/ppw-skok-na-krakow-11-21-2026-21-34-15) (requires paid subscription)
 * [Instagram reel with the results](https://www.instagram.com/ppw_hw/reel/DgDWMJzKUG7/)
 * [Official Facebook post announcing the event](https://www.facebook.com/OficjalnePPW/posts/pfbid02PWydDGCyPiCLy1kqQ5pjGyPPBAR8WndbydjjVj16KKGYuNcdQoo1caFAHMFtFanul)
 * [STK47's homepage](https://www.stk47.com/)

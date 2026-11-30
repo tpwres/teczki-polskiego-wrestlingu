@@ -75,6 +75,7 @@ Jeszcze Jedno (roughly _Just One More Thing_) was an event by [PpW Ewenement Wre
 ## References
 
 * [Cagematch event page](https://www.cagematch.net/?id=1&nr=448803)
+* [Pre-show on PpW VOD](https://ppw-ewenementpl.vhx.tv/ppw-extra/videos/ppw-jeszcze-jedno-pre-show) (requires paid subscription)
 * [Full show on PpW VOD](https://ppw-ewenementpl.vhx.tv/ppw-full-shows-dvd-version/season:3/videos/ppw-jeszcze-jedno-04-11-2026-20-03-07) (requires paid subscription)
 * [Facebook post announcing the event][jeszcze-link]
 
