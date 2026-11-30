@@ -90,6 +90,7 @@ has_video = true
 ## References
 
 * [Cagematch event page](https://www.cagematch.net/?id=1&nr=461462)
+* [Pre-show on PpW VOD](https://ppw-ewenementpl.vhx.tv/ppw-extra/videos/ppw-brutality-pre-show-10-10-2026) (requires paid subscription)
 * [Full show on PpW VOD](https://ppw-ewenementpl.vhx.tv/ppw-full-shows-dvd-version/season:3/videos/ppw-brutality-10-10-2026-21-05-39) (requires paid subscription)
 * [Select matches on YouTube](https://www.youtube.com/watch?v=pMryOSKoru8)
 * [TLC Match](https://www.youtube.com/watch?v=pVYt609967I)
