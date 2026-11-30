@@ -22,6 +22,8 @@ has_video = false
 * The rematch was officially announced on 10.11.2026. Since Dieter defeated Crane unfairly, using ring ropes to his advantage, this fight will be a No Ropes Match - the first such bout in the history of Polish professional wrestling. (Note that [PpW](@/o/ppw.md) held a [ropeless show](@/e/ppw/2015-05-01-ppw-ropeless.md) during their backyard era.)
 * 16.11.2026 saw the announcement of [Boro](@/w/boro.md) & [Muti](@/w/mutant.md) vs The Grind ([Laurance Roman](@/w/laurance-roman.md) & Nick Schreier).
 * On 25.11.2026 announced a match between [Max Speed](@/w/max-speed.md) and [Maverick](@/w/maverick.md), the winner of which will qualify to the Best of the Best tournament at [Najlepsi Z Najlepszych](@/e/frpw/2027-01-24-frpw-najlepsi-z-najlepszych.md).
+* Having defeated [Gloria](@/w/gloria-g-szek.md) in [Krasnystaw](@/e/frpw/2026-11-28-frpw-krasnystaw.md), [Kalyana](@/w/kalyana.md) became the #1 contender for the wXw Academy Championship. On 30.11.2026 she was announced to challenge [Emil Völler](@/w/emil-voeller.md) for the title.
+* Later the same day two members of [Rodzina](@/tt/rodzina.md) - [Oskar Alexander](@/w/oskar-alexander.md) and [Vic Golden](@/w/vic-golden.md) - were announced to face one another in a qualifying match for the Najlepsi Z Najlepszych tournament.
 
 ## Predicted card
 
@@ -40,6 +42,14 @@ has_video = false
     nc: upcoming
 - - '[Max Speed](@/w/max-speed.md)'
   - '[Maverick](@/w/maverick.md)'
+  - s: 'Najlepsi Z Najlepszych Qualifying Match'
+    nc: upcoming
+- - '[Kalyana](@/w/kalyana.md)'
+  - '[Emil Völler](@/w/emil-voeller.md)(c)'
+  - c: wXw Academy Championship
+    nc: upcoming
+- - '[Oskar Alexander](@/w/oskar-alexander.md)'
+  - '[Vic Golden](@/w/vic-golden.md)'
   - s: 'Najlepsi Z Najlepszych Qualifying Match'
     nc: upcoming
 {% end %}
