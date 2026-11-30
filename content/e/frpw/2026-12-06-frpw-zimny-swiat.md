@@ -45,7 +45,7 @@ has_video = false
   - s: 'Najlepsi Z Najlepszych Qualifying Match'
     nc: upcoming
 - - '[Kalyana](@/w/kalyana.md)'
-  - '[Emil Völler](@/w/emil-voeller.md)(c)
+  - '[Emil Völler](@/w/emil-voeller.md)(c)'
   - c: wXw Academy Championship
     nc: upcoming
 - - '[Oskar Alexander](@/w/oskar-alexander.md)'
