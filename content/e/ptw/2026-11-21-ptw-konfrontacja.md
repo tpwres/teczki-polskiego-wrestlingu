@@ -35,7 +35,7 @@ has_video = false
   - 'Gwiezdny Marek'
   - g: 'Marek interrupts Chairman, gets added to an opener as referee'
 - - '[Kalom](@/w/kalom.md)'
-  - 'Pierre'
+  - '[Pierre](@/w/pierre.md)'
   - nc: Double Count-Out
 - - '[Łukasz "Prezes" Okoński](@/w/lukasz-okonski.md)'
   - 'Gwiezdny Marek'
@@ -73,7 +73,7 @@ has_video = false
 
 ### Notes
 
-* Gwiezdny Marek demanded to be added into a match between two other Lucky 8 winners: [Kalom](@/w/kalom.md) and Pierre. Chairman obliged, but in a tricky way, adding him as a special guest referee, Sędzia Marek.
+* Gwiezdny Marek demanded to be added into a match between two other Lucky 8 winners: [Kalom](@/w/kalom.md) and [Pierre](@/w/pierre.md). Chairman obliged, but in a tricky way, adding him as a special guest referee, Sędzia Marek.
 * As Marek was continuosly sabotaging the match with bad officiating, Kalom and Pierre were both counted out outside the ring. As he grabbed the mic, he continued to berate the whole Lucky 8 cast and fed up Okoński made a rematch, including Marek, for a next show.
 * Former rookie Paula, now known as Valentina Vex, debuted a new, goth-styled look, including a full facepaint. [Sigma Boy xD](@/w/sigma-boy.md), initially reluctant to fight his former pupil, beat her with a roll-up. Post-match, Dziedzic and Whiteblade entered the ring, circling Sigma, but Okoński stopped the attack in its tracks.
 * Valentina's debut marks a significant milestone in PTW history. In 5 years of PTW, she is the first female homegrown rookie to make a full in-ring debut.
