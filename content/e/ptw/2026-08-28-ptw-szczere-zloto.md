@@ -49,7 +49,7 @@ has_video = false
   - '[Daniel Razor](@/w/daniel-razor.md)'
   - '[Pierre](@/w/pierre.md)'
   - '[Fabian](@/w/fabian.md)'
-  - '[adept Marek](@/w/gwiezdny-marek.md)'
+  - '[adept Marek (PTW)](@/w/gwiezdny-marek.md)'
   - '[Miyagi Shida](@/w/miyagi-shida.md)'
   - 'adeptka Paula'
   - '[Sigma Boy xD](@/w/sigma-boy.md)'

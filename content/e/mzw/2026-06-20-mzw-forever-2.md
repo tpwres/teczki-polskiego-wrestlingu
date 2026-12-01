@@ -34,7 +34,7 @@ MZW Forever 2 was a show by [Maniac Zone Wrestling](@/o/mzw.md), and a follow-up
   - '[Sambor](@/w/sambor.md)'
   - 'adept Adrian'
   - 'adept Maciej (MZW)'
-  - 'adept Marek'
+  - 'adept Marek (MZW)'
   - 'adept Stefan'
   - s: Battle Royal Match
     nc: Double elimination
