@@ -15,3 +15,8 @@ caption = """\
     [Pierre](@/w/pierre.md), [Kalom](@/w/kalom.md).
     """
 source = "Official PTW Facebook"
+
+[02]
+path = "lucky-1-of-3-z-poczatkowych-8.webp"
+caption = "Image announcing Gwiezdny Marek vs [Kalom](@/w/kalom.md) vs [Pierre](@/w/pierre.md)."
+source = "Official PTW Facebook"
