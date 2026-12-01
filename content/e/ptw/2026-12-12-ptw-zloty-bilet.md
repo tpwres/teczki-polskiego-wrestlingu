@@ -17,9 +17,17 @@ has_video = false
 
 ## Build-up
 
-* TBD
+* PTW began revealing the card on 1.12.2026, with Gwiezdny Marek vs [Kalom](@/w/kalom.md) vs [Pierre](@/w/pierre.md) in a Triple Threat Match. At the [previous show](@/e/ptw/2026-11-21-ptw-konfrontacja.md) the match between Kalom and Pierre ended in a draw and Marek, who'd insisted on being added to the fight, was named the Special Guest Referee.
 
-{{ skip_card() }}
+## Predicted card
+
+{% card(predicted=true) %}
+- - 'Gwiezdny Marek'
+  - '[Kalom](@/w/kalom.md)'
+  - '[Pierre](@/w/pierre.md)'
+  - s: Triple Threat Match'
+    nc: upcoming
+{% end %}
 
 ### Highlights
 
