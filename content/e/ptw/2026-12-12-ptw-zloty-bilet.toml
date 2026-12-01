@@ -12,11 +12,6 @@ caption = """\
     Valentina Vex;
     [Misiek](@/w/misiek.md), [Syriusz Dziedzic](@/w/dziedzic.md);
     [Polski Niedźwiedź](@/w/polski-niedzwiedz.md), [Vincent Caravaggio](@/w/vincent-caravaggio.md), Gwiezdny Marek;
-    [Pierre](@/w/pierre.md), [Kalom](@/w/kalom.md).
+    Pierre, [Kalom](@/w/kalom.md).
     """
-source = "Official PTW Facebook"
-
-[02]
-path = "lucky-1-of-3-z-poczatkowych-8.webp"
-caption = "Image announcing Gwiezdny Marek vs [Kalom](@/w/kalom.md) vs [Pierre](@/w/pierre.md)."
 source = "Official PTW Facebook"
