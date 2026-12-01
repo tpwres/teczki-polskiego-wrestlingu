@@ -25,7 +25,7 @@ has_video = false
 - - '[Gwiezdny Marek](@/w/gwiezdny-marek.md)'
   - '[Kalom](@/w/kalom.md)'
   - '[Pierre](@/w/pierre.md)'
-  - s: Triple Threat Match'
+  - s: Triple Threat Match
     nc: upcoming
 {% end %}
 
