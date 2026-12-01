@@ -17,9 +17,15 @@ The fifth show in the "Wrestling w Twoim Mieście" (_Wrestling in Your City_) se
 
 ## Build-up
 
-* TBD
+* The first match, announced on 1.12.2026, was [Olgierd](@/w/olgierd.md) vs [Mutant](@/w/mutant.md).
 
-{{ skip_card() }}
+## Predicted card
+
+{% card(predicted=true) %}
+- - '[Olgierd](@/w/olgierd.md)'
+  - '[Mutant](@/w/mutant.md)'
+  - nc: upcoming
+{% end %}
 
 ### Highlights
 
