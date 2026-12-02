@@ -58,3 +58,7 @@ Shortly after parting ways with Dominique, Fabian took part in PTW's Lucky 8 pro
 ## Internet presence
 
 * [Fabian's Instagram](https://www.instagram.com/fabian_ptw/)
+
+## References
+
+* [Dominique VaDique's Instagram](https://www.instagram.com/dvadique/)
