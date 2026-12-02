@@ -19,18 +19,18 @@ Dzień Tortur (_Torture Day_) was the first show by [Backyard Wrestling Division
 ## Card
 
 {% card() %}
-- - '[Kid Crusher](@/w/kid-crusher.md)'
+- - 'Kid Crusher'
   - 'Vamp'
   - nc: '?'
-- - '[KAT (BWD)](@/w/kat-bwd.md)'
-  - '[Kid Crusher](@/w/kid-crusher.md)'
+- - 'KAT (BWD)'
+  - 'Kid Crusher'
   - nc: '?'
 - - 'Vamp'
-  - '[KAT (BWD)](@/w/kat-bwd.md)'
+  - 'KAT (BWD)'
   - nc: '?'
-- - '[Kid Crusher](@/w/kid-crusher.md)'
+- - 'Kid Crusher'
   - 'Vamp'
-  - '[KAT (BWD)](@/w/kat-bwd.md)'
+  - 'KAT (BWD)'
   - s: Three-Way Elimination Match
     c: 'HWD Championship'
     nc: '?'
