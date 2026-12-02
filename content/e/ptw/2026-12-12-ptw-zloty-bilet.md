@@ -18,6 +18,7 @@ has_video = false
 ## Build-up
 
 * PTW began revealing the card on 1.12.2026, with [Gwiezdny Marek](@/w/gwiezdny-marek.md) vs [Kalom](@/w/kalom.md) vs [Pierre](@/w/pierre.md) in a Triple Threat Match. At the [previous show](@/e/ptw/2026-11-21-ptw-konfrontacja.md) the match between Kalom and Pierre ended in a draw and Marek, who'd insisted on being added to the fight, was named the Special Guest Referee.
+* The next day the promotion announced the Golden Ticket Four-Way Ladder Match between [Alex Brave](@/w/alex-brave.md), [Sigma Boy xD](@/w/sigma-boy.md), [Whiteblade](@/w/whiteblade.md) and [El G](@/w/el-g.md). The Golden Ticket will allow the winner to challenge any wrestler at any point of any show.
 
 ## Predicted card
 
@@ -26,6 +27,12 @@ has_video = false
   - '[Kalom](@/w/kalom.md)'
   - '[Pierre](@/w/pierre.md)'
   - s: Triple Threat Match
+    nc: upcoming
+- - '[Alex Brave](@/w/alex-brave.md)'
+  - '[Sigma Boy xD](@/w/sigma-boy.md)'
+  - '[Whiteblade](@/w/whiteblade.md)'
+  - '[El G](@/w/el-g.md)'
+  - s: Golden Ticket Four-Way Ladder Match
     nc: upcoming
 {% end %}
 
