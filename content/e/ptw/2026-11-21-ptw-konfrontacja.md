@@ -24,7 +24,7 @@ has_video = false
 * On 13.11.2026 the match between Nano Lopez and Disco Pablo was officially confirmed and upgraded to a [PTW Underground Championship](@/c/ptw-underground-championship.md) Match.
 * Later the same day came the announcement of [CJ Klakson](@/w/cj-klakson.md) vs Damian Miller.
 * On 14.11.2026 the match between Conte and Whiteblade was changed to a Tag Team Match between First Class ([El G](@/w/el-g.md) & [Conte](@/w/conte.md)) and [Proroctwo](@/tt/proroctwo.md) ([Syriusz Dziedzic](@/w/dziedzic.md) & [Whiteblade](@/w/whiteblade.md)). To some confusion, it was announced that any member of the winning team is eligible to Golden Ticket ladder match entry, though El G already won his at the previous show.
-* A few hours later [Kalom](@/w/kalom.md) vs Pierre was announced.
+* A few hours later [Kalom](@/w/kalom.md) vs [Pierre](@/w/pierre.md) was announced.
 * On 15.11.2026 the Championship match between Spartan and Caravaggio was officially confirmed. This will be Caravaggio's second attempt at the title, following his loss to Spartan at [Koloseum](@/e/ptw/2026-04-18-ptw-koloseum.md).
 
 ## Card
@@ -35,7 +35,7 @@ has_video = false
   - 'Gwiezdny Marek'
   - g: 'Marek interrupts Chairman, gets added to an opener as referee'
 - - '[Kalom](@/w/kalom.md)'
-  - 'Pierre'
+  - '[Pierre](@/w/pierre.md)'
   - nc: Double Count-Out
 - - '[Łukasz "Prezes" Okoński](@/w/lukasz-okonski.md)'
   - 'Gwiezdny Marek'
@@ -73,7 +73,7 @@ has_video = false
 
 ### Notes
 
-* Gwiezdny Marek demanded to be added into a match between two other Lucky 8 winners: [Kalom](@/w/kalom.md) and Pierre. Chairman obliged, but in a tricky way, adding him as a special guest referee, Sędzia Marek.
+* Gwiezdny Marek demanded to be added into a match between two other Lucky 8 winners: [Kalom](@/w/kalom.md) and [Pierre](@/w/pierre.md). Chairman obliged, but in a tricky way, adding him as a special guest referee, Sędzia Marek.
 * As Marek was continuosly sabotaging the match with bad officiating, Kalom and Pierre were both counted out outside the ring. As he grabbed the mic, he continued to berate the whole Lucky 8 cast and fed up Okoński made a rematch, including Marek, for a next show.
 * Former rookie Paula, now known as Valentina Vex, debuted a new, goth-styled look, including a full facepaint. [Sigma Boy xD](@/w/sigma-boy.md), initially reluctant to fight his former pupil, beat her with a roll-up. Post-match, Dziedzic and Whiteblade entered the ring, circling Sigma, but Okoński stopped the attack in its tracks.
 * Valentina's debut marks a significant milestone in PTW history. In 5 years of PTW, she is the first female homegrown rookie to make a full in-ring debut.
