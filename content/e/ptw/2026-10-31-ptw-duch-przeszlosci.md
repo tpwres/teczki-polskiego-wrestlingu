@@ -20,7 +20,7 @@ has_video = true
 * In a [video][komora-maszyny-losujacej-jest-pusta] posted on 12.10.2026 [Łukasz Okoński](@/w/lukasz-okonski.md), assisted by [Sędzia Herno](@/w/sedzia-herno.md), drew four random names of wrestlers to participate in the first round of the Golden Ticket Tournament: [CJ Klakson](@/w/cj-klakson.md), [Iskra](@/w/iskra.md), [Alex Brave](@/w/alex-brave.md) and [El G](@/w/el-g.md).
 * [Pierre](@/w/pierre.md) & [Fabian](@/w/fabian.md) vs [Daniel Razor](@/w/daniel-razor.md) & [Kalom](@/w/kalom.md) was officially announced on 13.10.2026.
 * Brave's involvement in the Golden Ticket Elimination Match was officially confirmed on 15.10.2026.
-* On 18.10.2026 PTW announced a Three-Way Match between Damian Miller, Gwiezdny Marek and [Polski Niedźwiedź](@/w/polski-niedzwiedz.md).
+* On 18.10.2026 PTW announced a Three-Way Match between Damian Miller, [Gwiezdny Marek](@/w/gwiezdny-marek.md) and [Polski Niedźwiedź](@/w/polski-niedzwiedz.md).
 * Brave was followed by [Iskra](@/w/iskra.md) and [CJ Klakson's](@/w/cj-klakson.md) announcements on 19.10.2026.
 * On 21.10.2026 [El G](@/w/el-g.md) was confirmed for the Golden Ticket Tournament.
 * The following day the four Golden Ticket contestants were assigned their opponents: [CJ Klakson](@/w/cj-klakson.md) vs [Alex Brave](@/w/alex-brave.md) and [Iskra](@/w/iskra.md) vs [El G](@/w/el-g.md).
@@ -38,7 +38,7 @@ has_video = true
   - '[CJ Klakson](@/w/cj-klakson.md)'
   - s: 'Golden Ticket Tournament Elimination Match, Round 1'
 - - 'Damian Miller'
-  - 'Gwiezdny Marek'
+  - '[Gwiezdny Marek](@/w/gwiezdny-marek.md)'
   - '[Polski Niedźwiedź](@/w/polski-niedzwiedz.md)'
   - s: Three-Way Match
 - - '[Spartan](@/w/spartan.md)(c)'
@@ -76,7 +76,7 @@ has_video = true
    * [Łukasz "Prezes" Okoński](@/w/lukasz-okonski.md) made his entrance in a casket, carried by multiple masked figures
    * [CJ Klakson](@/w/cj-klakson.md) cosplayed as CJ from GTA: San Andreas, complete with a BMX and the game's main theme
    * [Alex Brave](@/w/alex-brave.md) entered as CJ Klakson
-   * Gwiezdny Marek wore a Darth Vader T-shirt and a lightsaber to the ring
+   * [Gwiezdny Marek](@/w/gwiezdny-marek.md) wore a Darth Vader T-shirt and a lightsaber to the ring
    * Damian Miller just brought a grave lantern
    * [Daniel Razor](@/w/daniel-razor.md) cosplayed Jason Voorhees from Friday the 13th
    * [Kalom](@/w/kalom.md) wore a devil's facepaint and horns
