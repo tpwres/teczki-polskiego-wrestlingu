@@ -21,7 +21,7 @@ MZW Project 8 was announced on 29.02.2020, set to take place on 25.04.2020. A fe
   - '[Matt Buckna](@/w/matt-buckna.md)'
   - s: 'MZW Championship Tournament Semi Final Match'
 - - '[Aron Wake](@/w/aron-wake.md)'
-  - Nick Schreier
+  - '[Nick Schreier](@/w/nick-schreier.md)'
   - s: 'MZW Championship Tournament Semi Final Match'
 - - '[Deti Black](@/w/dieter-schwartz.md)'
   - '[Isnorr](@/w/isnorr.md)'

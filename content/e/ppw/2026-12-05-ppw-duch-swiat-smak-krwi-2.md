@@ -21,6 +21,7 @@ Duch Świąt, Smak Krwi 2 (_The Spirit of Christmas, the Taste of Blood 2_) is a
 * The match was officially confirmed on 29.10.2026.
 * On 1.11.2026 PpW announced that [Laurance Roman](@/w/laurance-roman.md) will challenge whoever wins the [PpW Championship](@/c/ppw-championship.md) Match at [Skok Na Kraków](@/e/ppw/2026-11-21-ppw-skok-na-krakow.md) - either [Gabriel Queen](@/w/gabriel-queen.md) or [Jakub](@/w/jakub.md). In the end, Queen retained and the match was officially confirmed on 23.11.2026.
 * On 30.11.2026 PpW announced a non-title Tag Team Match between [Rodzina](@/tt/rodzina.md) (represented by [Filip Fux](@/w/filip-fux.md) & [Vic Golden](@/w/vic-golden.md)) and the team of [Boro](@/w/boro.md) & [Muti](@/w/mutant.md).
+* On 1.12.2026 PpW announced a Hardcore Tag Team Match between [Emil Völler](@/w/emil-voeller.md) & [Jakub](@/w/jakub.md) and [Olgierd](@/w/olgierd.md) & [Nick Schreier](@/w/nick-schreier.md).
 
 ## Predicted card
 
@@ -36,6 +37,10 @@ Duch Świąt, Smak Krwi 2 (_The Spirit of Christmas, the Taste of Blood 2_) is a
 - - '[Rodzina](@/tt/rodzina.md): [Filip Fux](@/w/filip-fux.md) & [Vic Golden](@/w/vic-golden.md)'
   - '[Boro](@/w/boro.md) & [Muti](@/w/mutant.md)'
   - s: Tag Team Match
+    nc: upcoming
+- - '[Emil Völler](@/w/emil-voeller.md) & [Jakub](@/w/jakub.md)'
+  - '[Olgierd](@/w/olgierd.md) & [Nick Schreier](@/w/nick-schreier.md)'
+  - s: Hardcore Tag Team Match
     nc: upcoming
 {% end %}
 

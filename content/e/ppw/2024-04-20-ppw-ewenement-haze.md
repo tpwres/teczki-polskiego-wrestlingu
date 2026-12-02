@@ -22,7 +22,7 @@ This in turn, is a reference to the date, which, together with the number 420 ar
 
 The foreign guests for this event were:
 
-* German wrestler Nick Schreier. In 2021, Nick, in his third ever match recorded on Cagematch, appeared for [MZW](@/o/mzw.md) at [Project 8: Golden Road Finals](@/e/mzw/2021-08-14-mzw-project-8-golden-road-finals.md).
+* German wrestler [Nick Schreier](@/w/nick-schreier.md). In 2021, Nick, in his third ever match recorded on Cagematch, appeared for [MZW](@/o/mzw.md) at [Project 8: Golden Road Finals](@/e/mzw/2021-08-14-mzw-project-8-golden-road-finals.md).
 * Danish wrestler Benny Bacchus, who competes mostly in Denmark and Sweden
 * German wrestlers [Joshua Amaru](@/w/joshua-amaru.md) and [Aytaç Bahar](@/w/aytac-bahar.md), returning as a tag team. Their previous appearance was at [Mistrzowskie Rozdanie](@/e/ppw/2023-05-06-ppw-mistrzowskie-rozdanie.md).
 * Dominican wrestler Rambo, with 16 years of in-ring experience, mostly on the German scene. This is not his first time in Poland however: back in 2010 he appeared in a [tag team match](@/e/tbw/2010-06-05-tbw-2.md) for [Total Blast Wrestling](@/o/tbw.md).
@@ -33,7 +33,7 @@ The foreign guests for this event were:
 * Mister Z defeated Ricardo Diesel for the #1 Contender spot. PpW Champion Feager defends his newly won title in the main event.
 * In the 4/20 ladder match, the object hung above the ring is to be a small bag of cannabis.
 * Stanislaw Van Dobroniak is defending the PpW Ultraviolent championship against Alex Arthur. In a promo released on social media, he compared his opponent to a beaver, referencing a popular meme at the time.
-* Nick Schreier, before the official announcement, leaked his involvement on Instagram, listing dates and cities of his bookings in April.
+* [Nick Schreier](@/w/nick-schreier.md), before the official announcement, leaked his involvement on Instagram, listing dates and cities of his bookings in April.
 * Pure Gold (Gabriel Queen and Vic Golden) are set to appear in a tag team match, after their surprise reunion at the previous event.
 * 7 matches and a [new ring](@/o/ppw.md#2023-prime-time-transfers-professional-ring-and-expansion) were confirmed on Facebook, in the post that advertised Baklava Club's involvement.
 
@@ -41,10 +41,10 @@ The foreign guests for this event were:
 
 {% card() %}
 - - '[Gustav Gryffin](@/w/gustav-gryffin.md) w/ [Jakob Sigmarsson](@/w/jakub-linde.md)'
-  - Nick Schreier
+  - '[Nick Schreier](@/w/nick-schreier.md)'
   - '[Samson](@/w/samson.md)'
   - s: Three Way Dance
-- - "[Pure Gold](@/tt/pure-gold.md): [Vic Golden](@/w/vic-golden.md) & [Gabriel Queen](@/w/gabriel-queen.md)"
+- - '[Pure Gold](@/tt/pure-gold.md): [Vic Golden](@/w/vic-golden.md) & [Gabriel Queen](@/w/gabriel-queen.md)'
   - 'Baklava Club: [Aytaç Bahar](@/w/aytac-bahar.md) & [Joshua Amaru](@/w/joshua-amaru.md)'
   - s: Tag Team Match
 - - '[Goblin](@/w/goblin.md)'
