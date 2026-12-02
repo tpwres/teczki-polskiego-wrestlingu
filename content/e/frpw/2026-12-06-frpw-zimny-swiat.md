@@ -24,6 +24,7 @@ has_video = false
 * On 25.11.2026 announced a match between [Max Speed](@/w/max-speed.md) and [Maverick](@/w/maverick.md), the winner of which will qualify to the Best of the Best tournament at [Najlepsi Z Najlepszych](@/e/frpw/2027-01-24-frpw-najlepsi-z-najlepszych.md).
 * Having defeated [Gloria](@/w/gloria-g-szek.md) in [Krasnystaw](@/e/frpw/2026-11-28-frpw-krasnystaw.md), [Kalyana](@/w/kalyana.md) became the #1 contender for the wXw Academy Championship. On 30.11.2026 she was announced to challenge [Emil Völler](@/w/emil-voeller.md) for the title.
 * Later the same day two members of [Rodzina](@/tt/rodzina.md) - [Oskar Alexander](@/w/oskar-alexander.md) and [Vic Golden](@/w/vic-golden.md) - were announced to face one another in a qualifying match for the Najlepsi Z Najlepszych tournament.
+* On 2.12.2026 FRPW announced that [Markus Paskal](@/w/markus-paskal.md) issues a Tiger Lockjaw Challenge (_Wyzwanie Szczękościsku Tygrysa_).
 
 ## Predicted card
 
@@ -51,6 +52,10 @@ has_video = false
 - - '[Oskar Alexander](@/w/oskar-alexander.md)'
   - '[Vic Golden](@/w/vic-golden.md)'
   - s: 'Najlepsi Z Najlepszych Qualifying Match'
+    nc: upcoming
+- - '[Markus Paskal](@/w/markus-paskal.md)'
+  - '???'
+  - s: Tiger Lockjaw Challenge
     nc: upcoming
 {% end %}
 
