@@ -1,6 +1,6 @@
 a_logo-01 = { path = "bwd-logo.jpg", caption = "Backyard Wrestling Division logo", source = "Official BWD page / Archive.org" }
 a_logo-02 = { path = "banner.gif", caption = "BWD banner", source = "Official BWD page / Archive.org" }
-b_roster-01 = { path = "roster_kat.jpg", caption = "Kid Crusher", source = "Official BWD page / Archive.org" }
+b_roster-01 = { path = "roster_kat.jpg", caption = "KAT.", source = "Official BWD page / Archive.org" }
 b_roster-02 = { path = "roster_kid-crusher.jpg", caption = "Kid Crusher", source = "Official BWD page / Archive.org" }
 b_roster-03 = { path = "roster_manowar.jpg", caption = "ManowaR", source = "Official BWD page / Archive.org" }
 b_roster-04 = { path = "roster_mis-w-masce.jpg", caption = "Miś w Masce", source = "Official BWD page / Archive.org" }
