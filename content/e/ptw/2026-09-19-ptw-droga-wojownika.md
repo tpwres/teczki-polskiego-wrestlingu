@@ -40,7 +40,7 @@ has_video = false
 - - '[Fabian](@/w/fabian.md)'
   - '[Kalom](@/w/kalom.md)'
 - - '[Misiek](@/w/misiek.md)'
-  - 'Gwiezdny Marek & Shawn Aster'
+  - '[Gwiezdny Marek](@/w/gwiezdny-marek.md) & Shawn Aster'
   - s: Handicap Match
 - - '[Miyagi Sigma](@/tt/miyagi-sigma.md): [Miyagi Shida](@/w/miyagi-shida.md) & [Sigma Boy xD](@/w/sigma-boy.md)(c)'
   - 'Manto Band: [Boguś](@/w/bogus.md) & [CJ Klakson](@/w/cj-klakson.md)'

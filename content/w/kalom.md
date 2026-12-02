@@ -48,6 +48,8 @@ In 2026, while still the MCW Champion, Kalom resurfaced as one of the rookies in
 
 * [Mine City Wrestling](@/o/mcw.md):
   - [MCW Championship](@/o/mcw.md) (1 time)
+* [Prime Time Wrestling](@/o/ptw.md)
+  - Lucky Eight winner
 
 ## Internet presence
 
