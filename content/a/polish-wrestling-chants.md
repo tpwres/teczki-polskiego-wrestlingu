@@ -83,7 +83,7 @@ Translations, explanations and pronunciations are provided. Additionally, since 
 
 ## Referee
 
-* _Było trzy_ - "It was three": when a heel kicks out at the last microsecond. Or whenever the crowd wanted the babyface to win already, often the calls are not even close to 2.5.\
+* _Było trzy_ - "It was three": when a heel kicks out at the last microsecond. Or whenever the crowd wants the babyface to win already, often the calls are not even close to 2.5.\
   {% ipa(tts="Było trzy") %}bˈɨwɔ tʃˈɨ{% end %}
 * _Jebać sędziego i całą rodzinę jego_ - "Fuck the referee and his whole family": when the audience vehemently disagrees with the referee's decision.\
   {% ipa(tts="Jebać sędziego i całą rodzinę jego") %}jˈɛbat͡ɕ sɛɲd͡ʑˈɛɡɔː i t͡sˈawɔ̃ rɔd͡ʑˈinɛ jˈɛɡɔ{% end %} 🌶️🌶️
