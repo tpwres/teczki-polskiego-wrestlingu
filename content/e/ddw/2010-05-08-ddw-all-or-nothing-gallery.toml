@@ -57,20 +57,14 @@
 320 = { path = "gm-roid-fakolec.webp", caption = "Gauntlet Match<br />[Don Roid](@/w/don-roid.md) shows Joe Legend what he thinks of him.", source = "Jędruś Bułecka's private archives" }
 321 = { path = "gm-hug.webp", caption = "Gauntlet Match<br />Joe Legend and Don Roid hug after the fight.", source = "Jędruś Bułecka's private archives" }
 322 = { path = "gm-joe-legend-vs-kamil-aleksander.webp", caption = "Gauntlet Match<br />Joe Legend vs Kamil Aleksander.", source = "Jędruś Bułecka's private archives" }
-
-323 = { path = ".webp", caption = "Gauntlet Match<br />.", source = "Jędruś Bułecka's private archives" }
-324 = { path = ".webp", caption = "Gauntlet Match<br />.", source = "Jędruś Bułecka's private archives" }
-325 = { path = ".webp", caption = "Gauntlet Match<br />.", source = "Jędruś Bułecka's private archives" }
-
-
-
-401 = { path = ".webp", caption = ".", source = "Jędruś Bułecka's private archives" }
-402 = { path = ".webp", caption = ".", source = "Jędruś Bułecka's private archives" }
-403 = { path = ".webp", caption = ".", source = "Jędruś Bułecka's private archives" }
-404 = { path = ".webp", caption = ".", source = "Jędruś Bułecka's private archives" }
-405 = { path = ".webp", caption = ".", source = "Jędruś Bułecka's private archives" }
-406 = { path = ".webp", caption = ".", source = "Jędruś Bułecka's private archives" }
-
+323 = { path = "gm-joe-legend-vs-kamil-aleksander-vs-jedrus-bulecka.webp", caption = "Gauntlet Match<br />Joe Legend vs Kamil Aleksander vs Jędruś Bułecka.", source = "Jędruś Bułecka's private archives" }
+324 = { path = "gm-doj-no-zgoda.webp", caption = "Gauntlet Match<br />Jędruś Bułecka and Joe Legend shake hands before the fight starts.", source = "Jędruś Bułecka's private archives" }
+325 = { path = "gm-kradziej-pinow.webp", caption = "Gauntlet Match<br />Kamil Aleksander tries to pin Joe Legend, before and after attempting to pin Jędruś Bułecka.", source = "Jędruś Bułecka's private archives" }
+326 = { path = "gm-daj-mi-noge-daj-mi-noge-ja-ci-nogi-dac-nie-moge.webp", caption = "Gauntlet Match<br />Referee ??? holds Kamil's foot, as Jędruś Bułecka and Joe Legend attack.", source = "Jędruś Bułecka's private archives" }
+327 = { path = "gm-a-jak-dobroniak-klepal-reka-bladea-to-sie-liczylo.webp", caption = "Gauntlet Match<br />A fan attempts a three-count with the referee's hand.", source = "Jędruś Bułecka's private archives" }
+328 = { path = "gm-zwyciestwo.webp", caption = "Gauntlet Match<br />Joe Legend celebrates his voctory with Jędruś Bułecka and some random fans.", source = "Jędruś Bułecka's private archives" }
+329 = { path = "gm-jeszcze-troche-zwyciestwa.webp", caption = "Gauntlet Match<br />Joe Legend joined in the ring by babyfaces, as the referees leave.", source = "Jędruś Bułecka's private archives" }
+330 = { path = "gm-dzisiaj-by-totalnie-nie-przeszlo.webp", caption = "Gauntlet Match<br />Pretty much everybody is in the ring now.", source = "Jędruś Bułecka's private archives" }
 
 901 = { path = "jtv-01.webp", caption = "DDW on Japanese television.", source = "DonRoid @ YouTube" }
 902 = { path = "jtv-02.webp", caption = "DDW on Japanese television.", source = "DonRoid @ YouTube" }
