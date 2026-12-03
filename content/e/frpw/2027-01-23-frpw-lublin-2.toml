@@ -1,1 +1,9 @@
 01 = { path = "frpw-lublin-2-plakat.webp", caption = "Official poster featuring [Goblin](@/w/goblin.md) and Gabriel Queen.", source = "Official FRPW Facebook" }
+02 = { path = "kalyana.webp", caption = "Image announcing [Kalyana](@/w/kalyana.md).", source = "Official FRPW Facebook" }
+03 = { path = "olgierd.webp", caption = "Image announcing [Olgierd](@/w/olgierd.md).", source = "Official FRPW Facebook" }
+04 = { path = "jakub.webp", caption = "Image announcing [Jakub](@/w/jakub.md).", source = "Official FRPW Facebook" }
+05 = { path = "goblin.webp", caption = "Image announcing [Goblin](@/w/goblin.md).", source = "Official FRPW Facebook" }
+06 = { path = "mutant.webp", caption = "Image announcing [Mutant](@/w/mutant.md).", source = "Official FRPW Facebook" }
+07 = { path = "boro.webp", caption = "Image announcing [Boro](@/w/boro.md).", source = "Official FRPW Facebook" }
+08 = { path = "oskar-alexander.webp", caption = "Image announcing [Oskar Alexander](@/w/oskar-alexander.md).", source = "Official FRPW Facebook" }
+09 = { path = "markus-paskal.webp", caption = "Image announcing [Markus Paskal](@/w/markus-paskal.md).", source = "Official FRPW Facebook" }
