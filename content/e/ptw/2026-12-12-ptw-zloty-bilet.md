@@ -42,7 +42,7 @@ has_video = false
     nc: upcoming
 - - '[Conte](@/w/conte.md)'
   - 'Damian Miller'
-    nc: upcoming
+  - nc: upcoming
 {% end %}
 
 ### Highlights
