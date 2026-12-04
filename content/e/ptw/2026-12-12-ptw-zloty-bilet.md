@@ -19,6 +19,8 @@ has_video = false
 
 * PTW began revealing the card on 1.12.2026, with [Gwiezdny Marek](@/w/gwiezdny-marek.md) vs [Kalom](@/w/kalom.md) vs [Pierre](@/w/pierre.md) in a Triple Threat Match. At the [previous show](@/e/ptw/2026-11-21-ptw-konfrontacja.md) the match between Kalom and Pierre ended in a draw and Marek, who'd insisted on being added to the fight, was named the Special Guest Referee.
 * The next day the promotion announced the Golden Ticket Four-Way Ladder Match between [Alex Brave](@/w/alex-brave.md), [Sigma Boy xD](@/w/sigma-boy.md), [Whiteblade](@/w/whiteblade.md) and [El G](@/w/el-g.md). The Golden Ticket will allow the winner to challenge any wrestler at any point of any show.
+* On 4.12.2026 PTW announced another Brave Show, dedicated to the celebration of [Vincent Caravaggio](@/w/vincent-caravaggio.md) winning the [PTW Championship](@/c/ptw-championship.md) at [Konfrontacja](@/e/ptw/2026-11-21-ptw-konfrontacja).
+* Later the same day came the announcement of [Conte](@/w/conte.md) vs Daniel Miller.
 
 ## Predicted card
 
@@ -33,6 +35,13 @@ has_video = false
   - '[Whiteblade](@/w/whiteblade.md)'
   - '[El G](@/w/el-g.md)'
   - s: Golden Ticket Four-Way Ladder Match
+    nc: upcoming
+- - '[Alex Brave](@/w/alex-brave.md)'
+  - '[Vincent Caravaggio](@/w/vincent-caravaggio.md)'
+  - g: The Brave Show
+    nc: upcoming
+- - '[Conte](@/w/conte.md)'
+  - 'Damian Miller'
     nc: upcoming
 {% end %}
 
