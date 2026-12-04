@@ -17,9 +17,36 @@ The sixth show in the "Wrestling w Twoim Mieście" (_Wrestling in Your City_) se
 
 ## Build-up
 
-* TBD
+* On 3.12.2026 FRPW announced a number of workers, without further details: [Kalyana](@/w/kalyana.md), [Olgierd](@/w/olgierd.md), [Jakub](@/w/jakub.md), [Goblin](@/w/goblin.md), [Mutant](@/w/mutant.md), [Boro](@/w/boro.md), [Oskar Alexander](@/w/oskar-alexander.md) and [Markus Paskal](@/w/markus-paskal.md).
 
-{{ skip_card() }}
+## Predicted card
+
+{% card(predicted=true) %}
+- - '[Kalyana](@/w/kalyana.md)'
+  - '???'
+  - nc: upcoming
+- - '[Olgierd](@/w/olgierd.md)'
+  - '???'
+  - nc: upcoming
+- - '[Jakub](@/w/jakub.md)'
+  - '???'
+  - nc: upcoming
+- - '[Goblin](@/w/goblin.md)'
+  - '???'
+  - nc: upcoming
+- - '[Mutant](@/w/mutant.md)'
+  - '???'
+  - nc: upcoming
+- - '[Boro](@/w/boro.md)'
+  - '???'
+  - nc: upcoming
+- - '[Oskar Alexander](@/w/oskar-alexander.md)'
+  - '???'
+  - nc: upcoming
+- - '[Markus Paskal](@/w/markus-paskal.md)'
+  - '???'
+  - nc: upcoming
+{% end %}
 
 ### Highlights
 
