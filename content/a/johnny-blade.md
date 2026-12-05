@@ -3,6 +3,13 @@ title = "Johnny Blade"
 template = "article.html"
 weight = 0
 authors = ["Krzysztof Zych"]
+[extra.gallery]
+0000 = { path = "jb-poster.webp", caption = "Movie poster", source = "filmweb.pl" }
+0001 = { path = "DSC00728.webp", caption = "[Johnny Blade](@/w/johnny-blade.md) center, with filmmakers Konrad Śniady left, and Konrad Tułak right, holding the microphone.", source = "Krzysztof Zych" }
+0002 = { path = "DSC00731.webp", caption = "[Gustav Gryffin](@/w/gustav-gryffin.md) and [Mister Z](@/w/mister-z.md) on stage after the screening.", source = "Krzysztof Zych"  }
+0003 = { path = "DSC00735_v1.webp", caption = "[Kapitan Bazooka](@/w/kapitan-bazooka.md), [Biesiad](@/w/biesiad.md) and [Gustav Gryffin](@/w/gustav-gryffin.md) on stage after the screening.", source = "Krzysztof Zych"  }
+0004 = { path = "DSC00773.webp", caption = "Filmmakers Konrad Tułak, Konrad Śniady, and [Johnny Blade](@/w/johnny-blade.md) during the panel.", source = "Krzysztof Zych"  }
+0005 = { path = "DSC00775.webp", caption = "[Johnny Blade](@/w/johnny-blade.md) and [Rob Scaffold](@/w/rob-scaffold.md) during the panel.", source = "Krzysztof Zych"  }
 +++
 
 "Johnny Blade" is a short documentary movie by Konrad Tułak and Konrad Śniady, released in 2026 at the MFF Watch Docs festival in Warsaw.
@@ -40,3 +47,4 @@ Story-wise, he was a camera operator hired by [Mandecky](@/w/jerry-mandecky.md) 
 * [Angelika Cegielska's actor profile at Teatr Wałbrzych](https://teatr.walbrzych.pl/aktor/angelika-cegielska/)
 * [Studio Munka's article](https://www.studiomunka.pl/aktualnosci,1,2151,Johnny-Blade-na-WATCH-DOCS-Swiatowa-premiera-dokumentu-Studia-Munka-SFP.html)
 * [Movie's Filmweb page](https://www.filmweb.pl/film/Johnny+Blade-2026-10138578)
+* [Crew info at FilmPolski.pl](https://filmpolski.pl/fp/index.php?film=1276425)
