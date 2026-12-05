@@ -18,7 +18,7 @@ Isnorr, previously known as Norris, is a Polish wrestler and occasional commenta
 * Years active: 2016-2025; 2026-
 * Gimmicks/ringnames:
   - Norris {{ org_badge(org='dfw') }}
-  - Isnorr {{ org_badge(orgs=['mzw', 'ppw']) }}
+  - Isnorr {{ org_badge(orgs=['mzw', 'ppw, 'ptw'']) }}
 * Trained by:
   - [Polska Akademia Wrestlingu](@/o/paw.md) (2018-2021)
   - PpW Dojo (2021-2024)
@@ -73,6 +73,10 @@ From [Mistrzowskie Rozdanie 2](@/e/ppw/2025-09-20-ppw-mistrzowskie-rozdanie-2.md
 Isnorr made a surprise return at [Teraz Albo Nigdy 2](@/e/ppw/2026-03-21-ppw-teraz-albo-nigdy-2.md), where he participated in the 25 Typa 25 Broni Battle Royal but was eliminated towards the end of the bout. He then promptly followed up by facing [Filip Fux](@/w/filip-fux.md) and [Antoni Ocean](@/w/antoni-ocean.md) in a Three Way Match at [Jeszcze Jedno](@/e/ppw/2026-04-11-ppw-jeszcze-jedno.md), vying for a spot in the Ladder Match at [Ledwo Legalne 6](@/e/ppw/2026-05-16-ppw-ledwo-legalne-6.md). After he and [Gabriel Queen](@/w/gabriel-queen.md) lost to the Rodzina/Zmowa alliance at [Hardcore Na Hucie](@/e/ppw/2026-04-25-ppw-hardcore-na-hucie.md), [Vic Golden](@/w/vic-golden.md) handed Isnorr [Rodzina's](@/tt/rodzina.md) armband, giving him time to decide on joining. At [Ledwo Legalne 6](@?e/ppw/2026-05-16-ppw-ledwo-legalne-6.md) Isnorr made his decision by laying out his tag team partner [Agentka Agatka](@/w/agentka-agatka.md) and celebrating with members of Rodzina, thus joining the stable.
 
 At [PpW Nü Wrestling](@/e/ppw/2026-07-04-ppw-nu-wrestling.md) [Oskar Alexander](@/w/oskar-alexander.md) & [Vic Golden](@/w/vic-golden.md) won the [PpW Tag Team Championship](@/c/ppw-tag-team-championship.md) vacated by [Bad Trip](@/tt/bad-trip.md) earlier at the same show. In accordance with the [Freebird Rule](@/a/freebird-rule.md), however, Isnorr was recognised as a full Champion alongside every member of Rodzina, although he never actually defended Tag Team Championship, focusing instead on teaming up with [Filip Fux](@/w/filip-fux.md) in non-championship matches, as well as helping the stable in their high-stakes matches.
+
+### Prime Time Wrestling (2026-)
+
+In December 2026 Isnorr was booked for a match against [Misiek](@/w/misiek.md) at [Złoty Bilet](@/e/ptw/2026-12-12-ptw-zloty-bilet.md), thus becoming the first active wrestler from another Polish promotion to step into PTW's ring.
 
 ## In wrestling
 
