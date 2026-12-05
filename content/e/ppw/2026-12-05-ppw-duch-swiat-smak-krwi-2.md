@@ -30,7 +30,7 @@ Duch Świąt, Smak Krwi 2 (_The Spirit of Christmas, the Taste of Blood 2_) was 
 - - '[Max Speed](@/w/max-speed.md) & [Goblin](@/w/goblin.md)'
   - '[Maverick](@/w/maverick.md) & [Sentinel](@/w/sentinel.md)'
   - s: Tag Team Match
-- - '[Agentka Agatka](@/w/agentka-agatka.md) /w Julia Rave'
+- - '[Agentka Agatka](@/w/agentka-agatka.md) w/ Julia Rave'
   - '[Kalyana](@/w/kalyana.md)'
 - - '[Oskar Alexander](@/w/oskar-alexander.md)'
   - '[Santa Isnorr](@/w/isnorr.md)'
