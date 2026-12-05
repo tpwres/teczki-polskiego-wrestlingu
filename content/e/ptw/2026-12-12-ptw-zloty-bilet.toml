@@ -35,3 +35,8 @@ source = "Official PTW Facebook"
 path = "conte-vs-damian-miller.webp"
 caption = "Image announcing [Conte](@/w/conte.md) vs Damian Miller."
 source = "Official PTW Facebook"
+
+[06]
+path = "misiek-vs-isnorr.webp"
+caption = "Image announcing [Misiek](@/w/misiek.md) vs [Isnorr](@/w/isnorr.md)."
+source = "Official PTW Facebook"

@@ -21,6 +21,7 @@ has_video = false
 * The next day the promotion announced the Golden Ticket Four-Way Ladder Match between [Alex Brave](@/w/alex-brave.md), [Sigma Boy xD](@/w/sigma-boy.md), [Whiteblade](@/w/whiteblade.md) and [El G](@/w/el-g.md). The Golden Ticket will allow the winner to challenge any wrestler at any point of any show.
 * On 4.12.2026 PTW announced another Brave Show, dedicated to the celebration of [Vincent Caravaggio](@/w/vincent-caravaggio.md) winning the [PTW Championship](@/c/ptw-championship.md) at [Konfrontacja](@/e/ptw/2026-11-21-ptw-konfrontacja.md).
 * Later the same day came the announcement of [Conte](@/w/conte.md) vs Daniel Miller.
+* 5.12.2026 saw the announcement of [Misiek](@/w/misiek.md) vs [Isnorr](@/w/isnorr.md). Not only will this be Isnorr's debut in PTW, but also this show will mark the first time an active wrestler from another Poish promotion works for Prime Time Wrestling.
 
 ## Predicted card
 
@@ -42,6 +43,9 @@ has_video = false
     nc: upcoming
 - - '[Conte](@/w/conte.md)'
   - 'Damian Miller'
+  - nc: upcoming
+- - '[Isnorr](@/w/isnorr.md)'
+  - '[Misiek](@/w/misiek.md)'
   - nc: upcoming
 {% end %}
 

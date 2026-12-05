@@ -195,6 +195,7 @@ An even more condensed version, in the form of a timeline graph covering the mod
 * [Center of Wrestling](@/o/cow.md) is established.
 * Arkadiusz Pawłowski exits [Prime Time Wrestling](@/o/ptw.md), [Łukasz Okoński](@/w/lukasz-okonski.md) becomes the sole owner of PTW.
 * PpW holds Poland's first [all-female Battle Royal](@/e/ppw/2026-10-10-ppw-brutality.md).
+* [Isnorr](@/w/isnorr.md) becomes the first active wrestler from another Polish promotion to make an appearance for [Prime Time Wrestling](@/o/ptw.md).
 
 #### 2027
 
