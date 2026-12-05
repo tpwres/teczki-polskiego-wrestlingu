@@ -74,7 +74,7 @@ Isnorr made a surprise return at [Teraz Albo Nigdy 2](@/e/ppw/2026-03-21-ppw-ter
 
 At [PpW Nü Wrestling](@/e/ppw/2026-07-04-ppw-nu-wrestling.md) [Oskar Alexander](@/w/oskar-alexander.md) & [Vic Golden](@/w/vic-golden.md) won the [PpW Tag Team Championship](@/c/ppw-tag-team-championship.md) vacated by [Bad Trip](@/tt/bad-trip.md) earlier at the same show. In accordance with the [Freebird Rule](@/a/freebird-rule.md), however, Isnorr was recognised as a full Champion alongside every member of Rodzina, although he never actually defended Tag Team Championship, focusing instead on teaming up with [Filip Fux](@/w/filip-fux.md) in non-championship matches, as well as helping the stable in their high-stakes matches.
 
-### Prime Time Wrestling (2026-)
+### Prime Time Wrestling (2026-present)
 
 In December 2026 Isnorr was booked for a match against [Misiek](@/w/misiek.md) at [Złoty Bilet](@/e/ptw/2026-12-12-ptw-zloty-bilet.md), thus becoming the first active wrestler from another Polish promotion to step into PTW's ring.
 
