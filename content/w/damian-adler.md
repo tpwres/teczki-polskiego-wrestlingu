@@ -14,7 +14,7 @@ Damian Adler is a Polish wrestler best known for his work for [Prime Time Wrestl
 
 * Years active: 2025-present
 * Gimmicks/nicknames:
-  - Damian Adler{{ org_badge(orgs=['ptw']) }} (2025-)
+  - Damian Adler{{ org_badge(orgs=['ptw', 'ppw']) }} (2025-)
 * Trained by:
   - [Szkoła Wrestlingu KPW](@/o/szkola-kpw.md) (2019-2023)
   - Westside Xtreme Wrestling Academy (2024-)
@@ -32,7 +32,7 @@ After training with wXw for a few years, Damian moved to [Prime Time Wrestling](
 
 Adler quietly [left PTW](@/a/ptw-exits.md) on 6.07.2026.
 
-### PpW Ewenement Wrestling
+### PpW Ewenement Wrestling (2026-)
 
 Adler made a surprise debut for [PpW](@/o/ppw.md) in November 2026 at [Skok Na Kraków](@/e/ppw/2026-11-21-ppw-skok-na-krakow.md), where he took part in a Four-Way Match, but lost.
 
