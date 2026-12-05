@@ -18,7 +18,7 @@ Isnorr, previously known as Norris, is a Polish wrestler and occasional commenta
 * Years active: 2016-2025; 2026-
 * Gimmicks/ringnames:
   - Norris {{ org_badge(org='dfw') }}
-  - Isnorr {{ org_badge(orgs=['mzw', 'ppw, 'ptw'']) }}
+  - Isnorr {{ org_badge(orgs=['mzw', 'ppw', 'ptw']) }}
 * Trained by:
   - [Polska Akademia Wrestlingu](@/o/paw.md) (2018-2021)
   - PpW Dojo (2021-2024)
