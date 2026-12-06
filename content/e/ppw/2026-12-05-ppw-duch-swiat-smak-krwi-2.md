@@ -13,7 +13,7 @@ has_video = false
 [extra.gallery]
 +++
 
-Duch Świąt, Smak Krwi 2 (_The Spirit of Christmas, the Taste of Blood 2_) is an upcoming event by [PpW Ewenement Wrestling](@/o/ppw.md) set to take place at [Mińska&nbsp;65](@/v/minska-65.md) in Warsaw. It will be PpW's third Christmas-themed show, following [Barszcz z Krzesłami](@/e/ppw/2024-12-06-ppw-hardcore-friday-barszcz-z-krzeslami.md) and the first [Duch Świąt, Smak Krwi](@/e/ppw/2025-12-06-ppw-duch-swiat-smak-krwi.md).
+Duch Świąt, Smak Krwi 2 (_The Spirit of Christmas, the Taste of Blood 2_) was an event by [PpW Ewenement Wrestling](@/o/ppw.md) that took place at [Mińska&nbsp;65](@/v/minska-65.md) in Warsaw. It was PpW's third Christmas-themed show, following [Barszcz z Krzesłami](@/e/ppw/2024-12-06-ppw-hardcore-friday-barszcz-z-krzeslami.md) and the first [Duch Świąt, Smak Krwi](@/e/ppw/2025-12-06-ppw-duch-swiat-smak-krwi.md).
 
 ## Build-up
 
@@ -24,9 +24,29 @@ Duch Świąt, Smak Krwi 2 (_The Spirit of Christmas, the Taste of Blood 2_) is a
 * On 1.12.2026 PpW announced a Hardcore Tag Team Match between [Emil Völler](@/w/emil-voeller.md) & [Jakub](@/w/jakub.md) and [Olgierd](@/w/olgierd.md) & [Nick Schreier](@/w/nick-schreier.md).
 * The next day came the announcement of [Max Speed](@/w/max-speed.md) & [Goblin](@/w/goblin.md) vs [Maverick](@/w/maverick.md) & [Sentinel](@/w/sentinel.md) in a Tag Team Match.
 
-## Predicted card
+## Card
 
-{% card(predicted=true) %}
+{% card() %}
+- - '[Max Speed](@/w/max-speed.md) & [Goblin](@/w/goblin.md)'
+  - '[Maverick](@/w/maverick.md) & [Sentinel](@/w/sentinel.md)'
+  - s: Tag Team Match
+- - '[Agentka Agatka](@/w/agentka-agatka.md) w/ Julia Rave'
+  - '[Kalyana](@/w/kalyana.md)'
+- - '[Oskar Alexander](@/w/oskar-alexander.md)'
+  - '[Santa Isnorr](@/w/isnorr.md)'
+  - '[Santa Biesiad](@/w/biesiad.md)'
+  - g: Oskar sings karaoke, Santa Biesiad gives presents to fans.
+- - '[Oskar Alexander](@/w/oskar-alexander.md)'
+  - '[Biesiad Strong](@/w/biesiad.md), [Isnorr](@/w/isnorr.md)'
+  - s: Handicap Match
+- - '[Rodzina](@/tt/rodzina.md): [Filip Fux](@/w/filip-fux.md) & [Vic Golden](@/w/vic-golden.md)'
+  - '[Boro](@/w/boro.md) & [Muti](@/w/mutant.md)'
+  - s: Tag Team Match
+    nc: Double Count-Out
+- - '[Emil Völler](@/w/emil-voeller.md) & [Jakub](@/w/jakub.md)'
+  - '[Olgierd](@/w/olgierd.md) w/ [Rozalia Nyx](@/w/rozalia-nyx.md) & [Hardcore Schreier](@/w/nick-schreier.md)'
+  - s: Hardcore Tag Team Match
+    nc: Zysiu jeszcze nie napisał :P
 - - '[Bartosz Plata](@/w/plata.md)'
   - '[Antoni Ocean](@/w/antoni-ocean.md)'
   - s: First Blood Match
@@ -35,23 +55,15 @@ Duch Świąt, Smak Krwi 2 (_The Spirit of Christmas, the Taste of Blood 2_) is a
   - '[Laurance Roman](@/w/laurance-roman.md)'
   - c: '[PpW Championship](@/c/ppw-championship.md)'
     nc: upcoming
-- - '[Rodzina](@/tt/rodzina.md): [Filip Fux](@/w/filip-fux.md) & [Vic Golden](@/w/vic-golden.md)'
-  - '[Boro](@/w/boro.md) & [Muti](@/w/mutant.md)'
-  - s: Tag Team Match
-    nc: upcoming
-- - '[Emil Völler](@/w/emil-voeller.md) & [Jakub](@/w/jakub.md)'
-  - '[Olgierd](@/w/olgierd.md) & [Nick Schreier](@/w/nick-schreier.md)'
-  - s: Hardcore Tag Team Match
-    nc: upcoming
-- - '[Max Speed](@/w/max-speed.md) & [Goblin](@/w/goblin.md)'
-  - '[Maverick](@/w/maverick.md) & [Sentinel](@/w/sentinel.md)'
-  - s: Tag Team Match
-    nc: upcoming
+- credits:
+    Referee: '[Sędzia Alan](@/w/sedzia-alan.md), [Sędzia Seweryn](@/w/sedzia-seweryn.md)'
+    Ring announcer: '[Michael HT](@/w/michael-ht.md)'
 {% end %}
 
 ### Highlights
 
-* TBD
+* The show had a limited capacity and number of tickets.
+* Per Olgierd's stipulation, [Mister Z](@/w/mister-z.md) must dissolve [Zmowa](@/tt/zmowa.md) and is prohibited from founding new factions.
 
 ## References
 
