@@ -38,8 +38,8 @@ has_video = false
   - '[Maverick](@/w/maverick.md)'
   - '[Sentinel](@/w/sentinel.md)'
   - s: 'Najlepsi Z Najlepszych Qualifying Triple Threat Match'
-- - 'Kolektyw: [Olgierd](@/w/olgierd.md) & [Jakub](@/w/jakub.md)'
-  - '[Biuro Platowe](@/tt/biuro-prasowe.md): [Bartosz Plata](@/w/plata.md) & [adept Sawo](@/w/sawo.md) w/ [Tony Sheen](@/w/riverman.md)'
+- - 'Kolektyw: [Olgierd](@/w/olgierd.md) & ["Fox" Jakub](@/w/jakub.md)'
+  - '[Biuro Platowe](@/tt/biuro-prasowe.md): [Bartosz Plata](@/w/plata.md) & [Sawo Plata](@/w/sawo.md) w/ [Tony Sheen](@/w/riverman.md)'
   - s: Tag Team Match
 - - '[Markus Paskal](@/w/markus-paskal.md)'
   - '[Goblin](@/w/goblin.md)'
