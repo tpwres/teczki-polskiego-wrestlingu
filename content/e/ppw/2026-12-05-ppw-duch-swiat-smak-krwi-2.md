@@ -62,6 +62,7 @@ Duch Świąt, Smak Krwi 2 (_The Spirit of Christmas, the Taste of Blood 2_) was 
 
 ### Highlights
 
+* The show had a limited capacity and number of tickets.
 * Per Olgierd's stipulation, [Mister Z](@/w/mister-z.md) must dissolve [Zmowa](@/tt/zmowa.md) and is prohibited from founding new factions.
 
 ## References
