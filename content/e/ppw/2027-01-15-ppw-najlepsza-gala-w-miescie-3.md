@@ -16,9 +16,16 @@ Najlepsza Gala W Mieście 3 (_The Best Show in Town 3_) is an upcoming event by 
 
 ## Build-up
 
-* TBD
+* The first match to be announced - on 7.12.2026 - was a Last Man Standing between [Oskar Alexander](@/w/oskar-alexander.md) and [Biesiad Strong](@/w/biesiad.md).
 
-{{ skip_card() }}
+## Predicted card
+
+{% card(predicted=true) %}
+- - '[Oskar Alexander](@/w/oskar-alexander.md)'
+  - '[Biesiad Strong](@/w/biesiad.md)'
+  - s: Last Man Standing
+    nc: upcoming
+{% end %}
 
 ### Highlights
 
