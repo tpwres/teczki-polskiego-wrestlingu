@@ -108,7 +108,7 @@ On December 15th, 2025, Johnny Blade was announced to take part in PpW's excursi
 
 On 15th September 2026 the Wiliam Horzyca Theatre in Toruń [announced][oto-jest-pytanie] that [Biesiad](@/w/biesiad.md) and Johnny Blade - billed for the "wrestling" part of the production, under their ring names - would guest-star in their stage adaptation of William Shakespeare's classic play, Titus Andronicus.
 
-On 12th November 2026 Johnny posted an Instagram story containing a link to a [website][film-jb] promoting a 30 minute documentary, titled _Johnny Blade_. The film's teaser trailer covered a part of Johnny's career, blending it with his private life. The film is set to premiere on 4th December 2026 at the 26th edition of Watch Docs Film Festival.
+On 12th November 2026 Johnny posted an Instagram story containing a link to a [website][film-jb] promoting a 30 minute documentary, titled simply [_Johnny Blade_](@/a/johnny-blade.md). The film's teaser trailer covered a part of Johnny's career, blending it with his private life. The film premiered on 4th December 2026 at the 26th edition of Watch Docs Film Festival.
 
 ## In wrestling
 
