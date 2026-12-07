@@ -30,43 +30,53 @@ Duch Świąt, Smak Krwi 2 (_The Spirit of Christmas, the Taste of Blood 2_) was 
 - - '[Max Speed](@/w/max-speed.md) & [Goblin](@/w/goblin.md)'
   - '[Maverick](@/w/maverick.md) & [Sentinel](@/w/sentinel.md)'
   - s: Tag Team Match
+- - '[Bartosz Plata](@/w/plata.md)'
+  - '[Antoni Ocean](@/w/antoni-ocean.md)'
+  - s: First Blood Match
 - - '[Agentka Agatka](@/w/agentka-agatka.md) w/ Julia Rave'
   - '[Kalyana](@/w/kalyana.md)'
 - - '[Oskar Alexander](@/w/oskar-alexander.md)'
   - '[Santa Isnorr](@/w/isnorr.md)'
   - '[Santa Biesiad](@/w/biesiad.md)'
-  - g: Oskar sings karaoke, Santa Biesiad gives presents to fans.
-- - '[Oskar Alexander](@/w/oskar-alexander.md)'
-  - '[Biesiad Strong](@/w/biesiad.md), [Isnorr](@/w/isnorr.md)'
-  - s: Handicap Match
+  - g: Oskar sings, Santa Isnorr cancels Christmas, Santa Biesiad comes in with gifts
+- - '[Santa Isnorr](@/w/isnorr.md) w/ [Oskar Alexander](@/w/oskar-alexander.md)'
+  - '[Santa Biesiad](@/w/biesiad.md)'
+  - s: Impromptu Handicap Match
 - - '[Rodzina](@/tt/rodzina.md): [Filip Fux](@/w/filip-fux.md) & [Vic Golden](@/w/vic-golden.md)'
   - '[Boro](@/w/boro.md) & [Muti](@/w/mutant.md)'
   - s: Tag Team Match
     nc: Double Count-Out
-- - '[Emil Völler](@/w/emil-voeller.md) & [Jakub](@/w/jakub.md)'
-  - '[Olgierd](@/w/olgierd.md) w/ [Rozalia Nyx](@/w/rozalia-nyx.md) & [Hardcore Schreier](@/w/nick-schreier.md)'
+- - '[Olgierd](@/w/olgierd.md) w/ [Rozalia Nyx](@/w/rozalia-nyx.md) & [Hardcore Schreier](@/w/nick-schreier.md)'
+  - '[Emil Völler](@/w/emil-voeller.md) & [Jakub](@/w/jakub.md)'
   - s: Hardcore Tag Team Match
-    nc: Zysiu jeszcze nie napisał :P
-- - '[Bartosz Plata](@/w/plata.md)'
-  - '[Antoni Ocean](@/w/antoni-ocean.md)'
-  - s: First Blood Match
-    nc: upcoming
 - - '[Gabriel Queen](@/w/gabriel-queen.md)(c)'
   - '[Laurance Roman](@/w/laurance-roman.md)'
   - c: '[PpW Championship](@/c/ppw-championship.md)'
-    nc: upcoming
 - credits:
-    Referee: '[Sędzia Alan](@/w/sedzia-alan.md), [Sędzia Seweryn](@/w/sedzia-seweryn.md)'
+    Host, Ring Announcer: '[Michael HT](@/w/michael-ht.md)'
+    Referee: 'Sędzia Alan (WSW), [Sędzia Seweryn](@/w/sedzia-seweryn.md)'
     Ring announcer: '[Michael HT](@/w/michael-ht.md)'
 {% end %}
 
 ### Highlights
 
-* The show had a limited capacity and number of tickets.
-* Per Olgierd's stipulation, [Mister Z](@/w/mister-z.md) must dissolve [Zmowa](@/tt/zmowa.md) and is prohibited from founding new factions.
+* The show was advertised as having a limited supply of tickets, and was held in a new venue in the Mińska complex, a fairly nondescript gray hall.
+* Debuting as a referee for PpW was FRPW's Sędzia Alan (not KPW's [Sędzia Alan](@/w/sedzia-alan.md)), previously seen in various crew roles around the ring.
+* The audience produced two very new and very Christmasy chants during the show. One was a version of Jingle Bells with "PpW" replacing each word, and the other was them shouting "Magia Świąt!" (_Holiday Magic!_) for high-impact holiday-themed moments in the ring.
+* Michael HT hyped up the crowd for "your favourite man in red", only for Oskar to strut in to a chorus of boos. He then took a microphone, and sang a short cover of Mariah Carey's "All I Want For Christmas", in which he criticized PpW's fans for poor hygiene, and then wished everybody Merry Christmas from his stable [Rodzina](@/tt/rodzina.md).
+* He was then followed by a very tall figure dressed as Santa, who first gave out Christmas postcards featuring all members of Rodzina. But the postcards' backs weren't as serene - they had handwritten insults against the fans and PpW. This was Isnorr, who promptly declared Christmas to be canceled, along with the rest of the show, and motioned for fans to exit the building.
+* Then a [Christmasy version of Thunderstruck](https://youtu.be/ZeYRWBrxJuA?si=SqCF370LZbVXfuC6) could be heard, soon followed by a second, gray bearded Santa, this time bearing a sack with gifts that he gave away standing on a ladder. The gifts included T-shirts thrown carelessly into the crowd, and beer cans, thrown with more care. The last can he opened himself. Soon after, a brawl ensued, turned into an official match with no further announcements after a couple of minutes, complete with referee and bell. A gift-wrapped table was also put to use, but proved very hard to break.
+* For the next match, Rodzina entered wearing Christmas-themed pyjamas. During the match, Mutant also received a present from an actual elf - [Kondzio](@/w/kondzio-the-cannonball.md) delivered his favourite snow shovel, put to good use against the opponents. However, the match devolved into a brawl in the crowd, and the referee was forced to call a tie.
+* When Jakub and Emil entered the ring, host Michael HT relayed Emil's "important message": that Warsaw has been, and forever will be, a city belonging to the Germans. This was met with patriotic "Polska, Biało-Czerwoni" singing, and the typical "Reparacje" chant.
+* Nick Schreier debuted here in his "Hardcore Schreier", Sandman-inspired character, lit cigarette in mouth, kendo stick in one hand, beer in the other. Olgierd also lit a cig, but producing it from Rozalia's bra.
+* Schreier managed to take himself out with a chair rebounding against the ropes, when Emil dodged his attack. Two boxes of Christmas baubles were spilled to the ring, by Olgierd, but ultimately he took the damage (and the baubles survived). Later, Schreier returned to the ring to save Olgierd from being put through a table, wielding a "C-5 Drive straight ahead, do not turn left or right" sign, which commentary Gustav called "nakaz jazdy z kurwami".
+* Per Olgierd's stipulation, should he win their match at [Prawo Ulicy](@/e/ppw/2027-01-30-ppw-prawo-ulicy.md), [Mister Z](@/w/mister-z.md) must dissolve [Zmowa](@/tt/zmowa.md) and is prohibited from establishing new factions in PpW.
+* Laurance Roman was largely unfamiliar to the crowd, despite appearing earlier that year for PpW at [Inicjatywa Wrestling](@/e/ppw/2026-06-13-ppw-inicjatywa-wrestling.md) earlier that year in Poznań, then teaming with Schreier against Rodzina. The crowd initially reacted negatively, like for another German heel, and he played it up by disrespecting host Michael HT. He made up for it during the match, and post-match in a show of respect by Queen.
+* After the match, Gabriel cut a promo, listing his opponents this year, including Chris Brooks. He also listed Mister Z, and asked the crowd (who immediately started chanting "Mister Zjeb"), to respect the Christmas magic and give it a rest. Then he plugged two upcoming shows next year: [Katowice](@/e/ppw/2027-01-15-ppw-najlepsza-gala-w-miescie-3.md), and "here behind this wall, in Labo", [Prawo Ulicy](@/e/ppw/2027-01-30-ppw-prawo-ulicy.md). 
 
 ## References
 
+* [Video on PpW VOD](https://ppw-ewenementpl.vhx.tv/ppw-live/videos/ppw-duch-swiat-smak-krwi-2-1) (requires paid subscription)
 * [Cagematch event page](https://www.cagematch.net/r/?id=1&nr=465060)
 * [Official Facebook post announcing the event](https://www.facebook.com/OficjalnePPW/posts/pfbid02PWydDGCyPiCLy1kqQ5pjGyPPBAR8WndbydjjVj16KKGYuNcdQoo1caFAHMFtFanul)
 
