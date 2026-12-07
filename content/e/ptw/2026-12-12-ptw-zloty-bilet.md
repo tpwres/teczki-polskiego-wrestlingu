@@ -22,6 +22,7 @@ has_video = false
 * On 4.12.2026 PTW announced another Brave Show, dedicated to the celebration of [Vincent Caravaggio](@/w/vincent-caravaggio.md) winning the [PTW Championship](@/c/ptw-championship.md) at [Konfrontacja](@/e/ptw/2026-11-21-ptw-konfrontacja.md).
 * Later the same day came the announcement of [Conte](@/w/conte.md) vs Daniel Miller.
 * 5.12.2026 saw the announcement of [Misiek](@/w/misiek.md) vs [Isnorr](@/w/isnorr.md). Not only will this be Isnorr's debut in PTW, but also this show will mark the first time an active wrestler from another Poish promotion works for Prime Time Wrestling.
+* On 7.12.2026 PTW announced [Disco Pablo](@/w/disco-pablo.md) vs [Schwarzmann](@/w/schwarzmann.md) and, a couple hours later, Red Jack vs [Schwarzmann](@/w/schwarzmann.md). Red Jack was last seen at [Dziedzictwo](@/e/ptw/2026-06-27-ptw-dziedzictwo.md).
 
 ## Predicted card
 
@@ -46,6 +47,12 @@ has_video = false
   - nc: upcoming
 - - '[Isnorr](@/w/isnorr.md)'
   - '[Misiek](@/w/misiek.md)'
+  - nc: upcoming
+- - '[Disco Pablo](@/w/disco-pablo.md)'
+  - '[Schwarzmann](@/w/schwarzmann.md)'
+  - nc: upcoming
+- - 'Red Jack'
+  - '[Polski Niedźwiedź](@/w/polski-niedzwiedz.md)'
   - nc: upcoming
 {% end %}
 
