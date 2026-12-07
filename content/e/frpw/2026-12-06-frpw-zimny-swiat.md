@@ -70,12 +70,12 @@ has_video = false
 * [Istociarz](@/w/istociarz.md) announced Plata & Sawo as "Biuro Platowe" (_Plata Office_) rather than "Biuro Prasowe" (_Press Office_).
 * [Tony Sheen](@/w/riverman.md) came out with his [MZW Championship](@/c/mzw-championship.md), and was announced as the Champion, while Plata and Sawo entered together doing their comedic Bushwhacker walk.
 * Sheen blamed Sawo for losing the match. Plata defended his partner for a while, before attacking him together with Tony.
-* [Markus Paskal](@/w/markus-paskal.md) name-dropped [Adam Wong](@/w/adam-wong.md) as the co-creator of the Tiger Lockjaw Challenge ("the Polish kung-fu master"). He asked Goblin to set up properly for the challenge, which included sitting down first, then laying down. Goblin, increasingly impatient, resisted further manipulation until Paskal told him "the Lockjaw Challenge is a regular match!" then tried a quick roll-up. Later on, Paskal did apply a painful nerve pinch to Goblin, calling it the Lockjaw; Goblin almost passed out but recovered.
+* [Markus Paskal](@/w/markus-paskal.md) name-dropped [Adam Wong](@/w/adam-wong.md) as the co-creator of the Tiger Lockjaw Challenge ("the Polish kung-fu master"). He asked Goblin to set up properly for the challenge, which included sitting down first, then laying down. Goblin, increasingly impatient, resisted further manipulation until Paskal told him "the Lockjaw Challenge is a regular match!" then tried a quick roll-up. Later on, Paskal did apply a painful nerve pinch to Goblin, calling it the Lockjaw; Goblin almost passed out, but recovered.
 * [Oskar Alexander](@/w/oskar-alexander.md) entered riding a pallet jack to the ring, like a scooter.
 * [Sędzia Seweryn](@/w/sedzia-seweryn.md) kicked [Oskar Haller](@/w/oskar-haller.md) out for interfering in the match. Oskar later came back wearing a disguise (his regular winter jacket) and hit [Kalyana](@/w/kalyana.md) with the wXw Academy Championship while the ref was not looking, allowing [Emil Völler](@/w/emil-voeller.md) to retain.
-* The crew was very quick in removing ring ropes for the main event, taking about a minute to do so.
-* Jacob Crane sat out the [previous event](@/e/frpw/2026-11-28-frpw-krasnystaw.md) due to an injured hand, which he held in a sling. But for this event, he risked fighting without it, which he later explained in a closing promo. He also said that it was important for him to return to Wrocław, thanked the crowd for support, and invited them for [Valentines Day](@/e/frpw/2027-02-14-frpw-milosc-to-wrestling.md) next year, also in Czasoprzestrzeń.
+* The crew was very quick in removing ring ropes for the main event, taking only about a minute to do so.
+* Jacob Crane sat out the [previous event](@/e/frpw/2026-11-28-frpw-krasnystaw.md) due to an injured hand, which he held in a sling. For this event, however, he risked fighting without it, which he later explained in a closing promo. He also said that it was important for him to return to Wrocław, thanked the crowd for their support, and invited them to the [Valentines Day show](@/e/frpw/2027-02-14-frpw-milosc-to-wrestling.md) next year, also in Czasoprzestrzeń.
 
 ## References
 
-* TBD
+* [Cagematch event page](https://www.cagematch.net/?id=1&nr=469393)
