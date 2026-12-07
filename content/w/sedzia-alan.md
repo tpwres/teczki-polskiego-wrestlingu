@@ -9,7 +9,7 @@ skip_event_gallery = true
 country = ["PL"]
 +++
 
-Sędzia Alan is a Polish wrestling referee working for [Kombat Pro Wrestling](@/o/kpw.md) since [Arena 31](@/e/kpw/2026-01-16-kpw-arena-31.md). He also ocassionally works for [Legacy of Wrestling](@/o/low.md) and [PpW Ewenement Wrestling](@/o/ppw.md).
+Sędzia Alan is a Polish wrestling referee working for [Kombat Pro Wrestling](@/o/kpw.md) since [Arena 31](@/e/kpw/2026-01-16-kpw-arena-31.md). He also ocassionally works for [Legacy of Wrestling](@/o/low.md).
 
 ## Basic info
 
