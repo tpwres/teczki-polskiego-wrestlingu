@@ -13,7 +13,7 @@ has_video = false
 [extra.gallery]
 +++
 
-"Zimny Świat" (_The Cold World_) is an upcoming show by [Fundacja Rozwoju Polskiego Wrestlingu](@/o/frpw.md). It is the first wrestling show to return to [Czasoprzestrzeń](@/v/czasoprzestrzen.md) since [MZW+PpW: Żadnych Granic](@/e/mzw/2023-09-23-mzw_ppw-zadnych-granic.md) in 2023.
+"Zimny Świat" (_The Cold World_) was a show by [Fundacja Rozwoju Polskiego Wrestlingu](@/o/frpw.md). It is the first wrestling show to return to [Czasoprzestrzeń](@/v/czasoprzestrzen.md) since [MZW+PpW: Żadnych Granic](@/e/mzw/2023-09-23-mzw_ppw-zadnych-granic.md) in 2023.
 
 ## Build-up
 
@@ -26,43 +26,56 @@ has_video = false
 * Later the same day two members of [Rodzina](@/tt/rodzina.md) - [Oskar Alexander](@/w/oskar-alexander.md) and [Vic Golden](@/w/vic-golden.md) - were announced to face one another in a qualifying match for the Najlepsi Z Najlepszych tournament.
 * On 2.12.2026 FRPW announced that [Markus Paskal](@/w/markus-paskal.md) issues a Tiger Lockjaw Challenge (_Wyzwanie Szczękościsku Tygrysa_).
 
-## Predicted card
+## Card
 
-{% card(predicted=true) %}
-- - 'Kolektyw: [Olgierd](@/w/olgierd.md) & [Jakub](@/w/jakub.md)'
-  - '[Biuro Prasowe](@/tt/biuro-prasowe.md): [Bartosz Plata](@/w/plata.md) & [Tony Sheen](@/w/riverman.md)'
+{% card() %}
+- - 'PSY.CHO: [Tomczak](@/w/tomczak.md) & [Stowarzysz](@/w/stowarzysz.md) w/ [Monster High Suzie](@/w/monster-high-suzie.md)'
+  - '[Szymon Dragan](@/w/szymon-dragan.md) & Stefan'
   - s: Tag Team Match
-    nc: upcoming
-- - '[Dieter Schwartz](@/w/dieter-schwartz.md)'
-  - '[Jacob Crane](@/w/jacob-crane.md)'
-  - s: No Ropes Match
-    nc: upcoming
-- - '[Boro](@/w/boro.md) & [Muti](@/w/mutant.md)'
-  - 'The Grind: [Laurance Roman](@/w/laurance-roman.md) & [Nick Schreier](@/w/nick-schreier.md)'
-  - s: Tag Team Match
-    nc: upcoming
+    n: Pre-show 
+- - '[Gustav Gryffin](@/w/gustav-gryffin.md)'
+  - g: Gustav declares the next match a Triple Threat.
 - - '[Max Speed](@/w/max-speed.md)'
   - '[Maverick](@/w/maverick.md)'
-  - s: 'Najlepsi Z Najlepszych Qualifying Match'
-    nc: upcoming
-- - '[Kalyana](@/w/kalyana.md)'
-  - '[Emil Völler](@/w/emil-voeller.md)(c)'
-  - c: wXw Academy Championship
-    nc: upcoming
+  - '[Sentinel](@/w/sentinel.md)'
+  - s: 'Najlepsi Z Najlepszych Qualifying Triple Threat Match'
+- - 'Kolektyw: [Olgierd](@/w/olgierd.md) & ["Fox" Jakub](@/w/jakub.md)'
+  - '[Biuro Platowe](@/tt/biuro-prasowe.md): [Bartosz Plata](@/w/plata.md) & [Sawo Plata](@/w/sawo.md) w/ [Tony Sheen](@/w/riverman.md)'
+  - s: Tag Team Match
+- - '[Markus Paskal](@/w/markus-paskal.md)'
+  - '[Goblin](@/w/goblin.md)'
+  - s: Tiger Lockjaw Challenge
 - - '[Oskar Alexander](@/w/oskar-alexander.md)'
   - '[Vic Golden](@/w/vic-golden.md)'
   - s: 'Najlepsi Z Najlepszych Qualifying Match'
-    nc: upcoming
-- - '[Markus Paskal](@/w/markus-paskal.md)'
-  - '???'
-  - s: Tiger Lockjaw Challenge
-    nc: upcoming
+    r: Submission
+- - '[Gabriel Queen](@/w/gabriel-queen.md)'
+  - g: Queen is added to the Best of the Best tournament.
+- - 'The Grind: [Laurance Roman](@/w/laurance-roman.md) & [Nick Schreier](@/w/nick-schreier.md)'
+  - '[Boro](@/w/boro.md) & [Muti](@/w/mutant.md)'
+  - s: Tag Team Match
+- - '[Emil Völler](@/w/emil-voeller.md)(c) w/ [Oskar Haller](@/w/oskar-haller.md)'
+  - '[Kalyana](@/w/kalyana.md)'
+  - c: wXw Academy Championship
+- - '[Jacob Crane](@/w/jacob-crane.md)'
+  - '["Catch Connoiseur" Dieter Schwartz](@/w/dieter-schwartz.md)'
+  - s: No Ropes Match
+- credits:
+    Host, Ring Announcer: '[Istociarz](@/w/istociarz.md)'
+    Referee: '[Sędzia Seweryn](@/w/sedzia-seweryn.md), [Sędzia Michał](@/w/sedzia-michal.md)'
 {% end %}
 
 ### Highlights
 
-* TBD
+* [Istociarz](@/w/istociarz.md) announced Plata & Sawo as "Biuro Platowe" (_Plata Office_) rather than "Biuro Prasowe" (_Press Office_).
+* [Tony Sheen](@/w/riverman.md) came out with his [MZW Championship](@/c/mzw-championship.md), and was announced as the Champion, while Plata and Sawo entered together doing their comedic Bushwhacker walk.
+* Sheen blamed Sawo for losing the match. Plata defended his partner for a while, before attacking him together with Tony.
+* [Markus Paskal](@/w/markus-paskal.md) name-dropped [Adam Wong](@/w/adam-wong.md) as the co-creator of the Tiger Lockjaw Challenge ("the Polish kung-fu master"). He asked Goblin to set up properly for the challenge, which included sitting down first, then laying down. Goblin, increasingly impatient, resisted further manipulation until Paskal told him "the Lockjaw Challenge is a regular match!" then tried a quick roll-up. Later on, Paskal did apply a painful nerve pinch to Goblin, calling it the Lockjaw; Goblin almost passed out, but recovered.
+* [Oskar Alexander](@/w/oskar-alexander.md) entered riding a pallet jack to the ring, like a scooter.
+* [Sędzia Seweryn](@/w/sedzia-seweryn.md) kicked [Oskar Haller](@/w/oskar-haller.md) out for interfering in the match. Oskar later came back wearing a disguise (his regular winter jacket) and hit [Kalyana](@/w/kalyana.md) with the wXw Academy Championship while the ref was not looking, allowing [Emil Völler](@/w/emil-voeller.md) to retain.
+* The crew was very quick in removing ring ropes for the main event, taking only about a minute to do so.
+* Jacob Crane sat out the [previous event](@/e/frpw/2026-11-28-frpw-krasnystaw.md) due to an injured hand, which he held in a sling. For this event, however, he risked fighting without it, which he later explained in a closing promo. He also said that it was important for him to return to Wrocław, thanked the crowd for their support, and invited them to the [Valentines Day show](@/e/frpw/2027-02-14-frpw-milosc-to-wrestling.md) next year, also in Czasoprzestrzeń.
 
 ## References
 
-* TBD
+* [Cagematch event page](https://www.cagematch.net/?id=1&nr=469393)
