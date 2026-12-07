@@ -40,3 +40,13 @@ source = "Official PTW Facebook"
 path = "misiek-vs-isnorr.webp"
 caption = "Image announcing [Misiek](@/w/misiek.md) vs [Isnorr](@/w/isnorr.md)."
 source = "Official PTW Facebook"
+
+[07]
+path = "disco-pablo-vs-schwarzmann.webp"
+caption = "Image announcing [Disco Pablo](@/w/disco-pablo.md) vs [Schwarzmann](@/w/schwarzmann.md)."
+source = "Official PTW Facebook"
+
+[08]
+path = "red-jack-vs-niewycentrowany-tekst.webp"
+caption = "Image announcing Red Jack vs [Polski Niedźwiedź](@/w/polski-niedzwiedz.md)."
+source = "Official PTW Facebook"
