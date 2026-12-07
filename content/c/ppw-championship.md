@@ -349,7 +349,6 @@ Immediately after Biesiad won the title match at Ledwo Legalne IV, Mister Z gran
   - s: Singles Match
     en: '[PpW: Duch Świąt, Smak Krwi 2](@/e/ppw/2026-12-05-ppw-duch-swiat-smak-krwi-2.md)'
     ed: '2026-12-05'
-    nc: upcoming
 {% end %}
 
 ## References
