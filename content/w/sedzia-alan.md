@@ -15,7 +15,7 @@ Sędzia Alan is a Polish wrestling referee working for [Kombat Pro Wrestling](@/
 
 * Years active: 2026-
 * Gimmicks/nicknames:
-  - Sędzia Alan {{ org_badge(orgs=['kpw', 'low', 'ppw']) }}
+  - Sędzia Alan {{ org_badge(orgs=['kpw', 'low']) }}
  
 ## Professional wrestling career
 
@@ -26,10 +26,6 @@ Sędzia Alan debuted at [Arena 31](@/e/kpw/2026-01-16-kpw-arena-31.md), where he
 ### Legacy of Wrestling (2026-present)
 
 Sędzia Alan made his first appearance for [Legacy of Wrestling](@/o/low.md) at [What's in the Box?](@/e/low/2026-10-24-low-7.md), where he shared his duties with [Sędzia Sewi](@/w/sedzia-seweryn.md).
-
-### PpW Ewenement Wrestling (2026-present)
-
-Alan debuted for [PpW](@/o/ppw.md) at [Duch Świąt, Smak Krwi 2](@/e/ppw/2026-12-05-ppw-duch-swiat-smak-krwi-2.md).
 
 ## Internet presence
 
