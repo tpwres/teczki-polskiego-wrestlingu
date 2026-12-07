@@ -71,6 +71,7 @@ has_video = false
 * Sheen blamed Sawo for losing the match. Plata defended his partner for a while, before attaking him together with Tony.
 * [Markus Paskal](@/w/markus-paskal.md) name-dropped [Adam Wong](@/w/adam-wong.md) as the co-creator of the Tiger Lockjaw Challenge ("the Polish kung-fu master").
 * The Tiger Lockjaw Challenge turned out to be a simple decoy to get Goblin to lie down on the mat for an easy roll-up and pin attempt.
+* [Oskar Alexander](@/w/oskar-alexander.md) entered riding a pallet jack like a scooter.
 * [Sędzia Seweryn](@/w/sedzia-seweryn.md) kicked [Oskar Haller](@/w/oskar-haller.md) out for interfering in the match. Oskar later came back wearing disguise (a jacket) and hit [Kalyana](@/w/kalyana.md) with the wXw Academy Championship, allowing [Emil Völler](@/w/emil-voeller.md) to retain.
 
 ## References
