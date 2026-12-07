@@ -53,6 +53,7 @@ This was also the PpW debut of former [PTW](@/o/ptw.md) wrestler [Rafi Rarytas](
 * [Mister Z](@/w/mister-z.md) defeated [Asara](@/w/asara.md) with a kick to his privates and some well-placed chairs.
 * Biesiad and [Isnorr](@/w/isnorr.md) took the fight outside and shot fireworks at each other, among other weapons. Chris X interfered against Biesiad, following their rivalry from [Żadnych Granic](@/e/mzw/2023-09-23-mzw_ppw-zadnych-granic.md).
 * The Christmas Massacre featured light tubes, Christmas glass baubles, and most importantly, a heavily padded and helmeted cameraman in the ring, hired by [Mandecki](@/w/jerry-mandecky.md) to record Johnny's defeat in high detail up close. At one point, he blinded Johnny with a camera flash to the face. [Isnorr](@/w/isnorr.md) and Biesiad also interfered in the fight.
+* In December 2026, this one-off cameraman appearance was finally explained: that was filmmaker Konrad Tułak, shooting footage for documentary feature [Johnny Blade](@/a/johnny-blade.md#movie-premiere), in a clever ploy to get close to the in-ring action.
 
 ## References
 
