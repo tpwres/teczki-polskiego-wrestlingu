@@ -63,7 +63,7 @@ MZW Forever 2 was a show by [Maniac Zone Wrestling](@/o/mzw.md), and a follow-up
   - '[Tony Sheen](@/w/riverman.md)'
   - c: '[MZW Championship](@/c/mzw-championship.md)'
 - credits:
-    Referee: '[Sędzia Seweryn](@/w/sedzia-seweryn.md), [Sędzia Michał](@/w/sedzia-michal.md)'
+    Referee: '[Sędzia Michał](@/w/sedzia-michal.md)'
     Ring announcer: '[Adrian Zgórski](@/w/adrian-zgorski.md)'
 {% end %}
 
