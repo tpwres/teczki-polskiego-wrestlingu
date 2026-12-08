@@ -40,9 +40,6 @@ Ledwo Legalne 6 (_Barely Legal 6_) was [PpW Ewenement's](@/o/ppw.md) major show 
   - c: '[PpW Championship](@/c/ppw-championship.md)'
     s: 'Championship Contract Ladder Match'
     n: The match was advertised with a sixth mystery competitor, who turned out to be Gabriel Queen.
-- - '[Jacob Crane](@/w/jacob-crane.md)'
-  - '[Mister Z](@/w/mister-z.md)'
-  - r: Submission
 - - '[Max Speed](@/w/max-speed.md)'
   - '[Sentinel](@/w/sentinel.md)'
 - - '[Bartosz Plata](@/w/plata.md) & [Markus Paskal](@/w/markus-paskal.md)'
@@ -57,6 +54,9 @@ Ledwo Legalne 6 (_Barely Legal 6_) was [PpW Ewenement's](@/o/ppw.md) major show 
 - - '[Rodzina](@/tt/rodzina.md): [Robert Star](@/w/robert-star.md) & [Filip Fux](@/w/filip-fux.md)'
   - '[Agentka Agatka](@/w/agentka-agatka.md) & [Isnorr](@/w/isnorr.md)'
   - s: The Hardcors Hardcore Tag Team Gauntlet Invitational Match
+- - '[Jacob Crane](@/w/jacob-crane.md)'
+  - '[Mister Z](@/w/mister-z.md)'
+  - r: Submission
 - - '[Bad Trip](@/tt/bad-trip.md): [Goblin](@/w/goblin.md) & [Gustav Gryffin](@/w/gustav-gryffin.md)'
   - '[Zmowa](@/tt/zmowa.md): [Marco Hammers](@/w/marco-hammers.md) & [Jakub](@/w/jakub.md)(c)'
   - c: '[PpW Tag Team Championship](@/c/ppw-tag-team-championship.md)'
