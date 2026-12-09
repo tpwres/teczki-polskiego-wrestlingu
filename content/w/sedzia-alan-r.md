@@ -4,7 +4,7 @@ template = "talent_page.html"
 authors = ["M3n747"]
 [extra]
 toclevel = 2
-skip_event_gallery = true
+skip_event_gallery = false
 [taxonomies]
 country = ["PL"]
 +++
@@ -15,7 +15,7 @@ Sędzia Alan is a Polish wrestling referee working mainly for [Fundacja Rozwoju 
 
 * Years active: 2026-
 * Gimmicks/nicknames:
-  - Sędzia Alan {{ org_badge(orgs=['frpw', 'ppw'']) }}
+  - Sędzia Alan {{ org_badge(orgs=['frpw', 'ppw']) }}
 * Trained by:
   - [Warszawska Szkoła Wrestlingu](@/o/dojo.md) (202?-present)
 
