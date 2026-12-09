@@ -52,7 +52,7 @@ The third show in the "Wrestling w Twoim Mieście" (_Wrestling in Your City_) se
   - g: Leon makes a victory speech.
 - credits:
     Host, Ring Announcer: '[Istociarz](@/w/istociarz.md)'
-    Referees: '[Sędzia Seweryn](@/w/sedzia-seweryn.md), Sędzia Alan (WSW)'
+    Referees: '[Sędzia Seweryn](@/w/sedzia-seweryn.md), [Sędzia Alan R.](@/w/sedzia-alan-r.md)'
 {% end %}
 
 ### Notes

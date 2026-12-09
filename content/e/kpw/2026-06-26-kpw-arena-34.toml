@@ -22,7 +22,7 @@
 
 0201 = { path = "rookie-mistake.webp", caption = "Adepci [Trzy](@/w/adept-trzy.md), Dwa and Cztery are feeling overconfident.", source = "M3n747" }
 
-0301 = { path = "i-want-you-to-know-im-gonna-be-fair.webp", caption = "[Sędzia Alan](@/w/sedzia-alan.md) appreciates that Adept Trzy shakes [Oskar Haller's](@/w/oskar-haller.md) hand.", source = "M3n747" }
+0301 = { path = "i-want-you-to-know-im-gonna-be-fair.webp", caption = "[Sędzia Alan B.](@/w/sedzia-alan-b.md) appreciates that Adept Trzy shakes [Oskar Haller's](@/w/oskar-haller.md) hand.", source = "M3n747" }
 0302 = { path = "scorpion-deathlock-z-drugiego-konca.webp", caption = "Oskar Haller shows [Adept Dwa](@/w/szymon-dragan.md) what he's learned since joining the roster.", source = "M3n747" }
 0303 = { path = "troche-niefortunnie-mi-ujecie-wyszlo-no-ale.webp", caption = "The legal [Adept Dwa](@/w/szymon-dragan.md) throws the tagged-out Adept Trzy onto Oskar Haller.", source = "M3n747" }
 0304 = { path = "konfuzjusz-mowi-cos-ci-sie-typie-pochrzanilo.webp", caption = "The tagged-out Adept Trzy launches himself at Oskar Haller, while the legal Adept Dwa stands on the apron.", source = "M3n747" }
@@ -31,13 +31,13 @@
 0401 = { path = "kamil-powazny.webp", caption = "[Kamil Aleksander](@/w/kamil-aleksander.md).", source = "M3n747" }
 0402 = { path = "rookie-four.webp", caption = "Adept Cztery.", source = "M3n747" }
 0403 = { path = "i-siup.webp", caption = "Kamil Aleksander hits a Suplex on Adept Cztery.", source = "M3n747" }
-0404 = { path = "patrzcie-to-jest-kamil.webp", caption = "[Sędzia Alan](@/w/sedzia-alan.md) declares [Kamil Aleksander](@/w/kamil-aleksander.md) the winner.", source = "M3n747" }
+0404 = { path = "patrzcie-to-jest-kamil.webp", caption = "[Sędzia Alan B.](@/w/sedzia-alan-b.md) declares [Kamil Aleksander](@/w/kamil-aleksander.md) the winner.", source = "M3n747" }
 0405 = { path = "mlody-jest-spoko.webp", caption = "Kamil Aleksander shows respect to the young opponent.", source = "M3n747" }
 
 0501 = { path = "ultimatum-gregorianskie.webp", caption = "[Greg](@/w/greg.md) delivers his ultimatum…", source = "M3n747" }
 0502 = { path = "pop-lezy-krzyzem.webp", caption = "…and acts upon it.", source = "M3n747" }
 0503 = { path = "zamienil-stryjek-drabine-na-kijek.webp", caption = "Greg sneakily grabs a conveniently-placed kendo stick from under the ring.", source = "M3n747" }
-0504 = { path = "uzywane-czesci-samochodowe-u-fuksa.webp", caption = "Michał Fux about to hit [Greg](@/w/greg.md) with a used car hubcap. [Sędzia Alan](@/w/sedzia-alan.md) knows a good deal when he sees one.", source = "M3n747" }
+0504 = { path = "uzywane-czesci-samochodowe-u-fuksa.webp", caption = "Michał Fux about to hit [Greg](@/w/greg.md) with a used car hubcap. [Sędzia Alan B.](@/w/sedzia-alan-b.md) knows a good deal when he sees one.", source = "M3n747" }
 0505 = { path = "pijus-pijusuje.webp", caption = "Greg renders unto himself that which is his.", source = "M3n747" }
 0506 = { path = "klucz-do-sukcesu.webp", caption = "[Greg](@/w/greg.md) with a couple of adjustable spanners.", source = "M3n747" }
 0507 = { path = "tool-assisted-nipple-twist.webp", caption = "Michał Fux turns [Greg's](@/w/greg.md) weapons on him.", source = "M3n747" }
@@ -46,7 +46,7 @@
 0510 = { path = "dobrze-ze-ma-krotkie-wlosy.webp", caption = "Michał Fux enlightens Greg with a couple of lighttubes.", source = "M3n747" }
 0511 = { path = "pinezki-sa-tylko-jeszcze-brakuje-takich-czerwonych-nitek.webp", caption = "Greg regains composure against the ropes, while [Michał Fux](@/w/michal-fux.md) is ready to spill a bag of push-pins onto the ring.", source = "M3n747" }
 0512 = { path = "grzegorz-pierwszy-bolesciwy.webp", caption = "[Michał Fux](@/w/michal-fux.md) about to drop Greg onto the pins.", source = "M3n747" }
-0513 = { path = "i-kto-to-teraz-bedzie-zamiatal.webp", caption = "[Sędzia Alan](@/w/sedzia-alan.md) awards the win to [Greg](@/w/greg.md).", source = "M3n747" }
+0513 = { path = "i-kto-to-teraz-bedzie-zamiatal.webp", caption = "[Sędzia Alan B.](@/w/sedzia-alan-b.md) awards the win to [Greg](@/w/greg.md).", source = "M3n747" }
 
 0601 = { path = "tam-chyba-jest-cos-ciekawego.webp", caption = "[Eryk Lesak](@/w/eryk-lesak.md).", source = "M3n747" }
 0602 = { path = "a-tam-u-gory-sa-az-dwie-rzeczy.webp", caption = "[Markus Paskal](@/w/markus-paskal.md).", source = "M3n747" }
@@ -66,7 +66,7 @@
 
 0801 = { path = "dzien-dobry-sprzedaje-te-fajne-bawelniane-szaliki.webp", caption = "[Chemik's](@/w/chemik.md) entrance. To the left stands [Kinga Miotke](@/w/kinga-miotke.md).", source = "M3n747" }
 0802 = { path = "we-should-walk-summer.webp", caption = "A couple of Leon Lato's fans with a sign supporting their favourite wrestler.", source = "M3n747" }
-0803 = { path = "no-bez-przesady-ta-lina-nie-jest-az-taka-twarda.webp", caption = "Chemik chokes Zefir against a rope. [Sędzia Alan](@/w/sedzia-alan.md) doesn't seem convinced.", source = "M3n747" }
+0803 = { path = "no-bez-przesady-ta-lina-nie-jest-az-taka-twarda.webp", caption = "Chemik chokes Zefir against a rope. [Sędzia Alan B.](@/w/sedzia-alan-b.md) doesn't seem convinced.", source = "M3n747" }
 0804 = { path = "klubowy-chill.webp", caption = "Leon Lato struggles back to his feet, while Tomczak rests at a table.", source = "M3n747" }
 0805 = { path = "tomczak-of-the-opera.webp", caption = "[Tomczak](@/w/tomczak.md) unmasked by [Leon Lato](@/w/leon-lato.md).", source = "M3n747" }
 0806 = { path = "tomczak-nie-lubic-sedzia-tomczak-robic-trzask.webp", caption = "Tomczak chokeslams Sędzia Alan.", source = "M3n747" }

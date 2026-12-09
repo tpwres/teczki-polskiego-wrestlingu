@@ -54,14 +54,14 @@ Duch Świąt, Smak Krwi 2 (_The Spirit of Christmas, the Taste of Blood 2_) was 
   - c: '[PpW Championship](@/c/ppw-championship.md)'
 - credits:
     Host, Ring Announcer: '[Michael HT](@/w/michael-ht.md)'
-    Referee: 'Sędzia Alan (WSW), [Sędzia Seweryn](@/w/sedzia-seweryn.md)'
+    Referee: '[Sędzia Alan R.](@/w/sedzia-alan-r.md), [Sędzia Seweryn](@/w/sedzia-seweryn.md)'
     Ring announcer: '[Michael HT](@/w/michael-ht.md)'
 {% end %}
 
 ### Highlights
 
 * The show was advertised as having a limited supply of tickets, and was held in a new venue in the Mińska complex, a fairly nondescript gray hall.
-* Debuting as a referee for PpW was FRPW's Sędzia Alan (not to be confused with KPW's [Sędzia Alan](@/w/sedzia-alan.md)), previously seen in various crew roles around the ring.
+* Debuting as a referee for PpW was FRPW's [Sędzia Alan R.](@/w/sedzia-alan-r.md) (not to be confused with KPW's [Sędzia Alan B.](@/w/sedzia-alan-b.md)), previously seen in various crew roles around the ring.
 * The audience produced two very new and very Christmasy chants during the show. One was a version of Jingle Bells with "PpW" replacing each word, and the other was them shouting "Magia Świąt!" (_Holiday Magic!_) for high-impact holiday-themed moments in the ring.
 * Michael HT hyped up the crowd for "your favourite man in red", only for Oskar to strut in to a chorus of boos. He then took a microphone, and sang a short cover of Mariah Carey's "All I Want For Christmas", in which he criticized PpW's fans for poor hygiene, and then wished everybody Merry Christmas from his stable, [Rodzina](@/tt/rodzina.md).
 * He was then followed by a very tall figure dressed as Santa, who first gave out Christmas postcards featuring all members of Rodzina. The postcards' backs, however, weren't as serene - they had handwritten insults to the fans and PpW. The tall man was Isnorr, who promptly declared Christmas to be canceled, along with the rest of the show, and motioned for the fans to exit the building.

@@ -62,7 +62,7 @@ has_video = false
   - s: No Ropes Match
 - credits:
     Host, Ring Announcer: '[Istociarz](@/w/istociarz.md)'
-    Referee: '[Sędzia Seweryn](@/w/sedzia-seweryn.md), [Sędzia Michał](@/w/sedzia-michal.md), Sędzia Alan (WSW)'
+    Referee: '[Sędzia Seweryn](@/w/sedzia-seweryn.md), [Sędzia Michał](@/w/sedzia-michal.md), [Sędzia Alan R.](@/w/sedzia-alan-r.md)'
 {% end %}
 
 ### Highlights
