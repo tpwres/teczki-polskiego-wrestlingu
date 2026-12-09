@@ -27,4 +27,4 @@ Sędzia Alan debuted at the [show in Lublin](@/e/frpw/2026-10-17-frpw-lublin.md)
 
 ### PpW Ewenement Wrestling (2026-present)
 
-Sędzia Alan made his first appearance for [PpW Ewenement Wrestling](@/o/ppw.md) at [PpW Duch Świąt, Smak Krwi 2](@/e/ppw/2026-12-05-ppw-duch-swiat-smak-krwi-2) - again taking turns with Sędzia Seweryn.
+Sędzia Alan made his first appearance for [PpW Ewenement Wrestling](@/o/ppw.md) at [PpW Duch Świąt, Smak Krwi 2](@/e/ppw/2026-12-05-ppw-duch-swiat-smak-krwi-2.md) - again taking turns with Sędzia Seweryn.
