@@ -86,6 +86,10 @@ Two days later Okoński posted a [video][okon-wyjasnia] clarifying that Pawłows
 
 The timing of this termination caused some confusion among the wrestling community. The official statement dated his release two days before Pawłowski, along with several PTW wrestlers, appeared in breakfast TV programme [Dzień Dobry TVN](@/a/wrestling-on-tv.md#2026).
 
+### Post-PTW (2026-)
+
+In an [interview with Serafin Pęzioł][serafin], published on 7.12.2026, Pawłowski was asked by the interviewer (at a 00:55:37 mark) if he had any plans for opening a new federation. Pawłowski replied that he'd considered it very thoroughly, but although he had the will, he didn't have the strength to go through with it - at least for the time being. He followed that by stating that PTW ceased to exist - "in the form that it'd had" - the moment he left.
+
 ## International wrestling appearances
 
 In 2024 Pan Pawłowski cooperated with [Krampus](@/w/krampus.md) - one of the Austrian wrestlers working for PTW - in an effort to create Wrestling World Austria, which was later transformed into PTW:WWA - Prime Time Wrestling's "sister company". Arkadiusz worked there as an announcer, before the project was shut down in October 2024.
@@ -142,3 +146,4 @@ On 8.06.2025 Rings of Europe announced that Pawłowski would be the ring announc
 [pawel-zwolniony]: https://www.facebook.com/PrimeTimeWrestlingPL/posts/pfbid0JcWNEJ1GQ9VAiAUwTU5kpJbSYUterXZ5Cxug7DkGHup45Fb8jQfHEiFqfoTz4HTMl
 [okon-wyjasnia]: https://www.facebook.com/reel/1377064001215338
 [strona-ptw]: https://ptwrestling.pl/akademia-ptw
+[serafin]: https://www.youtube.com/watch?v=wAg96Ae0yzA
