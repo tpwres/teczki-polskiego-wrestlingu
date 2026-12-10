@@ -19,6 +19,7 @@ Najlepsi Z Najlepszych (_Best of the Best_) is an upcoming show by [Fundacja Roz
 
 * The first entrant in the Najlepsi Z Najlepszych tournament is [Emil Völler](@/w/emil-voeller.md), revealed on 22.11.2026.
 * Having defeated [Goblin](@/w/goblin.md) in [Krasnystaw](@/e/frpw/2026-11-28-frpw-krasnystaw.md), [Jakub](@/w/jakub.md) became the second person to participate in the tournament. He was announced on 30.11.2026.
+* [Max Speed](@/w/max-speed.md) defeated [Maverick](@/w/maverick.md) and [Sentinel](@/w/sentinel.md) at [Zimny Świat](@/e/frpw/2026-12-06-frpw-zimny-swiat.md), becoming the third entrant in the tournament.
 
 ## Predicted card
 
@@ -28,6 +29,10 @@ Najlepsi Z Najlepszych (_Best of the Best_) is an upcoming show by [Fundacja Roz
   - s: Najlepsi Z Najlepszych Tournament
     nc: upcoming
 - - '[Jakub](@/w/jakub.md)'
+  - '???'
+  - s: Najlepsi Z Najlepszych Tournament
+    nc: upcoming
+- - '[Max Speed](@/w/max-speed.md)'
   - '???'
   - s: Najlepsi Z Najlepszych Tournament
     nc: upcoming
