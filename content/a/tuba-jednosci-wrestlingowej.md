@@ -101,7 +101,7 @@ When asked for a signature, [Chemik](@/w/chemik.md) refused, stating he doesn't 
 - [Oskar Haller](@/w/oskar-haller.md)
 - [PJ Blake](@/w/pj-blake.md)
 - [ShowOff](@/w/piotr-malecki.md)
-- [Sędzia Alan Bieńkowski](@/w/sedzia-alan.md)
+- [Sędzia Alan Bieńkowski](@/w/sedzia-alan-b.md)
 - [Sędzia Klaudiusz](@/w/sedzia-klaudiusz.md)
 - [Sędzia Michał](@/w/sedzia-michal.md)
 - Stefan

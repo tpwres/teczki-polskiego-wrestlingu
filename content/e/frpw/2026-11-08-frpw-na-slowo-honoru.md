@@ -72,7 +72,7 @@ collapse_gallery = true
   - '[Jacob Crane](@/w/jacob-crane.md)'
   - g: 'Jacob demands a rematch in [Breslau](@/e/frpw/2026-12-06-frpw-zimny-swiat.md).'
 - credits:
-    Referees: '[Sędzia Seweryn](@/w/sedzia-seweryn.md), Sędzia Alan (WSW), Sędzia Lora'
+    Referees: '[Sędzia Seweryn](@/w/sedzia-seweryn.md), [Sędzia Alan R.](@/w/sedzia-alan-r.md), Sędzia Lora'
     Host, ring announcer, timekeeper: '[Istociarz](@/w/istociarz.md)'
 {% end %}
 

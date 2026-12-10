@@ -20,9 +20,9 @@
 01040 = { path = "pridej-se-ke-mne-a-ja-dokoncim-tvuj-vycvik.webp", caption = "[Eryk Lesak](@/w/eryk-lesak.md) offers Nitro Green his hand.", source = "M3n747" }
 01050 = { path = "largo-la-grande-tak-kiedys-zrobil-guybrushowi-threepwoodowi.webp", caption = "Eryk Lesak holds Nitro Green in a Delayed Vertical Suplex.", source = "M3n747" }
 01060 = { path = "wyglada-troche-jak-chris-hemsworth-a-troche-jak-tom-araya.webp", caption = "Eryk Lesak unsuccessfully tries to submit Nitro Green with a Chokehold.", source = "M3n747" }
-01070 = { path = "lesak-wygral-jedno-stare-miasto.webp", caption = "[Eryk Lesak](@/w/eryk-lesak.md) wins, says [Sędzia Alan](@/w/sedzia-alan.md).", source = "M3n747" }
+01070 = { path = "lesak-wygral-jedno-stare-miasto.webp", caption = "[Eryk Lesak](@/w/eryk-lesak.md) wins, says [Sędzia Alan B.](@/w/sedzia-alan-b.md).", source = "M3n747" }
 
-02010 = { path = "cala-afera-o-kawalek-papieru.webp", caption = "[Sędzia Alan](@/w/sedzia-alan.md) presents the KPW contract. To the left stands Adept Cztery, to the right [Adept Trzy](@/w/adept-trzy.md)", source = "M3n747" }
+02010 = { path = "cala-afera-o-kawalek-papieru.webp", caption = "[Sędzia Alan B.](@/w/sedzia-alan-b.md) presents the KPW contract. To the left stands Adept Cztery, to the right [Adept Trzy](@/w/adept-trzy.md)", source = "M3n747" }
 02020 = { path = "619-powodow-na-zdobycie-kontraktu.webp", caption = "Adept Trzy hits Adept Cztery with a 6-1-9.", source = "M3n747" }
 02030 = { path = "tu-jest-pacha.webp", caption = "Sędzia Alanawards the vitory - and the KPW contract - to [Adept Dwa](@/w/szymon-dragan.md).", source = "M3n747" }
 02040 = { path = "2x3.webp", caption = "A show of respect between [Adept Dwa](@/w/szymon-dragan.md) and Adept Trzy…", source = "M3n747" }
@@ -36,7 +36,7 @@
 03040 = { path = "well-i-mean-obviously.webp", caption = "[Markus Paskal](@/w/markus-paskal.md) locks Kamil Aleksander's leg in an Inverted Figure Four Leglock.", source = "M3n747" }
 03050 = { path = "prosze-pana-a-kamil-zepsul-line.webp", caption = "Kamil Aleksander goes for a rope break.", source = "M3n747" }
 03060 = { path = "zara-go-lupnie.webp", caption = "[Kamil Aleksander](@/w/kamil-aleksander.md) about to slam Markus Paskal onto the ring.", source = "M3n747" }
-03070 = { path = "cos-sie-konczy-cos-sie-zaczyna.webp", caption = "[Markus Paskal](@/w/markus-paskal.md) stands victorious over defeated Kamil Aleksander, as [Sędzia Alan](@/w/sedzia-alan.md) awards him the victory.", source = "M3n747" }
+03070 = { path = "cos-sie-konczy-cos-sie-zaczyna.webp", caption = "[Markus Paskal](@/w/markus-paskal.md) stands victorious over defeated Kamil Aleksander, as [Sędzia Alan B.](@/w/sedzia-alan-b.md) awards him the victory.", source = "M3n747" }
 03080 = { path = "przegral-ale-tak-jakby-wygral.webp", caption = "[Kamil Aleksander](@/w/kamil-aleksander.md) and [Markus Paskal](@/w/markus-paskal.md) in the ring together one last time.", source = "M3n747" }
 03090 = { path = "za-mna-stoi-facet.webp", caption = "[Markus Paskal](@/w/markus-paskal.md) points out the merits of [Kamil Aleksander](@/w/kamil-aleksander.md).", source = "Official KPW YouTube" }
 
@@ -46,12 +46,12 @@
 
 05010 = { path = "chemik-nie-wiadomo-skad.webp", caption = "[Chemik's](@/w/chemik.md) entrance.", source = "M3n747" }
 05020 = { path = "ty-oskar-ja-chemik.webp", caption = "Oskar Haller wants to team up with reluctant Chemik.", source = "M3n747" }
-05030 = { path = "living-on-a-prayer.webp", caption = "Chemik consults with the higher power, leaving [Kinga Miotke](@/w/kinga-miotke.md) somewhat amused ([Sędzia Alan](@/w/sedzia-alan.md), not so much).", source = "M3n747" }
+05030 = { path = "living-on-a-prayer.webp", caption = "Chemik consults with the higher power, leaving [Kinga Miotke](@/w/kinga-miotke.md) somewhat amused ([Sędzia Alan B.](@/w/sedzia-alan-b.md), not so much).", source = "M3n747" }
 05040 = { path = "johan-kabaretowicz.webp", caption = "Johan Otto.", source = "M3n747" }
 05050 = { path = "tuse-powrestluj.webp", caption = "[Lukáš Mottl](@/w/lukas-mottl.md).", source = "M3n747" }
 05060 = { path = "dwoch-panow-trzyma-trzeciego-pana.webp", caption = "Johan Otto and [Lukáš Mottl](@/w/lukas-mottl.md) hold Oskar Haller in a Double Delayed Vertical Suplex.", source = "M3n747" }
 05070 = { path = "oddawaj-buta.webp", caption = "Johan Otto keeps Chemik from tagging in [Oskar Haller](@/w/oskar-haller.md).", source = "M3n747" }
-05080 = { path = "niemalze-renesansowa-kompozycja-obrazu.webp", caption = "Johan Otto argues with [Sędzia Alan](@/w/sedzia-alan.md), while [Chemik](@/w/chemik.md) attempts to clobber Lukáš Mottl with his [Legacy of Wrestling](@/o/low.md) contract briefcase…", source = "M3n747" }
+05080 = { path = "niemalze-renesansowa-kompozycja-obrazu.webp", caption = "Johan Otto argues with [Sędzia Alan B.](@/w/sedzia-alan-b.md), while [Chemik](@/w/chemik.md) attempts to clobber Lukáš Mottl with his [Legacy of Wrestling](@/o/low.md) contract briefcase…", source = "M3n747" }
 05090 = { path = "ah-miejze-litosc-nad-biednym-mottlkiem.webp", caption = "…but Oskar Haller stops him.", source = "M3n747" }
 05100 = { path = "dobra-teraz-ostroznie-na-schodach.webp", caption = "Lukáš Mottl and Johan Otto gang up on Chemik.", source = "M3n747" }
 05110 = { path = "chemik-dwupasowy.webp", caption = "Chemik tries to claim both Championship belts for himself…", source = "M3n747" }
@@ -68,7 +68,7 @@
 06070 = { path = "niby-juz-wrzesien-ale-wziaz-lato.webp", caption = "[Leon Lato](@/w/leon-lato.md) wins.", source = "M3n747" }
 
 07010 = { path = "ej-ale-fajna-bluza.webp", caption = "[Filip Fux](@/w/filip-fux.md).", source = "M3n747" }
-07020 = { path = "fux-vs-fux.webp", caption = "[Filip Fux](@/w/filip-fux.md) and [Michał Fux](@/w/michal-fux.md) face each other, moments before [Sędzia Alan](@/w/sedzia-alan.md) starts the fight.", source = "M3n747" }
+07020 = { path = "fux-vs-fux.webp", caption = "[Filip Fux](@/w/filip-fux.md) and [Michał Fux](@/w/michal-fux.md) face each other, moments before [Sędzia Alan B.](@/w/sedzia-alan-b.md) starts the fight.", source = "M3n747" }
 07025 = { path = "dajcie-mi-odpowiednia-dzwignie-a-zpinuje-swiat.webp", caption = "Filip Fux tries to cheat his way to victory.", source = "Official KPW YouTube" }
 07030 = { path = "mam-podobne-tylko-wygodniejsze.webp", caption = "[Michał Fux](@/w/michal-fux.md) torn between his righteous desire to smash Filip's head with the steel chair, and the realisation that it would make for an awkward family dinner on Sunday.", source = "M3n747" }
 07040 = { path = "to-nie-tak-mialo-byc.webp", caption = "[Filip Fux](@/w/filip-fux.md) wins.", source = "M3n747" }

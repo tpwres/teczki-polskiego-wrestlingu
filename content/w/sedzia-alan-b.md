@@ -1,7 +1,8 @@
 +++
-title = "Sędzia Alan"
+title = "Sędzia Alan B."
 template = "talent_page.html"
 authors = ["M3n747", "Sewi The Referee"]
+aliases = ["/w/sedzia-alan"]
 [extra]
 toclevel = 2
 skip_event_gallery = true
@@ -9,13 +10,15 @@ skip_event_gallery = true
 country = ["PL"]
 +++
 
-Sędzia Alan is a Polish wrestling referee working for [Kombat Pro Wrestling](@/o/kpw.md) since [Arena 31](@/e/kpw/2026-01-16-kpw-arena-31.md). He also ocassionally works for [Legacy of Wrestling](@/o/low.md).
+Sędzia Alan is a Polish wrestling referee working for [Kombat Pro Wrestling](@/o/kpw.md) since [Arena 31](@/e/kpw/2026-01-16-kpw-arena-31.md). He also ocassionally works for [Legacy of Wrestling](@/o/low.md). He is not to be confused with [Sędzia Alan R.](@/w/sedzia-alan-r.md) from [Fundacja Rozwoju Polskiego Wrestlingu](@/o/frpw.md).
 
 ## Basic info
 
 * Years active: 2026-
 * Gimmicks/nicknames:
   - Sędzia Alan {{ org_badge(orgs=['kpw', 'low']) }}
+* Trained by:
+  - [Szkoła Wrestlingu KPW](@/o/szkola-kpw.md) (202?-present)
  
 ## Professional wrestling career
 

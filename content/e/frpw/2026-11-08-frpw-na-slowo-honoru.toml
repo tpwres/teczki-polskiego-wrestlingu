@@ -15,8 +15,8 @@
 
 0201 = { path = "asara.webp", caption = "[Asara](@/w/asara.md).", source = "Ville Paananen" }
 0202 = { path = "filip.webp", caption = "[Filip Fux](@/w/filip-fux.md).", source = "Ville Paananen" }
-0203 = { path = "zaraz-tego-pana-zaboli.webp", caption = "[Asara](@/w/asara.md) dropkicks Filip Fux into the corner. In the background stands Sędzia Alan (WSW).", source = "Ville Paananen" }
-0204 = { path = "ten-pan-nie-pozostaje-dluzny.webp", caption = "Filip Fux slams Asara, as Sędzia Alan (WSW) oversees the proceedings.", source = "Ville Paananen" }
+0203 = { path = "zaraz-tego-pana-zaboli.webp", caption = "[Asara](@/w/asara.md) dropkicks Filip Fux into the corner. In the background stands [Sędzia Alan R.](@/w/sedzia-alan-r.md).", source = "Ville Paananen" }
+0204 = { path = "ten-pan-nie-pozostaje-dluzny.webp", caption = "Filip Fux slams Asara, as [Sędzia Alan R.](@/w/sedzia-alan-r.md) oversees the proceedings.", source = "Ville Paananen" }
 
 0301 = { path = "wrestling-z-roza-w-zebach.webp", caption = "[Boro](@/w/boro.md) & Quentin Carter. To the left stand [Istociarz](@/w/istociarz.md) and [Sędzia Seweryn](@/w/sedzia-seweryn.md).", source = "Ville Paananen" }
 0302 = { path = "sheen-cos-tam-gada-ale-nikt-go-nie-slyszy-bo-ryby-glosu-nie-maja.webp", caption = "[Bartosz Plata](@/w/plata.md) & [Tony Sheen](@/w/riverman.md) argue with the audience.", source = "Ville Paananen" }
@@ -47,7 +47,7 @@
 1005 = { path = "maksiu-z-odsiecza.webp", caption = "Max Speed attacks Olgierd.", source = "Ville Paananen" }
 1006 = { path = "chyba-mu-sie-sznurowka-rozwiazala.webp", caption = "[Olgierd](@/w/olgierd.md) picks up Kalyana for a Body Slam.", source = "Ville Paananen" }
 1007 = { path = "ale-pobojowisko.webp", caption = "Kalyana kicks [Gloria](@/w/gloria-g-szek.md).", source = "Ville Paananen" }
-1008 = { path = "ehhh-no-dobrze-juz-dobrze-wygraliscie.webp", caption = "[Gloria](@/w/gloria-g-szek.md) and [Olgierd](@/w/olgierd.md) declared victorious by the apparently reluctant Sędzia Alan (WSW).", source = "Aleksandra Kęcka" }
+1008 = { path = "ehhh-no-dobrze-juz-dobrze-wygraliscie.webp", caption = "[Gloria](@/w/gloria-g-szek.md) and [Olgierd](@/w/olgierd.md) declared victorious by the apparently reluctant [Sędzia Alan R.](@/w/sedzia-alan-r.md).", source = "Aleksandra Kęcka" }
 
 1101 = { path = "ale-tak-wysoko-z-miejsca-podskoczyc-to-trzeba-miec-niezle-nogi.webp", caption = "[Jacob Crane](@/w/jacob-crane.md) dropkicks [Dieter Schwarz](@/w/dieter-schwartz.md).", source = "Ville Paananen" }
 1102 = { path = "a-potem-sie-bedzie-tlumaczyl-ze-pomylil-go-z-futbolowka.webp", caption = "Jacob Crane about to kick Dieter Schwartz.", source = "Ville Paananen" }
