@@ -86,7 +86,7 @@ Two days later Okoński posted a [video][okon-wyjasnia] clarifying that Pawłows
 
 The timing of this termination caused some confusion among the wrestling community. The official statement dated his release two days before Pawłowski, along with several PTW wrestlers, appeared in breakfast TV programme [Dzień Dobry TVN](@/a/wrestling-on-tv.md#2026).
 
-### Post-PTW
+### Post-PTW (2026-)
 
 In an [interview with Serafin Pęzioł][serafin], published on 7.12.2026, Pawłowski was asked by the interviewer (at 00:55:37 mark) if he had any plans for opening a new federation. Pawłowski replied that he'd considered it very thoroughly, but although he had the will, he didn't have the strength to go through with it - at least for the time being, until he put his various personal matters in order. He followed that by saying that PTW stopped existing - in the form that it'd had - the moment he left.
 
