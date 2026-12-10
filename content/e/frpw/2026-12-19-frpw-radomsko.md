@@ -18,12 +18,16 @@ The fifth show in the "Wrestling w Twoim Mieście" (_Wrestling in Your City_) se
 ## Build-up
 
 * The first match, announced on 1.12.2026, was [Olgierd](@/w/olgierd.md) vs [Mutant](@/w/mutant.md).
+* On 10.12.2026 came the announcement of [Oskar Alexander](@/w/oskar-alexander.md) vs [Bartosz Plata](@/w/plata.md).
 
 ## Predicted card
 
 {% card(predicted=true) %}
 - - '[Olgierd](@/w/olgierd.md)'
   - '[Mutant](@/w/mutant.md)'
+  - nc: upcoming
+- - '[Oskar Alexander](@/w/oskar-alexander.md)'
+  - '[Bartosz Plata](@/w/plata.md)'
   - nc: upcoming
 {% end %}
 
