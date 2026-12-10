@@ -88,7 +88,7 @@ The timing of this termination caused some confusion among the wrestling communi
 
 ### Post-PTW (2026-)
 
-In an [interview with Serafin Pęzioł][serafin], published on 7.12.2026, Pawłowski was asked by the interviewer (at a 00:55:37 mark) if he had any plans for opening a new federation. Pawłowski replied that he'd considered it very thoroughly, but although he had the will, he didn't have the strength to go through with it - at least for the time being, until he put his various personal matters in order. He followed that by saying that PTW stopped existing - in the form that it'd had - the moment he left.
+In an [interview with Serafin Pęzioł][serafin], published on 7.12.2026, Pawłowski was asked by the interviewer (at a 00:55:37 mark) if he had any plans for opening a new federation. Pawłowski replied that he'd considered it very thoroughly, but although he had the will, he didn't have the strength to go through with it - at least for the time being. He followed that by stating that PTW ceased to exist - "in the form that it'd had" - the moment he left.
 
 ## International wrestling appearances
 
