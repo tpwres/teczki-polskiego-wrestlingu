@@ -54,7 +54,7 @@ has_video = true
 - - 'The Grind: [Laurance Roman](@/w/laurance-roman.md) & [Nick Schreier](@/w/nick-schreier.md)'
   - '[Boro](@/w/boro.md) & [Muti](@/w/mutant.md)'
   - s: Tag Team Match
-- - '["Breslau Bad Boy" Emil Völler](@/w/emil-voeller.md)(c) w/ [Oskar Haller](@/w/oskar-haller.md)'
+- - '[_Breslau Bad Boy_ Emil Völler](@/w/emil-voeller.md)(c) w/ [Oskar Haller](@/w/oskar-haller.md)'
   - '[Kalyana](@/w/kalyana.md)'
   - c: wXw Academy Championship
 - - '[Jacob Crane](@/w/jacob-crane.md)'
