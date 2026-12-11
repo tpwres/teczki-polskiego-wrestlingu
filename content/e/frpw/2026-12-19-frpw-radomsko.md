@@ -33,6 +33,7 @@ The fifth show in the "Wrestling w Twoim Mieście" (_Wrestling in Your City_) se
 - - '[Max Speed](@/w/max-speed.md) & [Kalyana](@/w/kalyana.md)'
   - '[Emil Völler](@/w/emil-voeller.md) & [Oskar Haller](@/w/oskar-haller.md)'
   - s: Tag Team Match
+    nc: upcoming
 {% end %}
 
 ### Highlights
