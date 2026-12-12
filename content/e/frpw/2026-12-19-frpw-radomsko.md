@@ -19,6 +19,7 @@ The fifth show in the "Wrestling w Twoim Mieście" (_Wrestling in Your City_) se
 
 * The first match, announced on 1.12.2026, was [Olgierd](@/w/olgierd.md) vs [Mutant](@/w/mutant.md).
 * On 10.12.2026 came the announcement of [Oskar Alexander](@/w/oskar-alexander.md) vs [Bartosz Plata](@/w/plata.md).
+* FRPW's YouTube channel posted a selection of matches from [Zimny Świat](@/e/frpw/2026-12-06-frpw-zimny-swiat.md) on 12.12.2026. This video included a backstage segment where [Gustav Gryffin](@/w/gustav-gryffin.md) asks [Max Speed](@/w/max-speed.md) & [Kalyana](@/w/kalyana.md) whether they'd be there in Radomsko. Upon their confirmation, Gustav booked them against [Völler](@/w/emil-voeller.md) and [Haller](@/w/oskar-haller.md). Should Kalyana and Max win the match, Kalyana will be added to the Best of the Best Tournament (and Max already qualified earlier at that show).
 
 ## Predicted card
 
@@ -29,6 +30,10 @@ The fifth show in the "Wrestling w Twoim Mieście" (_Wrestling in Your City_) se
 - - '[Oskar Alexander](@/w/oskar-alexander.md)'
   - '[Bartosz Plata](@/w/plata.md)'
   - nc: upcoming
+- - '[Max Speed](@/w/max-speed.md) & [Kalyana](@/w/kalyana.md)'
+  - '[Emil Völler](@/w/emil-voeller.md) & [Oskar Haller](@/w/oskar-haller.md)'
+  - s: Tag Team Match
+    nc: upcoming
 {% end %}
 
 ### Highlights

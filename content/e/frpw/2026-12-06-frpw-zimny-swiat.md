@@ -9,7 +9,7 @@ venue = ["czasoprzestrzen"]
 orgs = ["frpw"]
 city = "Wrocław"
 toclevel = 2
-has_video = false
+has_video = true
 [extra.gallery]
 +++
 
@@ -54,7 +54,7 @@ has_video = false
 - - 'The Grind: [Laurance Roman](@/w/laurance-roman.md) & [Nick Schreier](@/w/nick-schreier.md)'
   - '[Boro](@/w/boro.md) & [Muti](@/w/mutant.md)'
   - s: Tag Team Match
-- - '[Emil Völler](@/w/emil-voeller.md)(c) w/ [Oskar Haller](@/w/oskar-haller.md)'
+- - '[_Breslau Bad Boy_ Emil Völler](@/w/emil-voeller.md)(c) w/ [Oskar Haller](@/w/oskar-haller.md)'
   - '[Kalyana](@/w/kalyana.md)'
   - c: wXw Academy Championship
 - - '[Jacob Crane](@/w/jacob-crane.md)'
@@ -78,4 +78,5 @@ has_video = false
 
 ## References
 
+* [Video, part 1](https://www.youtube.com/watch?v=ePYtO8dAWOc) - Speed vs Maverick vs Sentinel, Völler vs Kalyana, Biuro Platowe vs Kolektyw, Oskar Alexander vs Vic Golden, and backstage segments
 * [Cagematch event page](https://www.cagematch.net/?id=1&nr=469393)
