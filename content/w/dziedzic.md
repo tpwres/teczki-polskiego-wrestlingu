@@ -1,5 +1,5 @@
 +++
-title = "Dziedzic"
+title = "Syriusz Dziedzic"
 template = "talent_page.html"
 authors = ["Sewi The Referee"]
 [extra]
