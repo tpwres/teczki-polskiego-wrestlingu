@@ -11,7 +11,7 @@ orgs = ['mzw', 'ptw', 'frpw']
 2 = { path = "zadnych-granic-ring.jpg", caption = "Inside the venue, during [Żadnych Granic](@/e/mzw/2023-09-23-mzw_ppw-zadnych-granic.md).", source = "M3n747" }
 +++
 
-Czasoprzestrzeń (_Spacetime_) is a community center, art and cultural center, and event venue in Wrocław. It occupies the halls of a former tram yard, and has been host to [MZW](@/o/mzw.md), [PTW](@/o/ptw.md) and [FRPW](@/o/frpw.md) events. The halls have a unique industrial character, very high ceilings and massive wooden doors to the outside.
+Czasoprzestrzeń (_Spacetime_) is a community center, art and cultural center, and event venue in Wrocław. It occupies the halls of a former tram yard, and has been host to [MZW](@/o/mzw.md), [PTW](@/o/ptw.md) and [FRPW](@/o/frpw.md) events, the only venue as of 2026 to serve three different organizations. The halls have a unique industrial character, very high ceilings and massive wooden doors to the outside.
 
 ## Location
 
