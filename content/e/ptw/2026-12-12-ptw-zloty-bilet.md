@@ -62,4 +62,4 @@ has_video = true
 
 * [Cagematch event page](https://www.cagematch.net/r/?id=1&nr=468686)
 * [Official YouTube stream](https://www.youtube.com/watch?v=ZbVVGi-hwbI) (requires paid subscription)
-* [Open access video: Red Jack vs Polski Niedźwiedź](https://www.youtube.com/watch?v=DBr07ZtFL0Q)
+* [Open access video: The Brave Show, Red Jack vs Polski Niedźwiedź](https://www.youtube.com/watch?v=DBr07ZtFL0Q)
