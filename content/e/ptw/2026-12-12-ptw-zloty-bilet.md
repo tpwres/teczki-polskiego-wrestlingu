@@ -9,11 +9,11 @@ venue = ["szafirowy-dwor"]
 [extra]
 city = "Kozłów"
 toclevel = 2
-has_video = false
+has_video = true
 [extra.gallery]
 +++
 
-"Złoty Bilet" (_The Golden Ticket_) is an upcoming show by [Prime Time Wrestling](@/o/ptw.md). Initially it was announced under the name "Wszystko Albo Nic" (_All Or Nothing_).
+"Złoty Bilet" (_The Golden Ticket_) was a show by [Prime Time Wrestling](@/o/ptw.md). Initially it was announced under the name "Wszystko Albo Nic" (_All Or Nothing_).
 
 ## Build-up
 
@@ -24,9 +24,14 @@ has_video = false
 * 5.12.2026 saw the announcement of [Misiek](@/w/misiek.md) vs [Isnorr](@/w/isnorr.md). Not only will this be Isnorr's debut in PTW, but also this show will mark the first time an active wrestler from another Poish promotion works for Prime Time Wrestling.
 * On 7.12.2026 PTW announced [Disco Pablo](@/w/disco-pablo.md) vs [Schwarzmann](@/w/schwarzmann.md) and, a couple hours later, Red Jack vs [Polski Niedźwiedź](@/w/polski-niedzwiedz.md). Red Jack was last seen at [Dziedzictwo](@/e/ptw/2026-06-27-ptw-dziedzictwo.md).
 
-## Predicted card
+## Card
 
-{% card(predicted=true) %}
+{% card() %}
+- - '[Alex Brave](@/w/alex-brave.md)'
+  - '[Vincent Caravaggio](@/w/vincent-caravaggio.md)'
+  - g: The Brave Show
+- - '[Polski Niedźwiedź](@/w/polski-niedzwiedz.md)'
+  - 'Red Jack'
 - - '[Gwiezdny Marek](@/w/gwiezdny-marek.md)'
   - '[Kalom](@/w/kalom.md)'
   - '[Pierre](@/w/pierre.md)'
@@ -38,10 +43,6 @@ has_video = false
   - '[El G](@/w/el-g.md)'
   - s: Golden Ticket Four-Way Ladder Match
     nc: upcoming
-- - '[Alex Brave](@/w/alex-brave.md)'
-  - '[Vincent Caravaggio](@/w/vincent-caravaggio.md)'
-  - g: The Brave Show
-    nc: upcoming
 - - '[Conte](@/w/conte.md)'
   - 'Damian Miller'
   - nc: upcoming
@@ -50,9 +51,6 @@ has_video = false
   - nc: upcoming
 - - '[Disco Pablo](@/w/disco-pablo.md)'
   - '[Schwarzmann](@/w/schwarzmann.md)'
-  - nc: upcoming
-- - 'Red Jack'
-  - '[Polski Niedźwiedź](@/w/polski-niedzwiedz.md)'
   - nc: upcoming
 {% end %}
 
@@ -63,3 +61,5 @@ has_video = false
 ## References
 
 * [Cagematch event page](https://www.cagematch.net/r/?id=1&nr=468686)
+* [Official YouTube stream](https://www.youtube.com/watch?v=ZbVVGi-hwbI) (requires paid subscription)
+* [Open access video: Red Jack vs Polski Niedźwiedź](https://www.youtube.com/watch?v=DBr07ZtFL0Q)
