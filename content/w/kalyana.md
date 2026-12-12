@@ -41,7 +41,7 @@ Beginning in August 2026, Kalyana started making occasional appearances abroad, 
   - Spinebuster (2026-)
 * Entrance music:
   - "Come & Get It" by Selena Gomez
-    {{ org_badge(org='ppw', 'frpw') }} (2026-) <br>
+    {{ org_badge(orgs=['ppw', 'frpw']) }} (2026-) <br>
     {{ music(yt='sa7Oz_25DNk')}}
     {{ music(spot='6LoQHIo74tOzQ8EsLEkhgF')}}
     {{ music(apple='1444865503?i=1444865505')}}
