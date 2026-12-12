@@ -34,7 +34,7 @@ template = "index.html"
 ### Wrocław and Lower Silesia
 
 * [Bakara](@/v/bakara.md) {{ org_badge(org='mzw') }}
-* [Czasoprzestrzeń](@/v/czasoprzestrzen.md) {{ org_badge(orgs=['mzw', 'ptw']) }}
+* [Czasoprzestrzeń](@/v/czasoprzestrzen.md) {{ org_badge(orgs=['mzw', 'ptw', 'frpw']) }}
 * [GOSIR Głuchołazy](@/v/gosir-glucholazy.md) {{ org_badge(org='mzw') }}
 * [Opawa village](@/v/opawa.md) {{ org_badge(org='mzw') }}
 * [Ostrowskiego](@/v/ostrowskiego-wroclaw.md) {{ org_badge(org='mzw') }}
