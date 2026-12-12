@@ -1,4 +1,4 @@
 +++
-title = "Dziedzic / Photos"
+title = "Syriusz Dziedzic / Photos"
 template = "talent_gallery.html"
 +++
