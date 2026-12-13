@@ -27,11 +27,11 @@ has_video = true
 ## Card
 
 {% card() %}
-- - '[Schwarzmann](@/w/schwarzmann.md)'
-  - '[Disco Pablo](@/w/disco-pablo.md)'
 - - '[Alex Brave](@/w/alex-brave.md)'
   - '[Vincent Caravaggio](@/w/vincent-caravaggio.md)'
   - g: The Brave Show
+- - '[Schwarzmann](@/w/schwarzmann.md)'
+  - '[Disco Pablo](@/w/disco-pablo.md)'
 - - '[Polski Niedźwiedź](@/w/polski-niedzwiedz.md)'
   - 'Red Jack'
 - - 'Damian Miller'
@@ -53,6 +53,11 @@ has_video = true
   - '[Sigma Boy xD](@/w/sigma-boy.md)'
   - '[Whiteblade](@/w/whiteblade.md)'
   - s: Golden Ticket Four-Way Ladder Match
+- credits:
+    Host: '[Krzysztof Skwarczyński](@/w/krzysztof-skwarczynski.md)'
+    Chairman, ring announcer: '[Łukasz "Prezes" Okoński](@/w/lukasz-okonski.md)'
+    Referees: '[Sędzia Klaudiusz](@/w/sedzia-klaudiusz.md), [Sędzia Herno](@/w/sedzia-herno.md)'
+    Commentary: '[Krystian "Resivny" Smoleń](@/w/resivny.md), [Krzysztof Skwarczyński](@/w/krzysztof-skwarczynski.md)'
 {% end %}
 
 ### Highlights
@@ -63,4 +68,4 @@ has_video = true
 
 * [Cagematch event page](https://www.cagematch.net/r/?id=1&nr=468686)
 * [Official YouTube stream](https://www.youtube.com/watch?v=ZbVVGi-hwbI) (requires paid subscription)
-* [Open access video: The Brave Show, Red Jack vs Polski Niedźwiedź](https://www.youtube.com/watch?v=DBr07ZtFL0Q)
+* [Open access video: The Brave Show, Pablo vs Schwarzmann, Jack vs Niedźwiedź](https://www.youtube.com/watch?v=DBr07ZtFL0Q)
