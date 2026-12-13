@@ -27,31 +27,32 @@ has_video = true
 ## Card
 
 {% card() %}
+- - '[Schwarzmann](@/w/schwarzmann.md)'
+  - '[Disco Pablo](@/w/disco-pablo.md)'
 - - '[Alex Brave](@/w/alex-brave.md)'
   - '[Vincent Caravaggio](@/w/vincent-caravaggio.md)'
   - g: The Brave Show
 - - '[Polski Niedźwiedź](@/w/polski-niedzwiedz.md)'
   - 'Red Jack'
-- - '[Gwiezdny Marek](@/w/gwiezdny-marek.md)'
+- - 'Damian Miller'
+  - '[Conte](@/w/conte.md)'
+- - '[Daniel Razor](@/w/daniel-razor.md)'
+  - '[Fabian](@/w/fabian.md)'
+  - s: I Quit Match
+- - '["Starboy" Nano Lopez](@/w/nano-lopez.md)(c)'
+  - '[Syriusz Dziedzic](@/w/dziedzic.md)'
+  - c: '[PTW Underground Championship](@/c/ptw-underground-championship.md)'
+- - '[Misiek](@/w/misiek.md)'
+  - '[Isnorr](@/w/isnorr.md)'
+- - '[Pierre](@/w/pierre.md)'
+  - '[Gwiezdny Marek](@/w/gwiezdny-marek.md)'
   - '[Kalom](@/w/kalom.md)'
-  - '[Pierre](@/w/pierre.md)'
   - s: Triple Threat Match
-    nc: upcoming
-- - '[Alex Brave](@/w/alex-brave.md)'
+- - '[El G](@/w/el-g.md)'
+  - '[Alex Brave](@/w/alex-brave.md)'
   - '[Sigma Boy xD](@/w/sigma-boy.md)'
   - '[Whiteblade](@/w/whiteblade.md)'
-  - '[El G](@/w/el-g.md)'
   - s: Golden Ticket Four-Way Ladder Match
-    nc: upcoming
-- - '[Conte](@/w/conte.md)'
-  - 'Damian Miller'
-  - nc: upcoming
-- - '[Isnorr](@/w/isnorr.md)'
-  - '[Misiek](@/w/misiek.md)'
-  - nc: upcoming
-- - '[Disco Pablo](@/w/disco-pablo.md)'
-  - '[Schwarzmann](@/w/schwarzmann.md)'
-  - nc: upcoming
 {% end %}
 
 ### Highlights

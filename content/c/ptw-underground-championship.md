@@ -200,6 +200,11 @@ On 2.07.2025 PTW [announced][speed-zwolniony] that Max Speed was fired from the 
   - s: Singles Match
     en: '[PTW: Konfrontacja](@/e/ptw/2026-11-21-ptw-konfrontacja.md)'
     ed: '2026-11-21'
+- - '"Starboy" Nano Lopez(c)'
+  - '[Syriusz Dziedzic](@/w/dziedzic.md)'
+  - s: Singles Match
+    en: '[PTW: Złoty Bilet](@/e/ptw/2026-12-12-ptw-zloty-bilet.md)'
+    ed: '2026-12-12'
 {% end %}
 
 [pawłowski-my-wrestling-live]: https://www.youtube.com/watch?v=D4kwKCFbY9c
