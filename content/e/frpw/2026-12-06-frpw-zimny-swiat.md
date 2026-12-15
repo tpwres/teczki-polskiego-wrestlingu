@@ -78,6 +78,6 @@ has_video = true
 
 ## References
 
+* [Cagematch event page](https://www.cagematch.net/?id=1&nr=469393)
 * [Video, part 1](https://www.youtube.com/watch?v=ePYtO8dAWOc) - Speed vs Maverick vs Sentinel, Völler vs Kalyana, Biuro Platowe vs Kolektyw, Oskar Alexander vs Vic Golden, and backstage segments
 * [Video, part 2](https://www.youtube.com/watch?v=6pgyK7jHvtA) - Paskal vs Goblin, Queen added to the tournament, The Grind vs Boro & Muti, Crane vs Schwartz
-* [Cagematch event page](https://www.cagematch.net/?id=1&nr=469393)
