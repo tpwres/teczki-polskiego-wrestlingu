@@ -10,7 +10,7 @@ orgs = ["frpw"]
 city = "Krasnystaw"
 toclevel = 2
 has_video = false
-collapse_gallery = false
+collapse_gallery = true
 [extra.gallery]
 +++
 
