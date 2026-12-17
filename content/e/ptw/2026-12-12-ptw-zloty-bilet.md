@@ -42,7 +42,7 @@ has_video = true
 - - '["Starboy" Nano Lopez](@/w/nano-lopez.md)(c)'
   - '[Syriusz Dziedzic](@/w/dziedzic.md)'
   - c: '[PTW Underground Championship](@/c/ptw-underground-championship.md)'
-- - '??? "Thorgal" Król'
+- - 'Łukasz "Thorgal" Król'
   - g: '"Thorgal" announces the medieval duel.'
 - - 'Rafał "Rafcio" Bieńczak'
   - 'Michał ???'
