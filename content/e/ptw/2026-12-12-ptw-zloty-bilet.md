@@ -42,6 +42,10 @@ has_video = true
 - - '["Starboy" Nano Lopez](@/w/nano-lopez.md)(c)'
   - '[Syriusz Dziedzic](@/w/dziedzic.md)'
   - c: '[PTW Underground Championship](@/c/ptw-underground-championship.md)'
+- - 'Rafał "Rafcio" Bieńczak'
+  - 'Michał ???'
+  - s: Medieval knight duel
+    nc: Referee stoppage
 - - '[Misiek](@/w/misiek.md)'
   - '[Isnorr](@/w/isnorr.md)'
 - - '[Pierre](@/w/pierre.md)'
@@ -57,15 +61,17 @@ has_video = true
     Host: '[Krzysztof Skwarczyński](@/w/krzysztof-skwarczynski.md)'
     Chairman, ring announcer: '[Łukasz "Prezes" Okoński](@/w/lukasz-okonski.md)'
     Referees: '[Sędzia Klaudiusz](@/w/sedzia-klaudiusz.md), [Sędzia Herno](@/w/sedzia-herno.md)'
+    Knight Duel Referee: 'Mariusz "Green Terminator" Piotrowski'
     Commentary: '[Krystian "Resivny" Smoleń](@/w/resivny.md), [Krzysztof Skwarczyński](@/w/krzysztof-skwarczynski.md)'
 {% end %}
 
 ### Highlights
 
-* TBD
+* During the break in the show [Iwul, potwierdź] there was a fight of two knights in full plate armour, from a historical reenactment group called Early Medieval Clash.
 
 ## References
 
 * [Cagematch event page](https://www.cagematch.net/r/?id=1&nr=468686)
 * [Official YouTube stream](https://www.youtube.com/watch?v=ZbVVGi-hwbI) (requires paid subscription)
 * [Open access video: The Brave Show, Pablo vs Schwarzmann, Jack vs Niedźwiedź](https://www.youtube.com/watch?v=DBr07ZtFL0Q)
+* [Video: Medieval knight duel](https://www.youtube.com/watch?v=QA23HPAqmoU)
