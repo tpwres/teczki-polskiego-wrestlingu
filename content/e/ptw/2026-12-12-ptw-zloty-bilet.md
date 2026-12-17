@@ -75,7 +75,7 @@ has_video = true
 ### Highlights
 
 * After the break in the show there was a fight of two armoured knights, performed by a historical reenactment group called Early Medieval Clash. It served as a teaser of a full show by this group, set to take place in Szafirowy Dwór on 31.01.2027 - [Early Medieval Clash 5][gala rycerzy].
-* [Isnorr](@/w/isnorr.md) made his PTW debut with fellow [PpW](@/w/ppw.md) wrestler [Gloria G Szek](@/w/gloria-g-szek.md) in his corner. They are the first two wrestlers from other Polish promotions to make a guest appearance in PTW.
+* [Isnorr](@/w/isnorr.md) made his PTW debut with fellow [PpW](@/o/ppw.md) wrestler [Gloria G Szek](@/w/gloria-g-szek.md) in his corner. They are the first two wrestlers from other Polish promotions to make a guest appearance in PTW.
 * Valentina Vex accompanied each member of [Proroctwo](@/tt/proroctwo.md) to the ring for their matches.
 * Martusia continued her duties as the manager of First Class, but also started a solo storyline with [Gwiezdny Marek](@/w/gwiezdny-marek.md), whom she helped out of the arena after his defeat in the Triple Threat Match.
 * The Ladder Match resulted in two casualties: [Whiteblade](@/w/whiteblade.md) broke his tibia and [Sigma Boy xD](@/w/sigma-boy.md) hit his head, necessitating stitches and a tomography examination. Both posted their injuries as Instagram stories after the show.
