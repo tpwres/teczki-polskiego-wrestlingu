@@ -37,7 +37,7 @@ has_video = true
 - - '[Polski Niedźwiedź](@/w/polski-niedzwiedz.md)'
   - 'Red Jack'
 - - 'Damian Miller'
-  - '[Conte](@/w/conte.md); Martusia
+  - '[Conte](@/w/conte.md); Martusia'
 - - '[Daniel Razor](@/w/daniel-razor.md)'
   - '[Fabian](@/w/fabian.md)'
   - s: I Quit Match
