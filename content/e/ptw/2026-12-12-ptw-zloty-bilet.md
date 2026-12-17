@@ -1,7 +1,7 @@
 +++
 title = "PTW: Złoty Bilet"
 template = "event_page.html"
-authors = ["M3n747, Szymon 'Iwul'Iwulski"]
+authors = ["M3n747, Szymon 'Iwul' Iwulski"]
 aliases = ["/e/ptw/2026-12-12-ptw-wszystko-albo-nic"]
 [taxonomies]
 chronology = ["ptw"]
@@ -32,7 +32,7 @@ has_video = true
 - - '[Alex Brave](@/w/alex-brave.md)'
   - '[Vincent Caravaggio](@/w/vincent-caravaggio.md)'
   - g: The Brave Show
-- - '[Schwarzmann](@/w/schwarzmann.md); Valentina Vex'
+- - '[Schwarzmann](@/w/schwarzmann.md) w/ Valentina Vex'
   - '[Disco Pablo](@/w/disco-pablo.md)'
 - - '[Polski Niedźwiedź](@/w/polski-niedzwiedz.md)'
   - 'Red Jack'
@@ -48,7 +48,7 @@ has_video = true
   - s: Medieval knight duel
     nc: Referee stoppage  
 - - '["Starboy" Nano Lopez](@/w/nano-lopez.md)(c)'
-  - '[Syriusz Dziedzic](@/w/dziedzic.md); Valentina Vex'
+  - '[Syriusz Dziedzic](@/w/dziedzic.md) w/ Valentina Vex'
   - c: '[PTW Underground Championship](@/c/ptw-underground-championship.md)'
 - - '[Misiek](@/w/misiek.md)'
   - '[Isnorr](@/w/isnorr.md); [Gloria G Szek](@/w/gloria-g-szek.md)'
@@ -58,7 +58,7 @@ has_video = true
   - s: Triple Threat Match
 - - '[Gwiezdny Marek](@/w/gwiezdny-marek.md)'
   - 'Martusia'
-  - g: 'Martusia helps Marek out of the ring'
+  - g: 'Martusia helps Marek out of the ring.'
 - - '[El G](@/w/el-g.md)'
   - '[Alex Brave](@/w/alex-brave.md)'
   - '[Sigma Boy xD](@/w/sigma-boy.md)'
@@ -74,11 +74,11 @@ has_video = true
 
 ### Highlights
 
-* After the break in the show there was a fight of two knights in full plate armour, from a historical reenactment group called Early Medieval Clash. This was made as a teaser of a full show from this group, set to happen in Szafirowy Dwór on January 31st - [Early Medieval Clash 5][gala rycerzy].
+* After the break in the show there was a fight of two armoured knights, performed by a historical reenactment group called Early Medieval Clash. It served as a teaser of a full show by this group, set to take place in Szafirowy Dwór on 31.01.2027 - [Early Medieval Clash 5][gala rycerzy].
 * [Isnorr](@/w/isnorr.md) made his PTW debut with fellow [PpW](@/w/ppw.md) wrestler [Gloria G Szek](@/w/gloria-g-szek.md) in his corner. They are the first two wrestlers from other Polish promotions to make a guest appearance in PTW.
 * Valentina Vex accompanied each member of [Proroctwo](@/w/proroctwo.md) to the ring for their matches.
-* Martusia continued her duties as a manager of First Class, but also started a solo storyline with [Gwiezdny Marek](@/w/gwiezdny-marek.md), whom she helped out of the arena after his defeat in Triple Threat Match.
-* Ladder match resulted in 2 casualties: [Whiteblade](@/w/whiteblade.md) broke his tibia bone and [Sigma Boy xD](@/w/sigma-boy.md) hit his head, resulting in stitches and tomography examination. Both posted their injuries as Instagram stories after the show.
+* Martusia continued her duties as the manager of First Class, but also started a solo storyline with [Gwiezdny Marek](@/w/gwiezdny-marek.md), whom she helped out of the arena after his defeat in the Triple Threat Match.
+* The Ladder Match resulted in two casualties: [Whiteblade](@/w/whiteblade.md) broke his tibia and [Sigma Boy xD](@/w/sigma-boy.md) hit his head, necessitating stitches and a tomography examination. Both posted their injuries as Instagram stories after the show.
 
 ## References
 
@@ -87,4 +87,4 @@ has_video = true
 * [Open access video: The Brave Show, Pablo vs Schwarzmann, Jack vs Niedźwiedź](https://www.youtube.com/watch?v=DBr07ZtFL0Q)
 * [Video: Medieval knight duel](https://www.youtube.com/watch?v=QA23HPAqmoU)
 
-[gala rycerzy]: https://www.facebook.com/photo?fbid=122311141928179757&set=a.122095198592179757
+[gala rycerzy]: https://www.facebook.com/photo?fbid=122311141928179757
