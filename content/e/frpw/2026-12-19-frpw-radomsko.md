@@ -1,7 +1,7 @@
 +++
 title = "FRPW: Wrestling w Twoim Mieście - Radomsko"
 template = "event_page.html"
-authors = ["M3n747"]
+authors = ["M3n747", "Krzysztof Zych"]
 [taxonomies]
 chronology = ["frpw", "wrestling-w-twoim-miescie"]
 venue=["phs-radomsko"]
