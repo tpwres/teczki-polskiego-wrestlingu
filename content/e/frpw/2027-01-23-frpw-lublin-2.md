@@ -18,26 +18,24 @@ The sixth show in the "Wrestling w Twoim Mieście" (_Wrestling in Your City_) se
 ## Build-up
 
 * On 3.12.2026 FRPW announced a number of workers, without further details: [Kalyana](@/w/kalyana.md), [Olgierd](@/w/olgierd.md), [Jakub](@/w/jakub.md), [Goblin](@/w/goblin.md), [Mutant](@/w/mutant.md), [Boro](@/w/boro.md), [Oskar Alexander](@/w/oskar-alexander.md) and [Markus Paskal](@/w/markus-paskal.md).
+* The first match-up, announced on 17.12.2026, was ["Ladykiller" Boro](@/w/boro.md) vs ["Fox" Jakub](@/w/jakub.md).
 
 ## Predicted card
 
 {% card(predicted=true) %}
+- - '["Fox" Jakub](@/w/jakub.md)'
+  - '["Ladykiller" Boro](@/w/boro.md)'
+  - nc: upcoming
 - - '[Kalyana](@/w/kalyana.md)'
   - '???'
   - nc: upcoming
 - - '[Olgierd](@/w/olgierd.md)'
   - '???'
   - nc: upcoming
-- - '[Jakub](@/w/jakub.md)'
-  - '???'
-  - nc: upcoming
 - - '[Goblin](@/w/goblin.md)'
   - '???'
   - nc: upcoming
 - - '[Mutant](@/w/mutant.md)'
-  - '???'
-  - nc: upcoming
-- - '[Boro](@/w/boro.md)'
   - '???'
   - nc: upcoming
 - - '[Oskar Alexander](@/w/oskar-alexander.md)'
