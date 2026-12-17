@@ -43,7 +43,7 @@ has_video = true
   - '[Syriusz Dziedzic](@/w/dziedzic.md)'
   - c: '[PTW Underground Championship](@/c/ptw-underground-championship.md)'
 - - '??? "Thorgal" Król'
-  - g: "Thorgal" announces the medieval duel.
+  - g: '"Thorgal" announces the medieval duel.'
 - - 'Rafał "Rafcio" Bieńczak'
   - 'Michał ???'
   - s: Medieval knight duel
