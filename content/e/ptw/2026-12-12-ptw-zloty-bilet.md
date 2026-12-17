@@ -1,7 +1,7 @@
 +++
 title = "PTW: Złoty Bilet"
 template = "event_page.html"
-authors = ["M3n747, Szymon "Iwul" Iwulski"]
+authors = ["M3n747, Szymon 'Iwul'Iwulski]
 aliases = ["/e/ptw/2026-12-12-ptw-wszystko-albo-nic"]
 [taxonomies]
 chronology = ["ptw"]
