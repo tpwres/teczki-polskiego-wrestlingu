@@ -349,6 +349,12 @@ Immediately after Biesiad won the title match at Ledwo Legalne IV, Mister Z gran
   - s: Singles Match
     en: '[PpW: Duch Świąt, Smak Krwi 2](@/e/ppw/2026-12-05-ppw-duch-swiat-smak-krwi-2.md)'
     ed: '2026-12-05'
+- - 'Gabriel Queen(c)'
+  - '[Max Speed](@/w/max-speed.md)'
+  - s: Super Indy Match
+    en: '[PpW Najlepsza Gala w Mieście 3](@/e/ppw/2027-01-15-ppw-najlepsza-gala-w-miescie-3.md)'
+    ed: '2027-01-15'
+    nc: upcoming
 {% end %}
 
 ## References
