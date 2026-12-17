@@ -69,7 +69,7 @@ has_video = true
 
 ### Highlights
 
-* During the break in the show [Iwul, potwierdź] there was a fight of two knights in full plate armour, from a historical reenactment group called Early Medieval Clash.
+* After the break in the show [Iwul, potwierdź] there was a fight of two knights in full plate armour, from a historical reenactment group called Early Medieval Clash.
 
 ## References
 
