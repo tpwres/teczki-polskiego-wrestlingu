@@ -19,6 +19,7 @@ Najlepsza Gala W Mieście 3 (_The Best Show in Town 3_) is an upcoming event by 
 * The first match to be announced - on 7.12.2026 - was a Last Man Standing between [Oskar Alexander](@/w/oskar-alexander.md) and [Biesiad Strong](@/w/biesiad.md).
 * On 9.12.2026 PpW announced [Boro](@/w/boro.md) & [Muti](@/w/mutant.md) vs [Maverick](@/w/maverick.md) & [Sentinel](@/w/sentinel.md) in a Tag Team Match.
 * A [video][fox-deal] published by PpW on 11.12.2026 saw [Jakub](@/w/jakub.md) and [Mister Z](@/w/mister-z.md) discussing the details of a deal that would earn Jakub a title match at [Prawo Ulicy](@/e/ppw/2027-01-30-ppw-prawo-ulicy.md), should he succeed in defeating [Olgierd](@/w/olgierd.md). The match was officially confirmed the next day.
+* In a [video][pilkarzyki] published on 16.12.2026 [Gabriel Queen](@/w/gabriel-queen.md) challenged [Max Speed](@/w/max-speed.md) to a match for his [PpW Championship](@/c/ppw-championship.md), angering [Goblin](@/w/goblin.md) in the process. Their match was officially confirmed the next day.
 
 ## Predicted card
 
@@ -34,6 +35,11 @@ Najlepsza Gala W Mieście 3 (_The Best Show in Town 3_) is an upcoming event by 
 - - '[Jakub](@/w/jakub.md)'
   - '[Olgierd](@/w/olgierd.md)'
   - nc: upcoming
+- - '[Gabriel Queen](@/w/gabriel-queen.md)(c)'
+  - '[Max Speed](@/w/max-speed.md)'
+  - c: '[PpW Championship](@/c/ppw-championship.md)'
+    s: Super Indy Match
+    nc: upcoming
 {% end %}
 
 ### Highlights
@@ -46,3 +52,4 @@ Najlepsza Gala W Mieście 3 (_The Best Show in Town 3_) is an upcoming event by 
 * [Facebook post announcing the event](https://www.facebook.com/OficjalnePPW/posts/pfbid02Firp239wHuyex8HVmzKdqAhwTuHTMMjCNKoMVV8Tv8zxHgkfNjX8TCVRNBTjBHT6l)
 
 [fox-deal]: https://www.facebook.com/reel/1150163534485576
+[pilkarzyki]: https://www.facebook.com/reel/1794093542274950
