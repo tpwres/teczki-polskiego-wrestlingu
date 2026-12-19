@@ -19,7 +19,7 @@ Gloria G Szek is a Polish female wrestler, part-time referee and a co-founder of
   - Martynka {{ org_badge(orgs=['ppw']) }}
   - Referee Martyna {{ org_badge(orgs=['ppw']) }} (Japanese excursion)
   - "Szeku" Martynka {{ org_badge(orgs=['ppw', 'frpw']) }}
-  - Gloria G Szek {{ org_badge(orgs=['frpw', 'ppw']) }}
+  - Gloria G Szek {{ org_badge(orgs=['frpw', 'ppw', 'ptw']) }}
   - Gloria {{ org_badge(orgs=['frpw']) }}
 * Trained by:
   - [Ewenement Dojo / Warszawska Szkoła Wrestlingu](@/o/dojo.md) (2024-)
@@ -52,6 +52,10 @@ At [PpW x Wixapol: Wrestling Rave Na Basenie](@/e/ppw/2026-08-15-ppw-wixapol.md)
 On April 27th, a women's match at [Ewenement Dojo Showcase](@/e/dojo/2026-05-03-dojo_frpw-showcase.md) was announced. Martynka, now with an added "Szeku" nickname (after the [manufacturer][szek] of her outfit), would make her singles debut against [Agentka Agatka](@/w/agentka-agatka.md). This marked the first women's match between two Polish performers in over six years, since [Bianca](@/w/bianca.md) vs [Diana Rega](@/w/diana-strong.md) at [KPW Arena 16](@/e/kpw/2020-02-01-kpw-arena-16.md). Gloria followed up by wrestling at the promotion's [first fully independent show](@/e/frpw/2026-07-19-frpw-dojo-showcase-2.md), teaming up with [Goblin](@/w/goblin.md) against [Agentka Agatka](@/w/agentka-agatka.md) and [Gabriel Queen](@/w/gabriel-queen.md), although to no avail. Later that year she was announced for a variety of matches at [FRPW's Autumn tour](@/e/frpw-wrestling-w-twoim-miescie.md).
 
 At FRPW's [show in Siedlce](@/e/frpw/2026-10-03-frpw-siedlce.md) Gloria worked as a heel. She managed [Jakub](@/w/jakub.md), the pair referencing a villainous stable active in the German wrestling scene known as "Kolektyw" (_The Collective_), though not announced as such. She continued her role as Kolektyw's member by teaming up with [Olgierd](@/w/olgierd.md) to face [Max Speed](@/w/max-speed.md) and Kalyana at [Na Słowo Honoru](@/e/frpw/2026-11-08-frpw-na-slowo-honoru.md). After winning this match, Gloria challenged Kalyana for a match at [FRPW's show in Krasnystaw](@/e/frpw/2026-11-28-frpw-krasnystaw.md) with the #1 Contendership for wXw Academy Championship on the line. 
+
+### Prime Time Wrestling (2026-)
+
+Gloria debuted for [Prime Time Wrestling](@/o/ptw.md) at [Złoty Bilet](@/e/ptw/2026-12-12-ptw-zloty-bilet.md), acting as [Isnorr's](@/w/isnorr.md) manager.
 
 ## In wrestling
 
