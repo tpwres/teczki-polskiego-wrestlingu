@@ -13,7 +13,7 @@ has_video = false
 [extra.gallery]
 +++
 
-The fifth show in the "Wrestling w Twoim Mieście" (_Wrestling in Your City_) series will be held in the local {{ map_pin(v="Powiatowa Hala Sportowa w Radomsku") }}County Sports Hall in Radomsko. It will be the first wrestling show in Radomsko.
+The fifth show in the "Wrestling w Twoim Mieście" (_Wrestling in Your City_) series was held in the local {{ map_pin(v="Powiatowa Hala Sportowa w Radomsku") }}County Sports Hall in Radomsko. It was the first wrestling show in Radomsko.
 
 ## Build-up
 
@@ -23,9 +23,18 @@ The fifth show in the "Wrestling w Twoim Mieście" (_Wrestling in Your City_) se
 * In an Instagram reel of his own, Oskar Haller recalled receiving a 20-page fax from Völler. Instead of reading and translating it from German, he stated the premise: they offered that if he and Emil win the match, it will be Haller who proceeds to the tournament.
 * In a [video][tygrys-za-mgla] published on 16.12.2026 [Goblin](@/w/goblin.md) complained to [Gustav Gryffin](@/w/gustav-gryffin.md) about [Markus Paskal's](@/w/markus-paskal.md) Tiger Lockjaw from the [last show](@/e/frpw/2026-12-06-frpw-zimny-swiat.md) being an unfair move, and demanded a rematch. Gustav promptly agreed, banning the use of the Tiger Lockjaw in the match. [Jacob Crane](@/w/jacob-crane.md), also present in Gustav's office and unhappy with Gryffin showing apparent favouritism to his friend, also banned Goblin from using his Green Mist.
 
-## Predicted card
+## Card
 
-{% card(predicted=true) %}
+{% card() %}
+- - '[Bart Petro](@/w/bart-petro.md)'
+  - '[adept Sawo](@/w/sawo.md)'
+  - n: Pre-show
+
+
+- - '[Jacob Crane](@/w/jacob-crane.md)'
+  - '[Asara](@/w/asara.md)'
+  - nc: w trakcie
+
 - - '[Olgierd](@/w/olgierd.md)'
   - '[Mutant](@/w/mutant.md)'
   - nc: upcoming
@@ -40,6 +49,10 @@ The fifth show in the "Wrestling w Twoim Mieście" (_Wrestling in Your City_) se
   - '[Markus Paskal](@/w/markus-paskal.md)'
   - s: Handicap Match
     nc: upcoming
+
+- credits:
+    Host, Ring Announcer: '[Istociarz](@/w/istociarz.md)'
+    Referee: '[Sędzia Seweryn](@/w/sedzia-seweryn.md)'
 {% end %}
 
 ### Highlights
