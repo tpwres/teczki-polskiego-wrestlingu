@@ -236,6 +236,14 @@ Three final shows of the year saw the tournament for Golden Ticket - starting wi
 
 #### Debuts and departures
 
+Mid-2026, PTW organised the _Lucky 8_ contest. Rookies from Academy, mentored by established PTW wrestlers, competed in various games, shown in social media and scoring points. The result was a three-way draw: [Pierre](@/w/pierre.md), [Gwiezdny Marek](@/w/gwiezdny-marek.md) and [Kalom](@/w/jack-kalom.md) (formerly Jack Kalom from MCW) all were awarded PTW contracts and spots in annual Gold Rush Rumble. Other contestants who remained on PTW programming include: Paula (later renamed Valentina Vex) and Martusia who became a manager for First Class tag team.
+
+Damian Miller made his debut as a refined, sharp-dressed villain, slowly starting to dominate the midcard.
+Rookies Bumper and Dropper, initially competing as rookie tag team, got their permanent spots in PTW programming. Bumper, mentored by debuting manager Dominique VaDique, became a fashionista character, Fabian. Dropper turned into Whiteblade, a masked psychopath. Boguś, denied his proper debut by Pawłowski for most of 2026 finally started his in-ring career.
+El Clavo, a "luchador from Tijuana" made his debut as lower-card talent. Seemingly, this is another disguised Pole, just like [El Ogre](@/w/olgierd.md) as there are no records of his international career.
+
+On international front, various competitors made their debuts:
+
 ##### Termination of Pawłowski
 
 On 1.09.2026 PTW published an [official statement][pawel-zwolniony] of [Pawłowski's](@/w/pan-pawlowski.md) termination from PTW, although no specific reasons were given. This left [Łukasz Okoński](@/w/lukasz-okonski.md), who acquired full ownership, as the sole proprietor of Prime Time Wrestling. In a [video][okon-wyjasnia] posted two days later, Okoński added that he will share the creative process with members of the roster, rather than handling it by himself. For a time after the announcement, PTW's [official website][strona-ptw] listed Pawłowski as a coach at the [PTW Academy](@/o/ptw-academy.md), however by the late September his bio was removed from the site.
