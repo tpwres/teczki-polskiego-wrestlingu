@@ -6,7 +6,7 @@ authors = ["Szymon Iwulski", "Sewi The Referee", "M3n747"]
 [taxonomies]
 chrono_root = ["ptw"]
 [extra]
-toclevel = 5
+toclevel = 3
 [extra.gallery]
 manifest = "@/o/ptw-gallery.toml"
 +++
