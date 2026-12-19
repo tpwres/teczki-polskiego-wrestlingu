@@ -11,7 +11,7 @@ toclevel = 3
 manifest = "@/o/ptw-gallery.toml"
 +++
 
-Prime Time Wrestling is a Polish wrestling organisation founded in 2021 in Silesia by [Arkadiusz "Pan" Pawłowski](@/w/pan-pawlowski.md) and Marcin "Rzeźnik" Rzeźniczek. Initially operating in Chorzów, PTW later moved to Kozłów - a village on the outskirts of Gliwice.
+Prime Time Wrestling is a Polish wrestling organisation founded in 2021 in Silesia by [Arkadiusz "Pan" Pawłowski](@/w/pan-pawlowski.md) and Marcin "Rzeźnik" Rzeźniczek. Initially operating in Chorzów, PTW later moved to Kozłów - a village in the outskirts of Gliwice.
 
 ## History
 
@@ -216,9 +216,23 @@ On the international front, the Austrian sister promotion PTW:WWA has effectivel
 
 ### 2026
 
-2026 became another year of steady operations by PTW. They kept hosting shows in Kozłów, gradually improving the arena and production quality. As the aftermath of 2025 storyline, Pawłowski was pushed out of the product, staying kayfabe-fired. After making a brief return as the ring announcer and the head of [PTW Academy](@/o/ptw-academy.md) he left PTW altogether, leaving the organisation to Okoński.
+2026 became another year of steady operations by PTW. They kept hosting the shows in Kozłów, gradually improving the arena and production quality. As the aftermath of 2025 storyline, Pawłowski was pushed out of the product, staying kayfabe fired. After making a brief return as a ring announcer and head of [PTW Academy](@/o/ptw-academy.md) he left PTW altogether, leaving the organisation to Okoński. After Pawłowski's exit, the promotion seemingly opened up, seeing the wave of returns from competitors who made their exit in 2024, as well as debuts from Polish wrestling scene.
 
 #### Storylines summary
+
+After months of defending the PTW Championship, Spartan felt discarded by Okoński, whose loyal soldier he once was. The Chairman reinstating Pawłowski into the federation was the final straw and at [Ślepa Furia](@/e/ptw/2026-07-18-ptw-slepa-furia.md) Spartan turned heel. He discarded the PTW:WWA Championship and later declared that his contract is up in December and he wishes to take PTW Championship away from the organisation and defend it in "some other federation". [Vincent Caravaggio](@/w/vincent-caravaggio.md), formerly a member of Pawłowski's [Nietykalni](@/tt/nietykalni.md) won Gold Rush Rumble, awarding him a titleshot and later turned babyface, invoking noblesse oblige. At [PTW:Konfrontacja](@/e/ptw/2026-11-21-ptw-konfrontacja.md), he defeated Spartan in _Do Trzech Razy Sztuka_ match, thwarting his plan before December even came.
+
+[Royal Rebels](@/tt/royal-rebels.md) held on to the [PTW Tag Team Championship](@/c/ptw-championship.md) long after Nietykalni's end until [PTW: Krew, pot i Łzy](@/e/ptw/2026-05-23-ptw-krew-pot-i-lzy.md), where they lost to the duo of [Miyagi Sigma](@/tt/miyagi-sigma.md), culminating a rivalry started in 2025. They kept a loose relationship over the year, focusing on their single careers. In December, [Alex Brave](@/w/alex-brave.md) turned on Caravaggio, thus breaking their tag team.
+
+At [Totalna Anihilacja](@/e/ptw/2025-11-15-ptw-totalna-anihilacja.md), [Nano Lopez](@/w/nano-lopez.md) managed to win [PTW Underground Championship](@/c/ptw-underground-championship.md) - the first championship in his career thanks to Pawłowski's interference. He continued his reign of terror as _King of the Underground_ over the whole year. After finishing [Daniel Razor](@/w/daniel-razor.md)'s quest to regain the title, he continued to succesfully defend it over one-off contenders.
+
+Razor himself got entangled into a blood feud with [Fabian](@/w/fabian.md), spending the second half of the year fighting him. Eventually, he defeated Fabian in an _I quit match_ at the final show of the year.
+
+At [Odrodzenie](@/e/ptw/2026-01-31-ptw-odrodzenie.md) [Damian Lambert](@/w/damian-lambert.md) debuted a new persona, preaching that a mysterious "Prophet" who knows all the answers would come to PTW and save everyone from alleged "end of the world". He later revealed The Prophet as himself and recruited Dropper, now rechristened [Whiteblade](@/w/whiteblade.md). Later on, the group added [Sawicki](@/w/sawicki.md) but they never appeared as a trio, as Lambert quietly left PTW. Sawicki dubbed him The False Prophet, but reiterated that his prophecy is still intact. The duo continued to compete in tag team division as [Proroctwo](@/tt/proroctwo.md) and later on managed to win the PTW Tag Team Championship with the help of returning [Syriusz Dziedzic](@/w/dziedzic.md). With addition of Valentina Vex, the group was revamped, barely resembling the vision of initial Prophet.
+
+In the women's division, Diana's chance for a rematch came at [More Moné, More Problems](@/e/ptw/2026-03-29-ptw-more-mone-more-problems.md). She managed to reclaim the title from reigning Champion [Mercedes Moné](@/w/mercedes-mone.md). However, her victory came at the cost of turning to dark side, when she low-blowed [Referee Klaudiusz](@/w/sedzia-klaudiusz.md) and smacked Mercedes with the title belt. Later on she crowned herself as "Queen of Polish wrestling", becoming cocky and delusional, calling out all the prospective rookies. However, with her limited appearances in PTW, the gimmick was seemingly dropped, as she did not appear for the promotion since June 2026. In late 2026, PTW's women's division marked a significant milestone, as Valentina Vex became the first female [PTW Academy](@/o/ptw-academy.md) graduate to make her in-ring debut.
+
+Three final shows of the year saw the tournament for Golden Ticket - starting with qualifier matches and culminating with ladder match. The rules were a slightly altered _Money in the bank_ - winning required not only retrieving the briefcase from the rafters, but also opening it to get hold of the Golden Ticket itself. [El G](@/w/el-g.md) won, thus becoming eligible to get any match of his choosing.
 
 #### Debuts and departures
 
@@ -226,7 +240,7 @@ On the international front, the Austrian sister promotion PTW:WWA has effectivel
 
 On 1.09.2026 PTW published an [official statement][pawel-zwolniony] of [Pawłowski's](@/w/pan-pawlowski.md) termination from PTW, although no specific reasons were given. This left [Łukasz Okoński](@/w/lukasz-okonski.md), who acquired full ownership, as the sole proprietor of Prime Time Wrestling. In a [video][okon-wyjasnia] posted two days later, Okoński added that he will share the creative process with members of the roster, rather than handling it by himself. For a time after the announcement, PTW's [official website][strona-ptw] listed Pawłowski as a coach at the [PTW Academy](@/o/ptw-academy.md), however by the late September his bio was removed from the site.
 
-The sole proprietorship of PTW by Okoński turned out to be a simplification - while he hosts the shows under the PTW brand, the legal entity behind the organisation (PTW Poland Sp. z o.o. - _PTW Poland Ltd._) remained fully owned by Pawłowski. This is supported by [extracts][[PTW-krs] from the official company registrar. Later on, Okoński clarified he did not want to inherit a company ridden with debt.
+The sole proprietorship of PTW by Okoński turned out to be a simplification - while he hosts the shows under PTW brand, the legal entity behind the organisation (PTW Poland sp. z o.o - eng.: PTW Poland Ltd) remained fully owned by Pawłowski. This is supported by [extracts][[PTW-krs] from official company register. Later on, Okoński clarified he did not want to inherit a company ridden with debt.
 
 ##### Other debuts and departures
 
@@ -245,6 +259,8 @@ In a [live interview][pawłowski-my-wrestling-live] for MyWrestling, Pawłowski 
 Asked about overdue payments for [Total Blast From The Past](@/e/ptw/2024-05-11-ptw-6.md), which saw many competitors leave soon thereafter, Pawłowski changed his narrative about PTW's debts. In his prior appearance for Kanał Zero he'd promised to pay off all the debts that PTW had. Now he alleged there were never any debts, except for PTW ex-wrestlers owing the promotion money for trainings. However, he chose to graciously absolve them of these debts to avoid any further contact with them.
 
 Asked about [Legacy of Wrestling](@/o/low.md), he claimed there were no attempts to invite PTW competitors. Multiple insiders in the chat confirmed otherwise, so Pawłowski proceeded to explain that the only way to invite a PTW wrestler to other show is through the promoter, as they are contracted performers. When asked by a person in the chat whether "El Homo" led on a chain by a half-naked woman at [Underground 25](@/e/ptw/2024-12-07-ptw-underground-25.md) was in line with the family friendly approach chosen by PTW, he responded that this was entirely [Prezes Okoński's](@/w/lukasz-okonski.md) idea, which Pawłowski didn't fully like, but it did achieve the goal of getting people talking. He promptly followed this by stating that he'd wish PTW fans weren't idiots (_debile_), because then they'd be able to "make cool, intelligent content for cool, intelligent people".
+
+After Pawłowski's exit, the promotion seemingly changed their policy, with two debuts from Polish wrestling scene: [Isnorr](@/w/isnorr.md) and [Gloria G Szek](@/w/gloria-g-szek.md) as his manager.
 
 ## Foreign relations
 
