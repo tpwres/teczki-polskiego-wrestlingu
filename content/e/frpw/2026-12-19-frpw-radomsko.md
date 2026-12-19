@@ -1,7 +1,7 @@
 +++
 title = "FRPW: Wrestling w Twoim Mieście - Radomsko"
 template = "event_page.html"
-authors = ["M3n747", "Krzysztof Zych"]
+authors = ["M3n747", "Krzysztof Zych", "Ville Paananen"]
 [taxonomies]
 chronology = ["frpw", "wrestling-w-twoim-miescie"]
 venue=["phs-radomsko"]
@@ -29,27 +29,31 @@ The fifth show in the "Wrestling w Twoim Mieście" (_Wrestling in Your City_) se
 - - '[Bart Petro](@/w/bart-petro.md)'
   - '[adept Sawo](@/w/sawo.md)'
   - n: Pre-show
-
-
-- - '[Jacob Crane](@/w/jacob-crane.md)'
-  - '[Asara](@/w/asara.md)'
-  - nc: w trakcie
-
+- - '[Markus Paskal](@/w/markus-paskal.md)'
+  - '[Goblin](@/w/goblin.md)'
+  - s: Handicap Match
+- - '[Stowarzysz](@/w/stowarzysz.md) w/ [Monster High Suzie](@/w/monster-high-suzie.md)'
+  - '[Marcelito](@/w/marcelito.md)'
 - - '[Olgierd](@/w/olgierd.md)'
   - '[Mutant](@/w/mutant.md)'
-  - nc: upcoming
-- - '[Oskar Alexander](@/w/oskar-alexander.md)'
-  - '[Bartosz Plata](@/w/plata.md)'
-  - nc: upcoming
+  - nc: Double Count-Out
+- - '[Jakub](@/w/jakub.md)'
+  - '[Olgierd](@/w/olgierd.md)'
+  - '[Mutant](@/w/mutant.md)'
+  - '[Boro](@/w/boro.md)'
+  - '[Gustav Gryffin](@/w/gustav-gryffin.md)'
+  - g: Jakub & Olgierd attack Mutant, Boro runs in to help him. Gustav Gryffin orders a tag team match.
+- - 'Kolektyw: [Olgierd](@/w/olgierd.md) & [Jakub](@/w/jakub.md)'
+  - '[Boro](@/w/boro.md) & [Mutant](@/w/mutant.md)
+- - '[Jacob Crane](@/w/jacob-crane.md)'
+  - '[Asara](@/w/asara.md)'
 - - '[Max Speed](@/w/max-speed.md) & [Kalyana](@/w/kalyana.md)'
   - '[Emil Völler](@/w/emil-voeller.md) & [Oskar Haller](@/w/oskar-haller.md)'
   - s: Tag Team Match
-    nc: upcoming
-- - '[Goblin](@/w/goblin.md)'
-  - '[Markus Paskal](@/w/markus-paskal.md)'
-  - s: Handicap Match
-    nc: upcoming
-
+- - '[Oskar Alexander](@/w/oskar-alexander.md)'
+  - '[Bartosz Plata](@/w/plata.md)'
+- - '[Oskar Alexander](@/w/oskar-alexander.md)'
+  - g: 'Oskar thanks the audience, plugs [Najlepsi Z Najlepszych](@/e/frpw/2027-01-24-frpw-najlepsi-z-najlepszych.md)'
 - credits:
     Host, Ring Announcer: '[Istociarz](@/w/istociarz.md)'
     Referee: '[Sędzia Seweryn](@/w/sedzia-seweryn.md)'
