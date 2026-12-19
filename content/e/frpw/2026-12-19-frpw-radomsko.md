@@ -47,7 +47,7 @@ The fifth show in the "Wrestling w Twoim Mieście" (_Wrestling in Your City_) se
   - '[Boro](@/w/boro.md) & [Mutant](@/w/mutant.md)'
 - - '[Max Speed](@/w/max-speed.md)'
   - '[adept Mikołaj "SKS"](@/w/mikolaj-sks.md)'
-  - g: Wrestling training session for kids during the intermission
+  - g: Children's wrestling training session during intermission.
 - - '[Jacob Crane](@/w/jacob-crane.md)'
   - '[Asara](@/w/asara.md)'
 - - '[Max Speed](@/w/max-speed.md) & [Kalyana](@/w/kalyana.md)'
@@ -64,12 +64,12 @@ The fifth show in the "Wrestling w Twoim Mieście" (_Wrestling in Your City_) se
 
 ### Highlights
 
-* Goblin and Paskal both bended the rules of their match. Paskal, most obviously, brought a plastic bottle half-full of green fluid, and left it on the timekeepers desk.
-  Goblin, not to be outdone, held down Markus' hand in the same position as for the Tiger Lockjaw Nerve Pinch, feigning pain, but the referee broke the fake hold.
+* [Goblin](@/w/goblin.md) and [Paskal](@/w/markus-paskal.md) both bent the rules of their match. Paskal, most obviously, brought a plastic bottle half-filled with a green fluid, and left it on the timekeepers desk.
+  Goblin, not to be outdone, held down Markus's hand in the same position as for the Tiger Lockjaw Nerve Pinch, feigning pain, but the referee broke the fake hold.
   Ultimately, Paskal ran out of the ring, took a swig out of the bottle and spat Green Mist into Goblin's face to win.
-* During their entrance, Oskar Haller briefly ran back into the locker room, and emerged wearing new gear: a German-flag-colored football T-shirt just like Völler's, 
-  with the number 1 (to Völler's 9).He kept it on for most of the match.
-* This show had many more kids in attendance than previous FRPW shows. The kids collected autographs from their favorite wrestlers in a free booklet available at the merch stand. 
+* During their entrance, Oskar Haller briefly ran back into the locker room, and emerged wearing new gear: a German flag-colored football T-shirt just like Völler's, 
+  with the number 1 (to Völler's 9). He kept it on for most of the match.
+* This event had many more children in attendance than previous FRPW shows. The kids collected autographs from their favorite wrestlers in free booklets available at the merch stand. 
 
 ## References
 
