@@ -44,7 +44,7 @@ The fifth show in the "Wrestling w Twoim Mieście" (_Wrestling in Your City_) se
   - '[Gustav Gryffin](@/w/gustav-gryffin.md)'
   - g: Jakub & Olgierd attack Mutant, Boro runs in to help him. Gustav Gryffin orders a tag team match.
 - - 'Kolektyw: [Olgierd](@/w/olgierd.md) & [Jakub](@/w/jakub.md)'
-  - '[Boro](@/w/boro.md) & [Mutant](@/w/mutant.md)
+  - '[Boro](@/w/boro.md) & [Mutant](@/w/mutant.md)'
 - - '[Jacob Crane](@/w/jacob-crane.md)'
   - '[Asara](@/w/asara.md)'
 - - '[Max Speed](@/w/max-speed.md) & [Kalyana](@/w/kalyana.md)'
