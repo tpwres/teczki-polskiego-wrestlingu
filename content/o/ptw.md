@@ -11,7 +11,7 @@ toclevel = 3
 manifest = "@/o/ptw-gallery.toml"
 +++
 
-Prime Time Wrestling is a Polish wrestling organisation founded in 2021 in Silesia by [Arkadiusz "Pan" Pawłowski](@/w/pan-pawlowski.md) and Marcin "Rzeźnik" Rzeźniczek. Initially operating in Chorzów, PTW later moved to a nearby village of Kozłów.
+Prime Time Wrestling is a Polish wrestling organisation founded in 2021 in Silesia by [Arkadiusz "Pan" Pawłowski](@/w/pan-pawlowski.md) and Marcin "Rzeźnik" Rzeźniczek. Initially operating in Chorzów, PTW later moved to Kozłów - a village in the outskirts of Gliwice.
 
 ## History
 
@@ -216,11 +216,22 @@ On the international front, the Austrian sister promotion PTW:WWA has effectivel
 
 ### 2026
 
-#### Termination of Pawłowski
+2026 became another year of steady operations by PTW. They kept hosting the shows in Kozłów, gradually improving the arena and production quality. As the aftermath of 2025 storyline, Pawłowski was pushed out of the product, staying kayfabe fired. After making a brief return as a ring announcer and head of [PTW Academy](@/o/ptw-academy.md) he left PTW altogether, leaving the organisation to Okoński.
+
+#### Storylines summary
+
+#### Debuts and departures
+
+##### Termination of Pawłowski
 
 On 1.09.2026 PTW published an [official statement][pawel-zwolniony] of [Pawłowski's](@/w/pan-pawlowski.md) termination from PTW, although no specific reasons were given. This left [Łukasz Okoński](@/w/lukasz-okonski.md), who acquired full ownership, as the sole proprietor of Prime Time Wrestling. In a [video][okon-wyjasnia] posted two days later, Okoński added that he will share the creative process with members of the roster, rather than handling it by himself. For a time after the announcement, PTW's [official website][strona-ptw] listed Pawłowski as a coach at the [PTW Academy](@/o/ptw-academy.md), however by the late September his bio was removed from the site.
 
-## Polish wrestling scene
+The sole proprietorship of PTW by Okoński turned out to be a simplification - while he hosts the shows under PTW brand, the legal entity behind the organisation (PTW Poland sp. z o.o - eng.: PTW Poland Ltd) remained fully owned by Pawłowski. This is supported by [extracts][[PTW-krs] from official company registrar. Later on, Okoński clarified he did not want to inherit a company ridden with debt.
+
+##### Other debuts and departures
+
+## 
+Polish wrestling scene
 
 PTW's initial roster was built from wrestlers previously appearing in [MZW](@/o/mzw.md), [KPW](@/o/kpw.md), [MCW](@/o/mcw.md) and [PpW](@/o/ppw.md), however PTW itself is known for its lack of interaction with other federations in Poland.
 Talent were [strictly prohibited](@/a/polish-forbidden-door.md) from appearing in any other Polish rings and any form of cooperation, either as a performer or in a backstage role, resulted in "firing" from PTW.
@@ -319,6 +330,7 @@ On 2.07.2025 fans noticed that the official PTW website was replaced with a gene
 [czas-na-wrestling]: https://telewizjatvt.pl/?s=czas+na+wrestling
 [kasa-okonia]: https://www.facebook.com/PrimeTimeWrestlingPL/posts/pfbid0iFqn83h3b4kKVnnR5RcDMLf1aPgsgKMXp4h3xVRw5PdZ9cqHYHWPdLPMXh1qvjfkl?comment_id=562428546715279&reply_comment_id=995528549068105&__cft__[0]=AZU-ng20dgCTd4R68-RE0tWxjAqUCkQQXtMgnqZYDZ79CNiykw--ebu8H72faUFBHMD-l4TSQpypqQa79nmMzI8u5dfdmOzthKmkv8LpJ9sLJkNNK6NeIZU97lU3GAaEQyGcMUqaDhbudKdN0PcJi1L_vhgzdaE_OUKb1hmCpfstwc0yocNcrVO_5rz_RSMYM9U&__tn__=R]-R
 [santino-seminar]: https://www.facebook.com/events/4026337867610745/
+[PTW-krs]: https://wyszukiwarka-krs.ms.gov.pl/dane-szczegolowe-podmiotu;numerKRS=UaH5usR%2F9HhuLlo0s2wJgQ%3D%3D;typ=P
 [biggest-match]: https://www.facebook.com/photo?fbid=894964626189514&set=a.136592408693410
 [pawel-zwolniony]: https://www.facebook.com/PrimeTimeWrestlingPL/posts/pfbid0JcWNEJ1GQ9VAiAUwTU5kpJbSYUterXZ5Cxug7DkGHup45Fb8jQfHEiFqfoTz4HTMl
 [okon-wyjasnia]: https://www.facebook.com/reel/1377064001215338
