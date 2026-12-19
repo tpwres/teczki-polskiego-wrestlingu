@@ -4,7 +4,5 @@
 004 = { path = "ci-panstwo-w-radomsku-beda-sie-bili.webp", caption = "Image announcing [Kalyana](@/w/kalyana.md) & [Max Speed](@/w/max-speed.md) vs [Oskar Haller](@/w/oskar-haller.md) & [Emil Völler](@/w/emil-voeller.md).", source = "Official FRPW Facebook" }
 005 = { path = "goblin-i-markus-wybrakowani.webp", caption = "Image announcing [Goblin](@/w/goblin.md) vs [Markus Paskal](@/w/markus-paskal.md).", source = "Official FRPW Facebook" }
 
-
-010 = { path = ".webp", caption = "Outside view of the venue.", source = "Ville Paananen" }
-011 = { path = ".webp", caption = "Outside view of the venue.", source = "Ville Paananen" }
-012 = { path = "ring.webp", caption = "Inside the venue, before the show.", source = "Ville Paananen" }
+010 = { path = "venue-outside.webp", caption = "Outside view of the venue.", source = "Ville Paananen" }
+011 = { path = "ring.webp", caption = "Inside the venue, before the show.", source = "Ville Paananen" }
