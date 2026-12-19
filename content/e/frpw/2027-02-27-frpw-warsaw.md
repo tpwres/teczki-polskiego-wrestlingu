@@ -2,6 +2,7 @@
 title = "FRPW in Warszawa"
 template = "event_page.html"
 authors = ["M3n747"]
+aliases = ["/e/frpw/2027-02-27-frpw-warsaw"]
 [taxonomies]
 chronology = ["frpw"]
 venue=["???"]
