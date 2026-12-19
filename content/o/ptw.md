@@ -248,7 +248,7 @@ On the international front, various competitors made their debuts: The Overtaker
 
 On 1.09.2026 PTW published an [official statement][pawel-zwolniony] of [Pawłowski's](@/w/pan-pawlowski.md) termination from PTW, although no specific reasons were given. This left [Łukasz Okoński](@/w/lukasz-okonski.md), who acquired full ownership, as the sole proprietor of Prime Time Wrestling. In a [video][okon-wyjasnia] posted two days later, Okoński added that he will share the creative process with members of the roster, rather than handling it by himself. For a time after the announcement, PTW's [official website][strona-ptw] listed Pawłowski as a coach at the [PTW Academy](@/o/ptw-academy.md), however by the late September his bio was removed from the site.
 
-The sole proprietorship of PTW by Okoński turned out to be a simplification - while he hosts the shows under the PTW brand, the legal entity behind the organisation (PTW Poland Sp. z o.o. - _PTW Poland Ltd._) remained fully owned by Pawłowski. This is supported by [extracts][[PTW-krs] from the official company register. Later on, Okoński clarified he did not want to inherit a company ridden with debt.
+The sole proprietorship of PTW by Okoński turned out to be a simplification - while he hosts the shows under the PTW brand, the legal entity behind the organisation (PTW Poland Sp. z o.o. - _PTW Poland Ltd._) remained fully owned by Pawłowski. This is supported by [extracts][PTW-krs] from the official company register. Later on, Okoński clarified he did not want to inherit a company ridden with debt.
 
 ##### Other debuts and departures
 
