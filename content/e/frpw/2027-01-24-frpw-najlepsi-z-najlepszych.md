@@ -22,6 +22,7 @@ Najlepsi Z Najlepszych (_Best of the Best_) is an upcoming show by [Fundacja Roz
 * [Max Speed](@/w/max-speed.md) defeated [Maverick](@/w/maverick.md) and [Sentinel](@/w/sentinel.md) at [Zimny Świat](@/e/frpw/2026-12-06-frpw-zimny-swiat.md), becoming the third entrant in the tournament.
 * The fourth entrant in the tournament was [Oskar Alexander](@/w/oskar-alexander.md), officially announced on 12.12.2026. Oskar qualified by defeating [Vic Golden](@/w/vic-golden.md), also at Zimny Świat.
 * 15.12.2026 saw the announcement of [Jacob Crane](@/w/jacob-crane.md), who entered the tournament by defeating [Dieter Schwarz](@/w/dieter-schwartz.md) at Zimny Świat.
+* [Kalyana](@/w/kalyana.md) joined the tournament after she and Max Speed won against Emil Völler & [Oskar Haller](@/w/oskar-haller.md) in [Radomsko](@/e/frpw/2026-12-19-frpw-radomsko.md).
 
 ## Predicted card
 
@@ -43,6 +44,10 @@ Najlepsi Z Najlepszych (_Best of the Best_) is an upcoming show by [Fundacja Roz
   - s: Najlepsi Z Najlepszych Tournament
     nc: upcoming
 - - '[Jacob Crane](@/w/jacob-crane.md)'
+  - '???'
+  - s: Najlepsi Z Najlepszych Tournament
+    nc: upcoming
+- - '[Kalyana](@/w/kalyana.md)'
   - '???'
   - s: Najlepsi Z Najlepszych Tournament
     nc: upcoming
