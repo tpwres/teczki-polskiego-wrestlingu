@@ -242,7 +242,7 @@ Rookies Bumper and Dropper, initially competing as a rookie tag team, got their 
 El Clavo, a "luchador from Tijuana" made his debut as lower-card talent. This is seemingly another disguised Pole, just like [El Ogre](@/w/olgierd.md), as there are no records of his international career.
 In addition, PTW saw its first two guest debuts from the Polish wrestling scene: [Isnorr](@/w/isnorr.md) and [Gloria G Szek](@/w/gloria-g-szek.md) as his manager.
 
-On the international front, various competitors made their debuts. In chronological order, they were: 🇮🇹 Bittersweet Josh, 🇮🇹 Fashion Gabriel, 🏴󠁧󠁢󠁳󠁣󠁴󠁿 Ben Rodgers, 🏴󠁧󠁢󠁳󠁣󠁴󠁿 Jordan Wolff, Cheeki Breeki (🏴󠁧󠁢󠁳󠁣󠁴󠁿 Stan the Slav & 🏴󠁧󠁢󠁳󠁣󠁴󠁿  Patryk Peterski, 🇮🇹 "Psycho Killer" Gabriel Grip, 🇬🇧 Halfdan, 🇮🇹 Omar Prince, 🇺🇸 EEmily Locke, 🇨🇭 Red Jack, Exodus (🇺🇸 Jacked Josh & 🇺🇸 Body Bundy), 🏴󠁧󠁢󠁥󠁮󠁧󠁿  Jakk Selström, 🏴󠁧󠁢󠁳󠁣󠁴󠁿  Stone Malone, Skyfall (🇩🇪 Mike Solaris & 🇩🇪 Evan Eclipse), 🇺🇸 Nikki Steel.
+On the international front, various competitors made their debuts. In chronological order, they were: 🇮🇹 Bittersweet Josh, 🇮🇹 Fashion Gabriel, 🏴󠁧󠁢󠁳󠁣󠁴󠁿 Ben Rodgers, 🏴󠁧󠁢󠁳󠁣󠁴󠁿 Jordan Wolff, Cheeki Breeki (🏴󠁧󠁢󠁳󠁣󠁴󠁿 Stan the Slav & 🏴󠁧󠁢󠁳󠁣󠁴󠁿  Patryk Peterski, 🇮🇹 "Psycho Killer" Gabriel Grip, 🇬🇧 Halfdan, 🇮🇹 Omar Prince, 🇺🇸 Emily Locke, 🇨🇭 Red Jack, Exodus (🇺🇸 Jacked Josh & 🇺🇸 Body Bundy), 🏴󠁧󠁢󠁥󠁮󠁧󠁿  Jakk Selström, 🏴󠁧󠁢󠁳󠁣󠁴󠁿  Stone Malone, Skyfall (🇩🇪 Mike Solaris & 🇩🇪 Evan Eclipse), 🇺🇸 Nikki Steel.
 
 [Iskra](@/w/iskra.md), [Disco Pablo](@/w/disco-pablo.md) and [Syriusz Dziedzic](@/w/dziedzic.md), all last seen in PTW in 2024, made their long-awated returns, while [Jonny Storm](@/w/jonny-storm.md) made a one-off appearance.
 
