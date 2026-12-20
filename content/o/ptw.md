@@ -234,7 +234,7 @@ In the women's division, Diana's chance for a rematch came at [More Moné, More 
 
 Three final shows of the year saw a tournament for a Golden Ticket - starting with qualifier matches and culminating with a Ladder Match. The rules were a slightly altered _Money in the Bank_ - winning required not only retrieving the briefcase from the rafters, but also opening it to get hold of the Golden Ticket itself. [El G](@/w/el-g.md) won, thus becoming eligible to fight any match of his choosing.
 
-#### Debuts and departures
+#### Debuts, returns and departures
 
 Mid-2026, PTW organised a _Lucky 8_ contest. Rookies from the Academy, mentored by established PTW wrestlers, competed in various games shown in social media, scoring points. The result was a three-way draw: [Pierre](@/w/pierre.md), [Gwiezdny Marek](@/w/gwiezdny-marek.md) and [Kalom](@/w/kalom.md) (formerly Jack Kalom from [Mine City Wrestling](@/o/mcw.md)) all were awarded PTW contracts and spots in the annual [Gold Rush Rumble](@/a/ptw-gold-rush-rumble.md). Other contestants who remained on PTW programming include Paula (later renamed Valentina Vex) and Martusia, who became the manager of the First Class tag team.
 
@@ -242,13 +242,20 @@ Damian Miller made his debut as a refined, sharp-dressed villain, slowly startin
 Rookies Bumper and Dropper, initially competing as a rookie tag team, got their permanent spots in PTW programming. Bumper, mentored by debuting manager Dominique VaDique, became a fashionista character, [Fabian](@/w/fabian.md). Dropper turned into [Whiteblade](@/w/whiteblade.md), a masked psychopath. [Boguś](@/w/bogus.md), denied his proper debut by Pawłowski for most of 2026, finally started his in-ring career.
 El Clavo, a "luchador from Tijuana" made his debut as lower-card talent. This is seemingly another disguised Pole, just like [El Ogre](@/w/olgierd.md), as there are no records of his international career.
 
-On the international front, various competitors made their debuts: The Overtaker, Chulk Chogan, String and "The Enigmatic Charisma" Dżef Chardy all graced the Polish land with their greatness at [PTW: Prima Debilis](https://www.youtube.com/watch?v=dQw4w9WgXcQ).
+On the international front, various competitors made their debuts (in chronological order):  🇮🇹 Bittersweet Josh (Italy), 🇮🇹 Fashion Gabriel (Italy), 🏴󠁧󠁢󠁳󠁣󠁴󠁿 Ben Rodgers (Scotland), 🏴󠁧󠁢󠁳󠁣󠁴󠁿 Jordan Wolff (Scotland), tag team Cheeki Breeki (🏴󠁧󠁢󠁳󠁣󠁴󠁿Stan the Slav & 🏴󠁧󠁢󠁳󠁣󠁴󠁿 Patryk Peterski - Scotland), 🇮🇹 "Psycho Killer" Gabriel Grip (Italy), 🏴󠁧󠁢󠁮󠁩󠁲󠁿 Halfdan (Northern Ireland), 🇮🇹 Omar Prince (Italy), 🇺🇸 Emily Locke (US), 🇨🇭 Red Jack (Schweiz), Exodus (🇺🇸 Jacked Josh & 🇺🇸 Body Bundy - both US), 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Jakk Selström (England, UK), 🏴󠁧󠁢󠁳󠁣󠁴󠁿 Stone Malone (Scotland), Skyfall (🇩🇪 Mike Solaris & 🇩🇪 Evan Eclipse - Germany), 🇺🇸 Nikki Steel (US)
+
+Returns:
+Iskra, Disco Pablo, Syriusz Dziedzic, Jonny Storm
+
+Departures:
 
 ##### Termination of Pawłowski
 
 On 1.09.2026 PTW published an [official statement][pawel-zwolniony] of [Pawłowski's](@/w/pan-pawlowski.md) termination from PTW, although no specific reasons were given. This left [Łukasz Okoński](@/w/lukasz-okonski.md), who acquired full ownership, as the sole proprietor of Prime Time Wrestling. In a [video][okon-wyjasnia] posted two days later, Okoński added that he will share the creative process with members of the roster, rather than handling it by himself. For a time after the announcement, PTW's [official website][strona-ptw] listed Pawłowski as a coach at the [PTW Academy](@/o/ptw-academy.md), however by the late September his bio was removed from the site.
 
 The sole proprietorship of PTW by Okoński turned out to be a simplification - while he hosts the shows under the PTW brand, the legal entity behind the organisation (PTW Poland Sp. z o.o. - _PTW Poland Ltd._) remained fully owned by Pawłowski. This is supported by [extracts][PTW-krs] from the official company register. Later on, Okoński clarified he did not want to inherit a company ridden with debt.
+
+Over the following months, Pawłowski became increasingly hostile towards PTW, burying them in [interview](https://www.youtube.com/watch?v=wAg96Ae0yzA) doubling down on his comments in comment section.
 
 ##### Other debuts and departures
 
