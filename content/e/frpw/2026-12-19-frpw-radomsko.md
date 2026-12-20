@@ -27,7 +27,7 @@ The fifth show in the "Wrestling w Twoim Mieście" (_Wrestling in Your City_) se
 
 {% card() %}
 - - '[Bart Petro](@/w/bart-petro.md)'
-  - '[adept Sawo](@/w/sawo.md)'
+  - '[Sawo](@/w/sawo.md)'
   - n: Pre-show
 - - '[Markus Paskal](@/w/markus-paskal.md)'
   - '[Goblin](@/w/goblin.md)'
