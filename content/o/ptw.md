@@ -248,7 +248,7 @@ On the international front, various competitors made their debuts. In chronologi
 
 Both [Bart Petro](@/w/bart-petro.md) and [Damian Adler](@/w/damian-adler.md) made their final PTW appearances in short succession and left PTW quietly. Petro departed after [Krew, Pot i Łzy](@/e/ptw/2026-05-23-ptw-krew-pot-i-lzy.md) only to quickly resurface in [FRPW](@/o/frpw.md), whereas Adler later returned to competition in [PpW](@/o/ppw.md). 
 [Damian Lambert](@/w/damian-lambert.md) also quietly exited PTW some time between his final appearance at [More Moné, More Problems](@/e/ptw/2026-03-29-ptw-more-mone-more-problems.md), and [Ślepa Furia](@/e/ptw/2026-07-18-ptw-slepa-furia.md) where [Sawicki](@/w/schwarzmann.md) took over Proroctwo and confirmed the exit of "false prophet Lambert". 
-Another major departure this year was [Boguś](@/w/bogus.md), fired just after main eventing [Droga Wojownika](e/ptw/2026-09-19-ptw-droga-wojownika), which was a part of the fallout of Pawłowski's termination. For details, refer to the [separate article][@/a/ptw-exits.md#2026-coda].
+Another major departure this year was [Boguś](@/w/bogus.md), fired just after main eventing [Droga Wojownika](e/ptw/2026-09-19-ptw-droga-wojownika), which was a part of the fallout of Pawłowski's termination. For details, refer to the [separate article](@/a/ptw-exits.md#2026-coda).
 
 Less notable exits include [Remo](@/w/remo.md), whose brief return in late 2025 never resulted in any appearance in 2026, as well as [Baron Wolfgang Storm](@/w/baron-wolfgang-storm.md), an Ukrainian mainstay, who stopped making appearances in PTW after competing in seven shows straight.
 
