@@ -241,13 +241,16 @@ Mid-2026, PTW organised a _Lucky 8_ contest. Rookies from the Academy, mentored 
 Damian Miller made his debut as a refined, sharp-dressed villain, slowly starting to dominate the midcard.
 Rookies Bumper and Dropper, initially competing as a rookie tag team, got their permanent spots in PTW programming. Bumper, mentored by debuting manager Dominique VaDique, became a fashionista character, [Fabian](@/w/fabian.md). Dropper turned into [Whiteblade](@/w/whiteblade.md), a masked psychopath. [Boguś](@/w/bogus.md), denied his proper debut by Pawłowski for most of 2026, finally started his in-ring career.
 El Clavo, a "luchador from Tijuana" made his debut as lower-card talent. This is seemingly another disguised Pole, just like [El Ogre](@/w/olgierd.md), as there are no records of his international career.
+In addition, PTW saw first two guest debuts from the Polish wrestling scene: [Isnorr](@/w/isnorr.md) and [Gloria G Szek](@/w/gloria-g-szek.md) as his manager.
 
 On the international front, various competitors made their debuts (in chronological order):  🇮🇹 Bittersweet Josh, 🇮🇹 Fashion Gabriel , 🏴󠁧󠁢󠁳󠁣󠁴󠁿 Ben Rodgers, 🏴󠁧󠁢󠁳󠁣󠁴󠁿 Jordan Wolff, Cheeki Breeki (🏴󠁧󠁢󠁳󠁣󠁴󠁿Stan the Slav & 🏴󠁧󠁢󠁳󠁣󠁴󠁿 Patryk Peterski, 🇮🇹 "Psycho Killer" Gabriel Grip, 🇬🇧 Halfdan , 🇮🇹 Omar Prince, 🇺🇸 Emily Locke, 🇨🇭 Red Jack, Exodus (🇺🇸 Jacked Josh & 🇺🇸 Body Bundy), 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Jakk Selström, 🏴󠁧󠁢󠁳󠁣󠁴󠁿 Stone Malone, Skyfall (🇩🇪 Mike Solaris & 🇩🇪 Evan Eclipse), 🇺🇸 Nikki Steel.
 
-Returns:
-Iskra, Disco Pablo, Syriusz Dziedzic, Jonny Storm
+[Iskra](@/w/iskra.md), [Disco Pablo](@/w/disco-pablo.md) and [Syriusz Dziedzic](@/w/dziedzic.md), all last seen in PTW in 2024, made their long term returns, while [Jonny Storm](@/w/jonny-storm.md) made a one-off appearance.
 
-Departures:
+Both [Bart Petro](@/w/bart-petro.md) and [Damian Adler](@/w/damian-adler.md) made their final PTW appearances in short succession and left PTW quietly. Petro departed after [PTW: Krew, Pot i Łzy](@/e/ptw/2026-05-23-ptw-krew-pot-i-lzy.md) only to quickly resurface in [FRPW](@/o/frpw.md), whereas Adler later returned to competition in [PpW](@/w/ppw.md). 
+[Damian Lambert](@/w/damian-lambert.md) also quietly exited PTW some time between his final appearance at [More Moné, More Problems](@/e/ptw/2026-03-29-ptw-more-mone-more-problems.md), and [Ślepa Furia](@/e/ptw/2026-07-18-ptw-slepa-furia.md) where [Sawicki](@/w/schwarzmann.md) took over Proroctwo and confirmed the exit of "false prophet Lambert". 
+Another major departure this year was [Boguś](@/w/bogus.md), fired just after main eventing [Droga Wojownika](e/ptw/2026-09-19-ptw-droga-wojownika), which was part of the fallout of Pawłowski's termination. For details, refer the Coda for [a separate article][@/a/ptw-exits.md]
+Less notable exits include [Remo](@/w/remo.md), whose return in late 2025 never materialized into any appearance in 2026, as well as [Baron Wolfgang Storm](@/w/baron-wolfgang-storm.md), an Ukrainian mainstay, who stopped making appearances in PTW after competing in 7 straight shows.
 
 ##### Termination of Pawłowski
 
