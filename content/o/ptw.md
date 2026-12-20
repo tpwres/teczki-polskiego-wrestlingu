@@ -8,7 +8,6 @@ chrono_root = ["ptw"]
 [extra]
 toclevel = 3
 [extra.gallery]
-manifest = "@/o/ptw-gallery.toml"
 +++
 
 Prime Time Wrestling is a Polish wrestling organisation founded in 2021 in Silesia by [Arkadiusz "Pan" Pawłowski](@/w/pan-pawlowski.md) and Marcin "Rzeźnik" Rzeźniczek. Initially operating in Chorzów, PTW later moved to Kozłów - a village on the outskirts of Gliwice.
@@ -241,16 +240,17 @@ Mid-2026, PTW organised a _Lucky 8_ contest. Rookies from the Academy, mentored 
 Damian Miller made his debut as a refined, sharp-dressed villain, slowly starting to dominate the midcard.
 Rookies Bumper and Dropper, initially competing as a rookie tag team, got their permanent spots in PTW programming. Bumper, mentored by debuting manager Dominique VaDique, became a fashionista character, [Fabian](@/w/fabian.md). Dropper turned into [Whiteblade](@/w/whiteblade.md), a masked psychopath. [Boguś](@/w/bogus.md), denied his proper debut by Pawłowski for most of 2026, finally started his in-ring career.
 El Clavo, a "luchador from Tijuana" made his debut as lower-card talent. This is seemingly another disguised Pole, just like [El Ogre](@/w/olgierd.md), as there are no records of his international career.
-In addition, PTW saw first two guest debuts from the Polish wrestling scene: [Isnorr](@/w/isnorr.md) and [Gloria G Szek](@/w/gloria-g-szek.md) as his manager.
+In addition, PTW saw its first two guest debuts from the Polish wrestling scene: [Isnorr](@/w/isnorr.md) and [Gloria G Szek](@/w/gloria-g-szek.md) as his manager.
 
-On the international front, various competitors made their debuts (in chronological order):  🇮🇹 Bittersweet Josh, 🇮🇹 Fashion Gabriel , 🏴󠁧󠁢󠁳󠁣󠁴󠁿 Ben Rodgers, 🏴󠁧󠁢󠁳󠁣󠁴󠁿 Jordan Wolff, Cheeki Breeki (🏴󠁧󠁢󠁳󠁣󠁴󠁿Stan the Slav & 🏴󠁧󠁢󠁳󠁣󠁴󠁿 Patryk Peterski, 🇮🇹 "Psycho Killer" Gabriel Grip, 🇬🇧 Halfdan , 🇮🇹 Omar Prince, 🇺🇸 Emily Locke, 🇨🇭 Red Jack, Exodus (🇺🇸 Jacked Josh & 🇺🇸 Body Bundy), 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Jakk Selström, 🏴󠁧󠁢󠁳󠁣󠁴󠁿 Stone Malone, Skyfall (🇩🇪 Mike Solaris & 🇩🇪 Evan Eclipse), 🇺🇸 Nikki Steel.
+On the international front, various competitors made their debuts. In chronological order, they were: 🇮🇹 Bittersweet Josh, 🇮🇹 Fashion Gabriel, 🏴󠁧󠁢󠁳󠁣󠁴󠁿 Ben Rodgers, 🏴󠁧󠁢󠁳󠁣󠁴󠁿 Jordan Wolff, Cheeki Breeki (🏴󠁧󠁢󠁳󠁣󠁴󠁿 Stan the Slav & 🏴󠁧󠁢󠁳󠁣󠁴󠁿  Patryk Peterski, 🇮🇹 "Psycho Killer" Gabriel Grip, 🇬🇧 Halfdan, 🇮🇹 Omar Prince, 🇺🇸 EEmily Locke, 🇨🇭 Red Jack, Exodus (🇺🇸 Jacked Josh & 🇺🇸 Body Bundy), 🏴󠁧󠁢󠁥󠁮󠁧󠁿  Jakk Selström, 🏴󠁧󠁢󠁳󠁣󠁴󠁿  Stone Malone, Skyfall (🇩🇪 Mike Solaris & 🇩🇪 Evan Eclipse), 🇺🇸 Nikki Steel.
 
-[Iskra](@/w/iskra.md), [Disco Pablo](@/w/disco-pablo.md) and [Syriusz Dziedzic](@/w/dziedzic.md), all last seen in PTW in 2024, made their long term returns, while [Jonny Storm](@/w/jonny-storm.md) made a one-off appearance.
+[Iskra](@/w/iskra.md), [Disco Pablo](@/w/disco-pablo.md) and [Syriusz Dziedzic](@/w/dziedzic.md), all last seen in PTW in 2024, made their long-awated returns, while [Jonny Storm](@/w/jonny-storm.md) made a one-off appearance.
 
-Both [Bart Petro](@/w/bart-petro.md) and [Damian Adler](@/w/damian-adler.md) made their final PTW appearances in short succession and left PTW quietly. Petro departed after [PTW: Krew, Pot i Łzy](@/e/ptw/2026-05-23-ptw-krew-pot-i-lzy.md) only to quickly resurface in [FRPW](@/o/frpw.md), whereas Adler later returned to competition in [PpW](@/o/ppw.md). 
+Both [Bart Petro](@/w/bart-petro.md) and [Damian Adler](@/w/damian-adler.md) made their final PTW appearances in short succession and left PTW quietly. Petro departed after [Krew, Pot i Łzy](@/e/ptw/2026-05-23-ptw-krew-pot-i-lzy.md) only to quickly resurface in [FRPW](@/o/frpw.md), whereas Adler later returned to competition in [PpW](@/o/ppw.md). 
 [Damian Lambert](@/w/damian-lambert.md) also quietly exited PTW some time between his final appearance at [More Moné, More Problems](@/e/ptw/2026-03-29-ptw-more-mone-more-problems.md), and [Ślepa Furia](@/e/ptw/2026-07-18-ptw-slepa-furia.md) where [Sawicki](@/w/schwarzmann.md) took over Proroctwo and confirmed the exit of "false prophet Lambert". 
-Another major departure this year was [Boguś](@/w/bogus.md), fired just after main eventing [Droga Wojownika](e/ptw/2026-09-19-ptw-droga-wojownika), which was part of the fallout of Pawłowski's termination. For details, refer the Coda for [a separate article][@/a/ptw-exits.md]
-Less notable exits include [Remo](@/w/remo.md), whose return in late 2025 never materialized into any appearance in 2026, as well as [Baron Wolfgang Storm](@/w/baron-wolfgang-storm.md), an Ukrainian mainstay, who stopped making appearances in PTW after competing in 7 straight shows.
+Another major departure this year was [Boguś](@/w/bogus.md), fired just after main eventing [Droga Wojownika](e/ptw/2026-09-19-ptw-droga-wojownika), which was a part of the fallout of Pawłowski's termination. For details, refer to the [separate article][@/a/ptw-exits.md#2026-coda].
+
+Less notable exits include [Remo](@/w/remo.md), whose brief return in late 2025 never resulted in any appearance in 2026, as well as [Baron Wolfgang Storm](@/w/baron-wolfgang-storm.md), an Ukrainian mainstay, who stopped making appearances in PTW after competing in seven shows straight.
 
 ##### Termination of Pawłowski
 
@@ -258,7 +258,7 @@ On 1.09.2026 PTW published an [official statement][pawel-zwolniony] of [Pawłows
 
 The sole proprietorship of PTW by Okoński turned out to be a simplification - while he hosts the shows under the PTW brand, the legal entity behind the organisation (PTW Poland Sp. z o.o. - _PTW Poland Ltd._) remained fully owned by Pawłowski. This is supported by [extracts][PTW-krs] from the official company register. Later on, Okoński clarified he did not want to inherit a company ridden with debt.
 
-Over the following months, Pawłowski became increasingly hostile towards PTW, burying them in [interview](https://www.youtube.com/watch?v=wAg96Ae0yzA) doubling down on his comments in comment section.
+Over the following months Pawłowski became increasingly hostile towards PTW, burying them in an [interview][wywiad-serafin] and doubling down on his stance in the comment section.
 
 ##### Other debuts and departures
 
@@ -368,3 +368,4 @@ On 2.07.2025 fans noticed that the official PTW website was replaced with a gene
 [pawel-zwolniony]: https://www.facebook.com/PrimeTimeWrestlingPL/posts/pfbid0JcWNEJ1GQ9VAiAUwTU5kpJbSYUterXZ5Cxug7DkGHup45Fb8jQfHEiFqfoTz4HTMl
 [okon-wyjasnia]: https://www.facebook.com/reel/1377064001215338
 [strona-ptw]: https://ptwrestling.pl/akademia-ptw
+[wywiad-serafin]: https://www.youtube.com/watch?v=wAg96Ae0yzA
