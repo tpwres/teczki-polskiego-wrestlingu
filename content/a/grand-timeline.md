@@ -189,15 +189,17 @@ An even more condensed version, in the form of a timeline graph covering the mod
 * [WWE](@/o/wwe.md) hold their first [show](@/e/wwe/2026-01-17-wwe-road-to-royal-rumble.md) in Poland since [2015](@/e/wwe/2015-04-15-wwe-live.md).
 * [Filip Fux](@/w/filip-fux.md) debuts for PpW at [Jednak Hardcore](@/e/ppw/2026-01-31-ppw-jednak-hardcore.md), marking the first time an active KPW wrestler was allowed to work for the Warsaw-based promotion. He is soon followed by [Leon Lato](@/w/leon-lato.md) and [Tomczak](@/w/tomczak.md) at [Dwa Na Dwa](@/e/ppw/2026-02-28-ppw-dwa-na-dwa.md). Fux and Lato continue their PpW runs while still working for KPW.
 * PpW holds [two](@/a/ppw-polska-gurom.md) [shows](@/a/ppw-hardcore-friday-the-13th-tokyo.md) in Tokyo, in cooperation with Big Japan Pro Wrestling and other local promotions. [Abdullah Kobayashi](@/w/abdullah-kobayashi.md) wins the vacant [PpW European Ultraviolent Championship](@/c/ppw-european-ultraviolent-championship.md), marking the first time a Polish title changed hands outside of Poland.
-* [Fundacja Rozwoju Polskiego Wrestlingu](@/o/frpw.md) is established.
-* [Olgierd](@/w/olgierd.md) is booked for a match at [KPW Arena 34](@/e/kpw/2026-06-26-kpw-arena-34.md), which marks two significant milestones: it makes him the first active wrestler from another promotion to work for [KPW](@/o/kpw.md), and the first Polish wrestler to have worked for all active federations in the country as of 2026 ([PpW](@/o/ppw.md), [MZW](@/o/mzw.md), [PTW](@/o/ptw.md), [Legacy](@/o/low.md) and [KPW](@/o/kpw.md)).
+* [Fundacja Rozwoju Polskiego Wrestlingu](@/o/frpw.md) is established. It takes over operations of [Ewenement Dojo](@/o/dojo.md), now renamed [WSW] and starts hosting its own events.
+* [Olgierd](@/w/olgierd.md) is booked for a match at [KPW Arena 34](@/e/kpw/2026-06-26-kpw-arena-34.md), which marks two significant milestones: it makes him the first active wrestler from another promotion to work for [KPW](@/o/kpw.md), and the first Polish wrestler to have worked for all active federations in the country as of 2026 ([PpW](@/o/ppw.md), [MZW](@/o/mzw.md), [PTW](@/o/ptw.md), [Legacy](@/o/low.md) and [KPW](@/o/kpw.md)). AS FRPW is established, it gets added to his record.
 * Polish pro wrestling sees its longest uninterrupted streak: 17 weeks, during which a total of 23 shows is held on each weekend. The streaks begins on [28.08.2028](@/e/ptw/2026-08-28-ptw-szczere-zloto.md) and lasts until [19.12.2026](@/e/frpw/2026-12-19-frpw-radomsko.md).
 * [Center of Wrestling](@/o/cow.md) is established.
-* Arkadiusz Pawłowski exits [Prime Time Wrestling](@/o/ptw.md), [Łukasz Okoński](@/w/lukasz-okonski.md) becomes the sole owner of PTW.
+* Arkadiusz Pawłowski exits [Prime Time Wrestling](@/o/ptw.md), [Łukasz Okoński](@/w/lukasz-okonski.md) becomes the sole owner of PTW brand. He relaxes PTW's previous closed door policy.
 * PpW holds Poland's first [all-female Battle Royal](@/e/ppw/2026-10-10-ppw-brutality.md).
-* [Isnorr](@/w/isnorr.md) becomes the first active wrestler from another Polish promotion to make an appearance for [Prime Time Wrestling](@/o/ptw.md).
+* First talent from [2024 wave of exits](@/a/ptw-exits.md) make their returns to promotion: [Iskra](@/w/iskra.md), [Syriusz Dziedzic](@/w/dziedzic.md) and [Disco Pablo](@/w/disco-pablo.md).
+* Valentina Vex graduates [PTW Academy](@/o/ptw-academy.md) as first ever female rookie, making her in-ring debut.
+* [Isnorr](@/w/isnorr.md) becomes the first active wrestler from another Polish promotion to make an appearance for [Prime Time Wrestling](@/o/ptw.md). He is accompanied by [Gloria G. Szek](@/w/gloria-g-szek.md) as his manager.
 
 #### 2027
 
-* [WWE](@/o/wwe.md) return with [Road to Royal Rumble Live Show](@/e/wwe/2027-01-16-wwe-road-to-royal-rumble.md), this time in Gliwice.
+* [WWE](@/o/wwe.md) return with [Road to Royal Rumble Live Show](@/e/wwe/2027-01-16-wwe-road-to-royal-rumble.md), this time in Gliwice. As in previous year, other promotions host the events set to capitalize on its popularity: [PTW](@/e/ptw/2027-01-17-ptw-nowe-rozdanie.md)
 {% end %}
