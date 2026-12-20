@@ -71,7 +71,8 @@ Initially, PTW [announced][nowe-gale] a show named "Nowa Fala" (_New Wave_) book
 
 ### Highlights
 
-* Two international wrestlers made their PTW debuts at this show: "Psycho Killer" Gabriel Grip from Milan, Italy; and Jordan Wolff, from Scotland.
+* "Psycho Killer" Gabriel Grip from Milan, Italy made an unannounced debut as Daniel Razor's mystery opponent
+* [Diana Strong](@/w/diana-strong.md) finally won the [PTW Women's Championship](@/c/ptw-womens-championship.md), but not without the need for heelish tactics. 
 
 ## References
 
