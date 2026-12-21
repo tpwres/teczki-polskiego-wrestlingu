@@ -1,7 +1,7 @@
 +++
 title = "FRPW: Wrestling w Twoim Mieście - Radomsko"
 template = "event_page.html"
-authors = ["M3n747", "Krzysztof Zych"]
+authors = ["M3n747", "Krzysztof Zych", "Ville Paananen"]
 [taxonomies]
 chronology = ["frpw", "wrestling-w-twoim-miescie"]
 venue=["phs-radomsko"]
@@ -13,7 +13,7 @@ has_video = false
 [extra.gallery]
 +++
 
-The fifth show in the "Wrestling w Twoim Mieście" (_Wrestling in Your City_) series will be held in the local {{ map_pin(v="Powiatowa Hala Sportowa w Radomsku") }}County Sports Hall in Radomsko. It will be the first wrestling show in Radomsko.
+The fifth show in the "Wrestling w Twoim Mieście" (_Wrestling in Your City_) series was held in the local {{ map_pin(v="Powiatowa Hala Sportowa w Radomsku") }}County Sports Hall in Radomsko. It was the first wrestling show in Radomsko.
 
 ## Build-up
 
@@ -23,31 +23,56 @@ The fifth show in the "Wrestling w Twoim Mieście" (_Wrestling in Your City_) se
 * In an Instagram reel of his own, Oskar Haller recalled receiving a 20-page fax from Völler. Instead of reading and translating it from German, he stated the premise: they offered that if he and Emil win the match, it will be Haller who proceeds to the tournament.
 * In a [video][tygrys-za-mgla] published on 16.12.2026 [Goblin](@/w/goblin.md) complained to [Gustav Gryffin](@/w/gustav-gryffin.md) about [Markus Paskal's](@/w/markus-paskal.md) Tiger Lockjaw from the [last show](@/e/frpw/2026-12-06-frpw-zimny-swiat.md) being an unfair move, and demanded a rematch. Gustav promptly agreed, banning the use of the Tiger Lockjaw in the match. [Jacob Crane](@/w/jacob-crane.md), also present in Gustav's office and unhappy with Gryffin showing apparent favouritism to his friend, also banned Goblin from using his Green Mist.
 
-## Predicted card
+## Card
 
-{% card(predicted=true) %}
+{% card() %}
+- - '[Bart Petro](@/w/bart-petro.md)'
+  - '[Sawo](@/w/sawo.md)'
+  - n: Pre-show
+- - '[Markus Paskal](@/w/markus-paskal.md)'
+  - '[Goblin](@/w/goblin.md)'
+  - s: Handicap Match
+- - '[Stowarzysz](@/w/stowarzysz.md) w/ [Monster High Suzie](@/w/monster-high-suzie.md)'
+  - '[Marcelito](@/w/marcelito.md)'
 - - '[Olgierd](@/w/olgierd.md)'
   - '[Mutant](@/w/mutant.md)'
-  - nc: upcoming
-- - '[Oskar Alexander](@/w/oskar-alexander.md)'
-  - '[Bartosz Plata](@/w/plata.md)'
-  - nc: upcoming
+  - nc: Double Count-Out
+- - '[Jakub](@/w/jakub.md)'
+  - '[Olgierd](@/w/olgierd.md)'
+  - '[Mutant](@/w/mutant.md)'
+  - '[Boro](@/w/boro.md)'
+  - '[Gustav Gryffin](@/w/gustav-gryffin.md)'
+  - g: Jakub & Olgierd attack Mutant, Boro runs in to help him. Gustav Gryffin orders a tag team match.
+- - 'Kolektyw: [Olgierd](@/w/olgierd.md) & [Jakub](@/w/jakub.md)'
+  - '[Boro](@/w/boro.md) & [Mutant](@/w/mutant.md)'
+- - '[Max Speed](@/w/max-speed.md)'
+  - '[adept Mikołaj "SKS"](@/w/mikolaj-sks.md)'
+  - g: Children's wrestling training session during intermission.
+- - '[Jacob Crane](@/w/jacob-crane.md)'
+  - '[Asara](@/w/asara.md)'
 - - '[Max Speed](@/w/max-speed.md) & [Kalyana](@/w/kalyana.md)'
   - '[Emil Völler](@/w/emil-voeller.md) & [Oskar Haller](@/w/oskar-haller.md)'
   - s: Tag Team Match
-    nc: upcoming
-- - '[Goblin](@/w/goblin.md)'
-  - '[Markus Paskal](@/w/markus-paskal.md)'
-  - s: Handicap Match
-    nc: upcoming
+- - '[Oskar Alexander](@/w/oskar-alexander.md)'
+  - '[Bartosz Plata](@/w/plata.md)'
+- - '[Oskar Alexander](@/w/oskar-alexander.md)'
+  - g: 'Oskar thanks the audience, plugs [Najlepsi Z Najlepszych](@/e/frpw/2027-01-24-frpw-najlepsi-z-najlepszych.md)'
+- credits:
+    Host, Ring Announcer: '[Istociarz](@/w/istociarz.md)'
+    Referees: '[Sędzia Seweryn](@/w/sedzia-seweryn.md), [Sędzia Alan R](@/w/sedzia-alan-r.md), [Sędzia Michał](@/w/sedzia-michal.md)'
 {% end %}
 
 ### Highlights
 
-* TBD
+* [Goblin](@/w/goblin.md) and [Paskal](@/w/markus-paskal.md) both bent the rules of their match. Paskal, most obviously, brought a plastic bottle half-filled with a green fluid, and left it on the timekeepers desk.
+  Goblin, not to be outdone, held down Markus's hand in the same position as for the Tiger Lockjaw Nerve Pinch, feigning pain, but the referee broke the fake hold.
+  Ultimately, Paskal ran out of the ring, took a swig out of the bottle and spat Green Mist into Goblin's face to win.
+* During their entrance, Oskar Haller briefly ran back into the locker room, and emerged wearing new gear: a German flag-colored football T-shirt just like Völler's, 
+  with the number 1 (to Völler's 9). He kept it on for most of the match.
+* This event had many more children in attendance than previous FRPW shows. The kids collected autographs from their favorite wrestlers in free booklets available at the merch stand. 
 
 ## References
 
-* TBD
+* [Cagematch event page](https://www.cagematch.net/r/?id=1&nr=470611)
 
 [tygrys-za-mgla]: https://www.facebook.com/reel/3782833461882851
