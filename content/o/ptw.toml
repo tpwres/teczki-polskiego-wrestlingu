@@ -164,3 +164,9 @@ skip_art = true
 path = "loteria-ptw-banner.webp"
 caption = "The PTW lottery banner, featuring [Spartan](@/w/spartan.md), [Longman](@/w/wiktor-longman.md) and [Puncher](@/w/puncher.md) next to the main prize, the Nissan GTR."
 source = "nofsza.pl"
+
+[29]
+path = "dlugi.webp"
+caption = "Łukasz Okoński's reply to a comment, talking about PTW's debts."
+source = "serafinSHOWCAST @ YouTube"
+skip_art = true

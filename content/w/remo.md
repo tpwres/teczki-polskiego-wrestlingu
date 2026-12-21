@@ -30,9 +30,9 @@ Remo made his return at [Underground 12](@/e/ptw/2023-02-26-ptw-underground-12.m
 
 In June 2024 Remo officially [left Prime Time Wrestling](@/a/ptw-exits.md), which he announced via his social media.
 
-#### Return to PTW
+#### Return to PTW (2025)
 
-In November 2025, after over a year of silence, Remo [published a post][remo] on his Instagram account, teasing his return to in-ring competition. He made his comeback at [Świąt Nie Będzie](@/e/ptw/2025-12-13-ptw-swiat-nie-bedzie.md). He cut a promo where he expressed his grudge against PTW fans who forgot about him when he was out. He vowed to eliminate each of the fan-favourites, starting with another "usurper from Bydgoszcz" - [CJ Klakson](@/w/cj-klakson.md). However, as of October 2026, he made no further appearances.
+In November 2025, after over a year of silence, Remo [published a post][remo] on his Instagram account, teasing his return to in-ring competition. He made his comeback at [Świąt Nie Będzie](@/e/ptw/2025-12-13-ptw-swiat-nie-bedzie.md). He cut a promo where he expressed his grudge against PTW fans who forgot about him when he was out. He vowed to eliminate each of the fan-favourites, starting with another "usurper from Bydgoszcz" - [CJ Klakson](@/w/cj-klakson.md). His announced in-ring return at the [next show](@/e/ptw/2026-01-31-ptw-odrodzenie.md) never happened and Remo failed to make any other appearance for the remainder of 2026, thus finishing his second PTW run.
 
 ## In wrestling
 

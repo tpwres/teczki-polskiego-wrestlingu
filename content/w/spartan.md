@@ -79,6 +79,14 @@ In addition to his work in Poland, Spartan also made a few appearances on the Hu
     * Finisher of the Year (2025)
     * Feud of the Year (2025) - as part of Team Okoński
 
+#### International wrestling accomplishments
+
+* 🇦🇹 [Wrestling World Austria][cm-wwa]:
+  - [PTW/WWA World Championship][cm-wwa-wc] (1 time)
+
 ## References
 
 * [Cagematch profile page](https://www.cagematch.net/?id=2&nr=28680)
+
+[cm-wwa]: https://www.cagematch.net/r/?id=8&nr=916
+[cm-wwa-wc]: https://www.cagematch.net/r/?id=5&nr=6592

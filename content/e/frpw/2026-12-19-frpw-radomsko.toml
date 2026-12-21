@@ -1,5 +1,56 @@
-01 = { path = "gdzie-wy-tam-wrestlujecie-stopczyk.webp", caption = "Official poster.", source = "Official FRPW Facebook" }
-02 = { path = "olgierd-vs-mutant.webp", caption = "Image announcing [Olgierd](@/w/olgierd.md) vs [Mutant](@/w/mutant.md).", source = "Official FRPW Facebook" }
-03 = { path = "platander.webp", caption = "Image announcing [Oskar Alexander](@/w/oskar-alexander.md) vs [Bartosz Plata](@/w/plata.md).", source = "Official FRPW Facebook" }
-04 = { path = "ci-panstwo-w-radomsku-beda-sie-bili.webp", caption = "Image announcing [Kalyana](@/w/kalyana.md) & [Max Speed](@/w/max-speed.md) vs [Oskar Haller](@/w/oskar-haller.md) & [Emil Völler](@/w/emil-voeller.md).", source = "Official FRPW Facebook" }
-05 = { path = "goblin-i-markus-wybrakowani.webp", caption = "Image announcing [Goblin](@/w/goblin.md) vs [Markus Paskal](@/w/markus-paskal.md).", source = "Official FRPW Facebook" }
+0001 = { path = "gdzie-wy-tam-wrestlujecie-stopczyk.webp", caption = "Official poster.", source = "Official FRPW Facebook" }
+0002 = { path = "olgierd-vs-mutant.webp", caption = "Image announcing [Olgierd](@/w/olgierd.md) vs [Mutant](@/w/mutant.md).", source = "Official FRPW Facebook" }
+0003 = { path = "platander.webp", caption = "Image announcing [Oskar Alexander](@/w/oskar-alexander.md) vs [Bartosz Plata](@/w/plata.md).", source = "Official FRPW Facebook" }
+0004 = { path = "ci-panstwo-w-radomsku-beda-sie-bili.webp", caption = "Image announcing [Kalyana](@/w/kalyana.md) & [Max Speed](@/w/max-speed.md) vs [Oskar Haller](@/w/oskar-haller.md) & [Emil Völler](@/w/emil-voeller.md).", source = "Official FRPW Facebook" }
+0005 = { path = "goblin-i-markus-wybrakowani.webp", caption = "Image announcing [Goblin](@/w/goblin.md) vs [Markus Paskal](@/w/markus-paskal.md).", source = "Official FRPW Facebook" }
+
+0010 = { path = "venue-outside.webp", caption = "Outside view of the venue.", source = "Ville Paananen" }
+0011 = { path = "ring.webp", caption = "Inside the venue, before the show.", source = "Ville Paananen" }
+
+0101 = { path = "o-panie-taaaaaki-szczupak-byl.webp", caption = "[Sawo](@/w/sawo.md) blows a huge kiss to the audience.", source = "Ville Paananen" }
+0102 = { path = "ty-go-bij-a-ja-bede-machal-rekami.webp", caption = "Bart Petro receives a chop from Sawo, overseen by Sędzia Alan R.", source = "Ville Paananen" }
+0103 = { path = "dobra-wygralem-to-teraz-do-jyska-po-zakupy.webp", caption = "[Bart Petro](@/w/bart-petro.md) is victorious.", source = "Ville Paananen" }
+
+0201 = { path = "zielone-wiec-pewnie-zdrowe.webp", caption = "[Markus Paskal](@/w/markus-paskal.md) with a bottle of mysterious green liquid. To the right stands [Istociarz](@/w/istociarz.md).", source = "Ville Paananen" }
+0202 = { path = "ej-nawet-spoko-podeszwa.webp", caption = "Sędzia Michał watches Markus Paskal hit with a Superkick from Goblin.", source = "Ville Paananen" }
+0203 = { path = "odsunie-sie-czy-sie-nie-odsunie.webp", caption = "Goblin hits an Elbow Drop on Markus Paskal.", source = "Ville Paananen" }
+
+0301 = { path = "osobliwy-osobnik-w-stowarzystwie-potwornie-wysokiej-zuzanny.webp", caption = "[Stowarzysz](@/w/stowarzysz.md) with [Monster High Suzie](@/w/monster-high-suzie.md).", source = "Ville Paananen" }
+0302 = { path = "w-takim-miejscu-moze-miec-trudno-zgasic-swiatlo.webp", caption = "[Marcelito](@/w/marcelito.md).", source = "Ville Paananen" }
+0303 = { path = "hochajcie-swoje-haendy-towarzyszu-stowarzysz.webp", caption = "Stowarzysz double-slaps [Marcelito](@/w/marcelito.md). To the left stands [Sędzia Alan R.](@/w/sedzia-alan-r.md).", source = "Ville Paananen" }
+0304 = { path = "przytulasek-powietrzny.webp", caption = "Stowarzysz finishes Marcelito.", source = "Ville Paananen" }
+0305 = { path = "ostatnie-podrygi-zwyciestwa.webp", caption = "Stowarzysz leaves the ring as [Monster High Suzie](@/w/monster-high-suzie.md) celebrates his victory.", source = "Ville Paananen" }
+
+0401 = { path = "olgierd-golden.webp", caption = "[Olgierd's](@/w/olgierd.md) entrance. In the background to the right, Goblin and Jacob Crane man the merch stand.", source = "Ville Paananen" }
+0402 = { path = "fajna-kurtka-ale-on-sam-jest-ciagle-lysy.webp", caption = "Olgierd in the ring.", source = "Ville Paananen" }
+0403 = { path = "istociarz-ucieka-przed-mutantem.webp", caption = "[Mutant](@/w/mutant.md).", source = "Ville Paananen" }
+0404 = { path = "polskie-linie-lotnicze-mut.webp", caption = "Mutant and Olgierd fall out of the ring.", source = "Ville Paananen" }
+
+0601 = { path = "skoczyl-jakub-na-mutanta.webp", caption = "Jakub jumps at Mutant…", source = "Ville Paananen" }
+0602 = { path = "mutant-zlapal-jak-palanta.webp", caption = "…but [Mutant](@/w/mutant.md) intercepts.", source = "Ville Paananen" }
+
+0801 = { path = "czeski-samuraj-z-wietnamu.webp", caption = "[Asara](@/w/asara.md).", source = "Ville Paananen" }
+0802 = { path = "polski-polak-z-polski.webp", caption = "[Jacob Crane](@/w/jacob-crane.md).", source = "Ville Paananen" }
+0803 = { path = "dajcie-mi-odpowiednia-dzwignie-a-powrestluje-caly-swiat.webp", caption = "[Jacob Crane](@/w/jacob-crane.md) applies a hold to Asara.", source = "Ville Paananen" }
+0804 = { path = "w-biznesie-to-sie-fachowo-nazywa-jerebut.webp", caption = "Jacob Crane bodyslams Asara.", source = "Ville Paananen" }
+0805 = { path = "spadkop.webp", caption = "Asara dropkicks Jacob Crane from the top rope.", source = "Ville Paananen" }
+0806 = { path = "o-patrz-masz-monete-za-uchem.webp", caption = "Jacob Crane about to hit Asara.", source = "Ville Paananen" }
+0807 = { path = "gdzies-tutaj-go-rzuce-okej.webp", caption = "Jacob Crane hits a Piledriver on Asara.", source = "Ville Paananen" }
+
+0901 = { path = "wir-sind-beide-deutsche.webp", caption = "[Emil Völler](@/w/emil-voeller.md) and [Oskar Haller](@/w/oskar-haller.md) wear matching colours.", source = "Ville Paananen" }
+0902 = { path = "kalyana-rocks-hard.webp", caption = "[Kalyana](@/w/kalyana.md) and [Max Speed](@/w/max-speed.md).", source = "Ville Paananen" }
+0903 = { path = "o-wyzszosci-polakow-nad-niby-niemcami.webp", caption = "Max Speed jumps onto Oskar Haller, while [Sędzia Seweryn](@/w/sedzia-seweryn.md) observes.", source = "Ville Paananen" }
+0904 = { path = "max-kopnal-maksymalnie-szybko.webp", caption = "Max Speed dropkicks Oskar Haller.", source = "Ville Paananen" }
+0905 = { path = "sonya-podobnie-kopnela-kano-w-filmi-mortal-kombat-z-1995.webp", caption = "Emil Völler kicked by Kalyana.", source = "Ville Paananen" }
+0906 = { path = "emil-troche-ma-pecha-a-troche-szczescie.webp", caption = "Kalyana hits Emil Völler with a Hurricanrana.", source = "Ville Paananen" }
+0907 = { path = "dziewczyna-ma-krzepe-trzeba-jej-uczciwie-przyznac.webp", caption = "Kalyana suplexes Emil Völler.", source = "Ville Paananen" }
+0908 = { path = "za-te-koszulke-to-ci-sie-nalezy.webp", caption = "Max Speed kicks Oskar Haller.", source = "Ville Paananen" }
+0909 = { path = "ona-wyraznie-na-niego-leci.webp", caption = "[Kalyana](@/w/kalyana.md) with a top-rope Crossbody onto Emil Völler.", source = "Ville Paananen" }
+0910 = { path = "nici-z-powerbomba.webp", caption = "Emil Völler attempts a Powerbomb, byt Kalyana fights back.", source = "Ville Paananen" }
+0911 = { path = "no-i-elegancko-tak-sie-wygrywa.webp", caption = "Kalyana and [Max Speed](@/w/max-speed.md) hug after the fight.", source = "Ville Paananen" }
+
+1001 = { path = "powerchodzing.webp", caption = "Bartosz Plata walks furiously in the ring.", source = "Ville Paananen" }
+1002 = { path = "w-sumie-to-wyglada-jakby-wlasnie-z-basenu-wyszedl.webp", caption = "[Oskar Alexander](@/w/oskar-alexander.md).", source = "Ville Paananen" }
+1003 = { path = "chlast.webp", caption = "Oskar Alexander chops Bartosz Plata.", source = "Ville Paananen" }
+1004 = { path = "plask.webp", caption = "Oskar Alexander with another chop to Bartosz Plata.", source = "Ville Paananen" }
+1005 = { path = "tak-sie-sklada-ze-go-poskladal.webp", caption = "Bartosz Plata knocks down Oskar Alexander with a Clothesline.", source = "Ville Paananen" }
