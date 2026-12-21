@@ -3,25 +3,25 @@ path = "teraz-lub-tez-wcale-czy.webp"
 caption = """\
     Official poster depicting, top:
     [Goblin](@/w/goblin.md), 
-    X, 
+    ❌, 
     [Max Speed](@/w/max-speed.md),
     [Gabriel Queen](@/w/gabriel-queen.md), 
-    X;
+    ❌;
     [Jakub](@/w/jakub.md),
     [Bartosz Plata](@/w/plata.md),
-    X,
-    X, 
+    ❌,
+    ❌, 
     [Biesiad Strong](@/w/biesiad.md);
     bottom:
     [Agentka Agatka](@/w/agentka-agatka.md),
     [Olgierd](@/w/olgierd.md),
-    X,
-    X,
-    X;
+    ❌,
+    ❌,
+    ❌;
     [Boro](@/w/boro.md), 
-    X,
+    ❌,
     [Antoni Ocean](@/w/antoni-ocean.md),
-    X,
+    ❌,
     [Gloria G Szek](@/w/gloria-g-szek.md).
     """
 source = "Official PpW Facebook"
