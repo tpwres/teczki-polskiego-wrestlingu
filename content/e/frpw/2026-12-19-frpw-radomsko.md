@@ -73,6 +73,6 @@ The fifth show in the "Wrestling w Twoim Mieście" (_Wrestling in Your City_) se
 
 ## References
 
-* TBD
+* [Cagematch event page](https://www.cagematch.net/r/?id=1&nr=470611)
 
 [tygrys-za-mgla]: https://www.facebook.com/reel/3782833461882851
