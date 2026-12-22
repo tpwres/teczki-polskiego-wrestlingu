@@ -64,6 +64,7 @@ The fifth show in the "Wrestling w Twoim Mieście" (_Wrestling in Your City_) se
 
 ### Highlights
 
+* [Sawo](@/w/sawo.md) fought wearing [Osamu's](@/w/osamu.md) old trunks.
 * [Goblin](@/w/goblin.md) and [Paskal](@/w/markus-paskal.md) both bent the rules of their match. Paskal, most obviously, brought a plastic bottle half-filled with a green fluid, and left it on the timekeepers desk.
   Goblin, not to be outdone, held down Markus's hand in the same position as for the Tiger Lockjaw Nerve Pinch, feigning pain, but the referee broke the fake hold.
   Ultimately, Paskal ran out of the ring, took a swig out of the bottle and spat Green Mist into Goblin's face to win.
