@@ -49,10 +49,10 @@ Like the year prior, the second edition also took place in December via a Google
 
 #### Results of fan-voting in each category
 
-1. Wrestler of the Year - TBA
-2. Show of the Year - TBA
-3. Tag Team of the Year - TBA
-4. Debut of the Year - TBA
+1. Wrestler of the Year - [Gabriel Queen](@/w/gabriel-queen.md)
+2. Show of the Year - [Ledwo Legalne 6](@/e/ppw/2026-05-16-ppw-ledwo-legalne-6.md)
+3. Tag Team of the Year - [Rodzina](@/tt/rodzina.md) ([Vic Golden](@/w/vic-golden.md) & [Oskar Alexander](@/w/oskar-alexander.md))
+4. Debut of the Year - [Kalyana](@/w/kalyana.md)
 
 ## References
 
