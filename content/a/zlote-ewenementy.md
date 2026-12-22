@@ -59,3 +59,4 @@ Like the year prior, the second edition also took place in December via a Google
 * [Facebook post announcing the 2025 awards](https://www.facebook.com/OficjalnePPW/posts/pfbid02c731wf7yWgsPRNxmA2AYkTR3ZPcYiAC2ZooBH6fLmhWgNoRtRXXJnF7tzF4dg9sel)
 * [Facebook post with the 2025 results](https://www.facebook.com/OficjalnePPW/posts/pfbid02zrWq2wJixCLJB3tSCuyqh7abd3FdMuu7dpETxMYgtBkEnHPFNhGX9KUdTQiMSeKsl)
 * [Facebook post announcing the 2026 awards](https://www.facebook.com/OficjalnePPW/posts/pfbid0tyYSpVrVe4caXTBgA1YqsGaHcHvVXSz6874uNufCWYpWnP1F44LXkk5kKQy7Pw5nl)
+* [Facebook post with the 2026 results](https://www.facebook.com/OficjalnePPW/posts/pfbid02Wcg5A1KErVXHcGbhNYG5DQvBrU7ZXZg84ZStUAUpyh8UCu9s8LkW8K1zAQHFnp1yl)
