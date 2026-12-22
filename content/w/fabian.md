@@ -44,6 +44,7 @@ Shortly after parting ways with Dominique, Fabian took part in PTW's Lucky 8 pro
 ## In wrestling
 
 * Finishers:
+  - Full nelson slam (2026-)
   - Argentine Facebuster (2026-)
 * Managers:
   - Dominque VaDique (2026)
