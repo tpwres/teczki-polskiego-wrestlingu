@@ -9,7 +9,7 @@ venue = ["p23"]
 city = "Katowice"
 toclevel = 2
 has_video = false
-highlight = "RTRR Weekend"
+highlight = "RtRR Weekend"
 [extra.gallery]
 +++
 

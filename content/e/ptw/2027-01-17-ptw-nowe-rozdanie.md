@@ -9,7 +9,7 @@ venue = ["szafirowy-dwor"]
 city = "Kozłów"
 toclevel = 2
 has_video = false
-highlight = "RTRR Weekend"
+highlight = "RtRR Weekend"
 [extra.gallery]
 +++
 
