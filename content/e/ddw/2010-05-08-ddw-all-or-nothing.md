@@ -9,7 +9,7 @@ venue = ["karuzela"]
 city = "Warszawa"
 toclevel = 2
 has_video = true
-collapse_gallery = false
+collapse_gallery = true
 [extra.gallery]
 manifest = "@/e/ddw/2010-05-08-ddw-all-or-nothing-gallery.toml"
 +++
