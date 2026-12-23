@@ -191,7 +191,9 @@ Vic made his debut for [FRPW](@/o/frpw.md) at [Wrestling w Twoim Mieście: Siedl
     * Newcomer of the Year (2022)
 * [PpW Ewenement Wrestling](@/o/ppw.md)
   - [PpW Tag Team Championship](@/c/ppw-tag-team-championship.md) (2 times; current) - as a member of [Rodzina](@/tt/rodzina.md)
-
+  - [Złoty Ewenement](@/a/zlote-ewenementy.md) (1 time):
+    - Tag Team of the Year (2026) (with [Oskar Alexander](@/w/oskar-alexander.md), as [Rodzina](@/tt/rodzina.md))
+    
 ## Internet presence
 
 * [Vic's Facebook profile](https://www.facebook.com/TheVicGolden)
