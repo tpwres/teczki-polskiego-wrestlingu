@@ -110,6 +110,8 @@ Oskar worked with [FRPW](@/o/frpw.md) from [Dojo Showcase #2](@/e/frpw/2026-07-1
 
 * [PpW Ewenement Wrestling](@/o/ppw.md)
   - [PpW Tag Team Championship](@/c/ppw-tag-team-championship.md) (2 times; current) - as a member of [Rodzina](@/tt/rodzina.md)
+  - [Złoty Ewenement](@/a/zlote-ewenementy.md) (1 time):
+    - Tag Team of the Year (2026) (with [Vic Golden](@/w/vic-golden.md), as [Rodzina](@/tt/rodzina.md))
 
 ## Internet presence
 

@@ -36,6 +36,27 @@ The first edition took place in December 2025, with fans casting votes via a Goo
 4. Newcomer of the Year - [Agentka Agatka](@/w/agentka-agatka.md)
 5. Best Show Poster - [Teraz Albo Nigdy](@/e/ppw/2025-03-15-ppw-teraz-albo-nigdy.md)
 
+### Złote Ewenementy 2026
+
+Like the year prior, the second edition also took place in December via a Google Docs form posted on 18.12. This time, however, there were four categories.
+
+#### Categories awarded
+
+- Wrestler Roku 2026 (_Wrestler of the Year_)
+- Gala Roku 2026 (_Show of the Year_)
+- Tag Team Roku 2026 (_Tag Team of the Year_)
+- Debiut Roku 2026 (_Debut of the Year_)
+
+#### Results of fan-voting in each category
+
+1. Wrestler of the Year - [Gabriel Queen](@/w/gabriel-queen.md)
+2. Show of the Year - [Ledwo Legalne 6](@/e/ppw/2026-05-16-ppw-ledwo-legalne-6.md)
+3. Tag Team of the Year - [Rodzina](@/tt/rodzina.md) ([Vic Golden](@/w/vic-golden.md) & [Oskar Alexander](@/w/oskar-alexander.md))
+4. Debut of the Year - [Kalyana](@/w/kalyana.md)
+
 ## References
-* [Facebook post announcing the awards](https://www.facebook.com/OficjalnePPW/posts/pfbid02c731wf7yWgsPRNxmA2AYkTR3ZPcYiAC2ZooBH6fLmhWgNoRtRXXJnF7tzF4dg9sel)
-* [Facebook post with the results](https://www.facebook.com/OficjalnePPW/posts/pfbid02zrWq2wJixCLJB3tSCuyqh7abd3FdMuu7dpETxMYgtBkEnHPFNhGX9KUdTQiMSeKsl)
+
+* [Facebook post announcing the 2025 awards](https://www.facebook.com/OficjalnePPW/posts/pfbid02c731wf7yWgsPRNxmA2AYkTR3ZPcYiAC2ZooBH6fLmhWgNoRtRXXJnF7tzF4dg9sel)
+* [Facebook post with the 2025 results](https://www.facebook.com/OficjalnePPW/posts/pfbid02zrWq2wJixCLJB3tSCuyqh7abd3FdMuu7dpETxMYgtBkEnHPFNhGX9KUdTQiMSeKsl)
+* [Facebook post announcing the 2026 awards](https://www.facebook.com/OficjalnePPW/posts/pfbid0tyYSpVrVe4caXTBgA1YqsGaHcHvVXSz6874uNufCWYpWnP1F44LXkk5kKQy7Pw5nl)
+* [Facebook post with the 2026 results](https://www.facebook.com/OficjalnePPW/posts/pfbid02Wcg5A1KErVXHcGbhNYG5DQvBrU7ZXZg84ZStUAUpyh8UCu9s8LkW8K1zAQHFnp1yl)

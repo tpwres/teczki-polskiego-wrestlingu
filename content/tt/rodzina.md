@@ -59,6 +59,8 @@ At [Nü Wrestling](@/e/ppw/2026-07-04-ppw-nu-wrestling.md) [Gustav Gryffin](@/w/
 
 * [PpW Ewenement](@/o/ppw.md):
   - [PpW Tag Team Championship](@/c/ppw-tag-team-championship.md) (2 times; current) - [Vic Golden](@/w/vic-golden.md) & [Oskar Alexander](@/w/oskar-alexander.md)
+  - [Złoty Ewenement](@/a/zlote-ewenementy.md) (1 time):
+    - Tag Team of the Year (2026) ([Oskar Alexander](@/w/oskar-alexander.md) & [Vic Golden](@/w/vic-golden.md))
 
 [kabanosy]: https://en.wikipedia.org/wiki/Kabanos
 [rodzina-kolejny]: https://www.instagram.com/p/DTs_vmZignE/

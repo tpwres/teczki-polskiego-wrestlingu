@@ -49,8 +49,9 @@ Beginning in August 2026, Kalyana started making occasional appearances abroad, 
 ## Championships and accomplishments
 
 * [PpW Ewenement](@/o/ppw.md):
+  - [Złoty Ewenement](@/a/zlote-ewenementy.md) (1 time):
+    - Debut of the Year (2026)
   - Queen Jadwiga's Battle Royal (2026)
-
 ## Internet presence
 
 * [Kalyana's Instagram profile](https://www.instagram.com/iamkalyana_)
