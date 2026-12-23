@@ -95,10 +95,13 @@ ul.event-list-cm
         top: 2px
 
     @media only screen and (max-width: 720px)
+      &::before
+        grid-column: 1 / -1
+        grid-riw: 1
       time, .p
-        grid-row: 1
-      .o, .c
         grid-row: 2
+      .o, .c
+        grid-row: 3
         font-size: 1rem
 
       time, .o, .t
@@ -111,3 +114,40 @@ ul.event-list-cm
 
   &.events-today
     font-weight: bold
+
+%runtitle-header
+  content: attr(data-hl) // value of extra.highlight
+  grid-column: 1 / -1
+  grid-row: 1
+  justify-self: stretch // full width, centered
+  text-align: center
+  background: var(--light-yellow)
+  color: var(--bg)
+  font-weight: bold
+  @media only screen and (max-width: 720px)
+    margin: -0.25rem -0.25rem 0 // eat padding
+
+
+ul.event-list-cm
+  li
+    &[data-hl]
+      border-color: var(--light-yellow)
+
+    &[data-hl] // all highlighted ones
+      border-style: none solid 
+
+    &[data-hl]:not([data-hl] + li[data-hl]) // start of a run
+      border-style: solid solid none
+      grid-template-rows: auto 1fr // Needs an extra row on mobile
+
+      &:has(+ li[data-hl])::before
+        @extend %runtitle-header
+
+    &[data-hl]:not(:has(+ li[data-hl])) // end of a run
+      border-style: none solid solid
+
+    &[data-hl]:not([data-hl] + li[data-hl]):not(:has(+ li[data-hl])) // run of one
+      border-style: solid
+      &::before
+        @extend %runtitle-header
+
