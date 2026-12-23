@@ -19,8 +19,10 @@
         {% for page in events_by_year[thisyear] | sort(attribute="date") | reverse %}
         {% if i >= max_events %}{% break %}{% endif %}
         {%- set cancelled = page.extra | get(key='cancelled', default=False) -%}
+        {%- set hl = page.extra | get(key='highlight', default=False) -%}
         <li data-date="{{ page.date }}"
             {%- if cancelled %}data-cancelled="true"{% endif -%}
+            {%- if hl %}data-hl="{{hl}}"{% endif -%}
         >
            {%- set dt = page.date -%}
            {%- set until = page.extra | get(key='end_date', default=False) -%}
