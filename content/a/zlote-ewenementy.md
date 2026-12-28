@@ -38,7 +38,7 @@ The first edition took place in December 2025, with fans casting votes via a Goo
 
 ### Złote Ewenementy 2026
 
-Like the year prior, the second edition also took place in December via a Google Docs form posted on 18.12. This time, however, there were four categories.
+Like the year prior, the second edition also took place in December via a Google Docs form posted on 18.12. This time, however, only four categories were initially announced. Because of a large number of matches, PpW made a decision that the Match of the Year would be chosen from the fights of the Wrestler of the Year winner. This category was added later, and decided in a separate vote.
 
 #### Categories awarded
 
@@ -46,6 +46,7 @@ Like the year prior, the second edition also took place in December via a Google
 - Gala Roku 2026 (_Show of the Year_)
 - Tag Team Roku 2026 (_Tag Team of the Year_)
 - Debiut Roku 2026 (_Debut of the Year_)
+- Walka Roku 2026 (_Match of the Year_)
 
 #### Results of fan-voting in each category
 
@@ -53,6 +54,7 @@ Like the year prior, the second edition also took place in December via a Google
 2. Show of the Year - [Ledwo Legalne 6](@/e/ppw/2026-05-16-ppw-ledwo-legalne-6.md)
 3. Tag Team of the Year - [Rodzina](@/tt/rodzina.md) ([Vic Golden](@/w/vic-golden.md) & [Oskar Alexander](@/w/oskar-alexander.md))
 4. Debut of the Year - [Kalyana](@/w/kalyana.md)
+5. Match of the Year - [Gabriel Queen](@/w/gabriel-queen.md) vs [Jacob Crane](@/w/jacob-crane.md) at [Chaos na Rewirach](@/e/ppw/2026-09-26-ppw-chaos-na-rewirach.md)
 
 ## References
 
