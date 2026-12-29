@@ -264,9 +264,9 @@ While Boro never defended the title, he was also recognized as a champion per th
 
 **TOTAL:** 161 days
 
-### Champions #6: Proroctwo (Freebird Rule)
+### Champions #6: Proroctwo: Schwarzmann, Whiteblade, Syriusz Dziedzic, Valentina Vex
 
-Note: Initially won by Schwarzmann and Whiteblade, the belts were later confirmed to be held by the whole group under [Freebird rule](@/a/freebird-rule.md)
+NOTE: Initially won by Schwarzmann and Whiteblade, the belts were later confirmed to be held by the whole group under the [Freebird Rule](@/a/freebird-rule.md).
 
 {% free_card() %}
 - - '[Proroctwo](@/tt/proroctwo.md): [Whiteblade](@/w/whiteblade.md) & [Schwarzmann](@/w/schwarzmann.md)'

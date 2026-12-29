@@ -68,8 +68,9 @@ Shortly therafter Syriusz shared a long [post][syriusz-na-urlop] reminiscing on 
 
 ### Return to Prime Time Wrestling (2026-)
 
-Following the termination of [Arkadiusz Pawłowski](@/w/pan-pawlowski.md), Dziedzic returned to PTW at [Duch Przeszłości](@/e/ptw/2026-10-31-ptw-duch-przeszlosci.md) siding with the new [PTW Tag Team Champions](@/c/ptw-tag-team-championship.md), Proroctwo ([Whiteblade](@/w/whiteblade.md) & [Sawicki](@/w/schwarzmann.md)). This resulted in a small angle with Dziedzic tired of being 'a paper champion' (not participating in a titlewin for the group) and trying to win the [PTW Underground Championship](@/c/ptw-underground-championship.md). 
-At [PTW: Złoty Bilet](@/e/ptw/2026-12-12-ptw-zloty-bilet.md) he failed to win the title, but the champion, [Nano Lopez](@/w/nano-lopez.md) was laid out by the group. In the post-show interviews, Dziedzic [confirmed][dziedzic-wolny-ptak] that all the members of Proroctwo are eligible to defend PTW Tag Team Championship - even Valentina, if they so decide, thus invoking the [Freebird Rule](@/a/freebird-rule.md)
+Following the termination of [Arkadiusz Pawłowski](@/w/pan-pawlowski.md), Dziedzic returned to PTW at [Duch Przeszłości](@/e/ptw/2026-10-31-ptw-duch-przeszlosci.md), siding with the new [PTW Tag Team Champions](@/c/ptw-tag-team-championship.md), Proroctwo ([Whiteblade](@/w/whiteblade.md) & [Sawicki](@/w/schwarzmann.md)). This resulted in a small angle with Dziedzic tired of being a "paper champion" (not participating in a title win for the group) and trying to win the [PTW Underground Championship](@/c/ptw-underground-championship.md). 
+
+At [Złoty Bilet](@/e/ptw/2026-12-12-ptw-zloty-bilet.md) he failed to win the title, but the Champion, [Nano Lopez](@/w/nano-lopez.md), was laid out by the group. In the post-show interviews, Dziedzic [confirmed][dziedzic-wolny-ptak] that all the members of Proroctwo are eligible to defend PTW Tag Team Championship - even Valentina Vex, if they so decide, thus invoking the [Freebird Rule](@/a/freebird-rule.md).
 
 ## In wrestling
 
