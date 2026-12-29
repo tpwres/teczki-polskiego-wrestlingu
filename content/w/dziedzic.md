@@ -99,6 +99,11 @@ Following the termination of [Arkadiusz Pawłowski](@/w/pan-pawlowski.md), Dzied
     {{ music(spot='1CPZ5BxNNd0n0nF4Orb9JS')}}
     {{ music(apple='1820264137?i=1820264150')}}
 
+## Championships and accomplishments
+
+* [Prime Time Wrestling](@/o/ptw.md):
+  - [PTW Tag Team Championship](@/c/ptw-tag-team-championship.md) (1 time; current) - as a part of [Proroctwo](@/tt/proroctwo.md)
+
 ### Shirts
 
 Beginning with the [inaugural Legacy show](@/e/low/2024-12-01-low-1.md), Dziedzic changed his former mostly-black ring gear to a mostly-white one, wearing (usually) sleeveless shirts with unique texts printed on them, mostly in red. They were:
