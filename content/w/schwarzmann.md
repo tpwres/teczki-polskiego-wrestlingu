@@ -71,7 +71,7 @@ At [Krew, Pot i Łzy](@/e/ptw/2026-05-23-ptw-krew-pot-i-lzy.md) Sawicki interven
   - [KPW Tag Team Championship](@/c/kpw-tag-team-championship.md) (1 time; inaugural) - with [Rosetti](@/w/rosetti.md)
   - KPW Tag Team Championship Tournament (2018) - with [Rosetti](@/w/rosetti.md)
 * [Prime Time Wrestling](@/o/ptw.md):
-  - [PTW Tag Team Championship](@/c/ptw-tag-team-championship.md) (1 time; current) - with [Whiteblade](@/w/whiteblade.md)
+  - [PTW Tag Team Championship](@/c/ptw-tag-team-championship.md) (1 time; current) - as a part of [Proroctwo](@/tt/proroctwo.md)
 
 ## Internet presence
 

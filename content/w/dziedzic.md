@@ -68,7 +68,9 @@ Shortly therafter Syriusz shared a long [post][syriusz-na-urlop] reminiscing on 
 
 ### Return to Prime Time Wrestling (2026-)
 
-Following the termination of [Arkadiusz Pawłowski](@/w/pan-pawlowski.md), Dziedzic returned to PTW at [Duch Przeszłości](@/e/ptw/2026-10-31-ptw-duch-przeszlosci.md) siding with the new [PTW Tag Team Champions](@/c/ptw-tag-team-championship.md), Proroctwo ([Whiteblade](@/w/whiteblade.md) & [Sawicki](@/w/schwarzmann.md)).
+Following the termination of [Arkadiusz Pawłowski](@/w/pan-pawlowski.md), Dziedzic returned to PTW at [Duch Przeszłości](@/e/ptw/2026-10-31-ptw-duch-przeszlosci.md), siding with the new [PTW Tag Team Champions](@/c/ptw-tag-team-championship.md), Proroctwo ([Whiteblade](@/w/whiteblade.md) & [Sawicki](@/w/schwarzmann.md)). This resulted in a small angle with Dziedzic tired of being a "paper champion" (not participating in a title win for the group) and trying to win the [PTW Underground Championship](@/c/ptw-underground-championship.md). 
+
+At [Złoty Bilet](@/e/ptw/2026-12-12-ptw-zloty-bilet.md) he failed to win the title, but the Champion, [Nano Lopez](@/w/nano-lopez.md), was laid out by the group. In the post-show interviews, Dziedzic [confirmed][dziedzic-wolny-ptak] that all the members of Proroctwo are eligible to defend PTW Tag Team Championship - even Valentina Vex, if they so decide, thus invoking the [Freebird Rule](@/a/freebird-rule.md).
 
 ## In wrestling
 
@@ -99,6 +101,11 @@ Following the termination of [Arkadiusz Pawłowski](@/w/pan-pawlowski.md), Dzied
     {{ music(spot='1CPZ5BxNNd0n0nF4Orb9JS')}}
     {{ music(apple='1820264137?i=1820264150')}}
 
+## Championships and accomplishments
+
+* [Prime Time Wrestling](@/o/ptw.md):
+  - [PTW Tag Team Championship](@/c/ptw-tag-team-championship.md) (1 time; current) - as a part of [Proroctwo](@/tt/proroctwo.md)
+
 ### Shirts
 
 Beginning with the [inaugural Legacy show](@/e/low/2024-12-01-low-1.md), Dziedzic changed his former mostly-black ring gear to a mostly-white one, wearing (usually) sleeveless shirts with unique texts printed on them, mostly in red. They were:
@@ -119,3 +126,4 @@ At [Legacy of Wrestling: Four the Glory](@/e/low/2025-12-20-low-4.md) Dziedzic r
 [kiepoty]: https://en.wikipedia.org/wiki/Team_Rocket
 [kpop]: https://en.wikipedia.org/wiki/KPop_Demon_Hunters
 [syriusz-na-urlop]: https://www.instagram.com/p/DbEDM-OI6PD/
+[dziedzic-wolny-ptak]: https://www.instagram.com/p/DhYY7TsRugI/

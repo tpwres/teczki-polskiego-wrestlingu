@@ -56,7 +56,7 @@ Whiteblade's solitude was quickly ended at [Krew, Pot i Łzy](@/e/ptw/2026-05-23
 ## Championships and accomplishments
 
 * [Prime Time Wrestling](@/o/ptw.md):
-  - [PTW Tag Team Championship](@/c/ptw-tag-team-championship.md) (1 time; current) - with [Schwarzmann](@/w/schwarzmann.md)
+  - [PTW Tag Team Championship](@/c/ptw-tag-team-championship.md) (1 time; current) - as a part of [Proroctwo](@/tt/proroctwo.md)
 
 ## Internet presence
 

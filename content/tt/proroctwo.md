@@ -38,18 +38,24 @@ At [Duch Przeszłości](@/e/ptw/2026-10-31-ptw-duch-przeszlosci.md) the faction 
 
 After brutalizing Miyagi Shida with multiple Swanton Bombs from Whiteblade, they put him in the casket. As the team turned their focus to Sigma Boy xD, they were interrupted by Sigma's Lucky 8 pupil adeptka Paula, who pleaded for his safety. The villains left the ring and allowed Paula to help Sigma to his feet - only for her to low-blow him and hit a Canadian Destroyer, thus turning heel. Paula embraced Schwarzmann and left the ringside together with other members of the group, showing her allegiance. Thus, Proroctwo became a 4-person group overnight. The following week, Paula changed her Instagram handle to Valentina Vex, thus confirming the character change and her allegiance to Proroctwo.
 
+Over the following months the members alternated the PTW Tag Team gold between themselves, making a small angle with Dziedzic tired of being a "paper champion" and trying to win the [PTW Underground Championship](@/c/ptw-underground-championship.md). 
+At [Złoty Bilet](@/e/ptw/2026-12-12-ptw-zloty-bilet.md) he failed to win the title, but the Champion [Nano Lopez](@/w/nano-lopez.md) was laid out by the group.
+At the same show [Whiteblade](@/w/whiteblade.md) injured himself during the Golden Ticket Ladder Match, putting himself out of the action indefinitely. In the post-show interviews, Dziedzic [confirmed][dziedzic-wolny-ptak] that all the members of Proroctwo are eligible to defend the PTW Tag Team Championship - even Valentina, if they so decide, thus invoking the [Freebird Rule](@/a/freebird-rule.md).
+
 ## Members
 
 * [Whiteblade](@/w/whiteblade.md) (2026-) - The Psycho
-* [Schwarzmann](@/w/schwarzmann.md) (2026-) - The Bear
+* [Schwarzmann](@/w/schwarzmann.md) (2026-) - The Black Man
 * [Syriusz Dziedzic](@/w/dziedzic.md) (2026-) The Prodigal Son
 * Valentina Vex / adeptka Paula (2026-) - The Femme Fatale
 
 ## Former Members
 
-* [Damian Lambert](@/w/damian-lambert.md) (2026) - The False Prophet
+* [Damian Lambert](@/w/damian-lambert.md) (2026) - The (False) Prophet
 
 ## Championships and accomplishments
 
 * [Prime Time Wrestling](@/o/ptw.md)
-  - [PTW Tag Team Championship](@/c/ptw-tag-team-championship.md) (1 time; current)
+  - [PTW Tag Team Championship](@/c/ptw-tag-team-championship.md) (1 time; current, under the Freebird Rule)
+
+[dziedzic-wolny-ptak]: https://www.instagram.com/p/DhYY7TsRugI/
