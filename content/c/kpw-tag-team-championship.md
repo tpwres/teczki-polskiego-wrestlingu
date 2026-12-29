@@ -244,6 +244,12 @@ While the titles were won by David Oliwa & Ricky Sky, Lukáš Mottl was also rec
   - s: Tag-Team Match
     en: '[KPW Godzina Zero 2026](@/e/kpw/2026-09-11-kpw-godzina-zero-2026.md)'
     ed: 2026-09-11
+- - 'Oskar Haller & Chemik (c)'
+  - '[Callum Beck](@/w/callum-beck.md) & [Louis Basham](@/w/louis-basham.md)'
+  - s: Tag Team Match
+    en: '[KPW Arena 36](@/e/kpw/2027-01-08-kpw-arena-36.md)'
+    ed: '2027-01-08'
+    nc: upcoming
 {% end %}
 
 ## References
