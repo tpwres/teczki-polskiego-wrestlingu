@@ -110,6 +110,12 @@ In 2024 Crane announced he was leaving Europe and [going to Japan][crane-bjpw], 
     {{ music(spot='2RSPQJ483jRL1KNtMuKqgh')}}
     {{ music(apple='1537780573?i=1537780574')}}
 
+## Championships and accomplishments
+
+* [PpW Ewenement Wrestling](@/o/ppw.md):
+  - [Złoty Ewenement](@/a/zlote-ewenementy.md) (1 time):
+    - Match of the Year - vs [Gabriel Queen](@/w/gabriel-queen.md) at [Chaos na Rewirach](@/e/ppw/2026-09-26-ppw-chaos-na-rewirach.md) (2026)
+
 ## Internet presence
 
 * [Crane's Facebook profile](https://www.facebook.com/thejacobcrane)

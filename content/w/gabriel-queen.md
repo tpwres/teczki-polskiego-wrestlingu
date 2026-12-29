@@ -151,8 +151,9 @@ On 30.09.2026 Gabriel Queen managed to win the wXw Academy Championship, making 
 * [PpW Ewenement Wrestling](@/o/ppw.md):
   - [PpW Championship](@/c/ppw-championship.md) (1 time; current)
   - Golden Goat Trophy (1 time)
-  - [Złoty Ewenement](@/a/zlote-ewenementy.md) (1 time):
+  - [Złoty Ewenement](@/a/zlote-ewenementy.md) (2 times):
     - Wrestler of the Year (2026)
+    - Match of the Year - vs [Jacob Crane](@/w/jacob-crane.md) at [Chaos na Rewirach](@/e/ppw/2026-09-26-ppw-chaos-na-rewirach.md) (2026)
 * [Prime Time Wrestling](@/o/ptw.md):
   - [PTW Awards](@/a/ptw-awards.md) (1 time)
     * Tag Team of the Year (as [Pure Gold](@/tt/pure-gold.md)) (2022)
