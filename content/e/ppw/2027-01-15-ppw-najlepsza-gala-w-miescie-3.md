@@ -22,6 +22,7 @@ Najlepsza Gala W Mieście 3 (_The Best Show in Town 3_) is an upcoming event by 
 * A [video][fox-deal] published by PpW on 11.12.2026 saw [Jakub](@/w/jakub.md) and [Mister Z](@/w/mister-z.md) discussing the details of a deal that would earn Jakub a title match at [Prawo Ulicy](@/e/ppw/2027-01-30-ppw-prawo-ulicy.md), should he succeed in defeating [Olgierd](@/w/olgierd.md). The match was officially confirmed the next day.
 * In a [video][pilkarzyki] published on 16.12.2026 [Gabriel Queen](@/w/gabriel-queen.md) challenged [Max Speed](@/w/max-speed.md) to a match for his [PpW Championship](@/c/ppw-championship.md), angering [Goblin](@/w/goblin.md) in the process. Their match was officially confirmed the next day.
 * On 27.12.2026 PpW announced a 3-Way Tag Team Match, with the first team being [Bartosz Plata](@/w/plata.md) & [Antoni Ocean](@/w/antoni-ocean.md). The two were opponents in a First Blood Match at [Duch Świąt, Smak Krwi 2](@/e/ppw/2026-12-05-ppw-duch-swiat-smak-krwi-2.md), a fight that Plata won.
+* The second tag team for the 3-Way Match - [Bart Petro](@/w/bart-petro.md) & [Oskar Haller](@/w/oskar-haller.md) - was announced on 29.12.2026.
 
 ## Predicted card
 
@@ -43,7 +44,7 @@ Najlepsza Gala W Mieście 3 (_The Best Show in Town 3_) is an upcoming event by 
     s: Super Indy Match
     nc: upcoming
 - - '[Bartosz Plata](@/w/plata.md) & [Antoni Ocean](@/w/antoni-ocean.md)'
-  - '??? & ???'
+  - '[Bart Petro](@/w/bart-petro.md) & [Oskar Haller](@/w/oskar-haller.md)'
   - '??? & ???'
   - s: 3-Way Tag Team Match
     nc: upcoming
