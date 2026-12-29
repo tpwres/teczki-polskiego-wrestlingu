@@ -23,6 +23,8 @@ Najlepsi Z Najlepszych (_Best of the Best_) is an upcoming show by [Fundacja Roz
 * The fourth entrant in the tournament was [Oskar Alexander](@/w/oskar-alexander.md), officially announced on 12.12.2026. Oskar qualified by defeating [Vic Golden](@/w/vic-golden.md), also at Zimny Świat.
 * 15.12.2026 saw the announcement of [Jacob Crane](@/w/jacob-crane.md), who entered the tournament by defeating [Dieter Schwarz](@/w/dieter-schwartz.md) at Zimny Świat.
 * [Kalyana](@/w/kalyana.md) joined the tournament after she and Max Speed won against Emil Völler & [Oskar Haller](@/w/oskar-haller.md) in [Radomsko](@/e/frpw/2026-12-19-frpw-radomsko.md).
+* Another entrant in the tournament, added on 26.12.2026, was [Dieter Schwarz](@/w/dieter-schwartz.md).
+* On 28.12.2026 he was followed by the announcement of [Gabriel Queen](@/w/gabriel-queen.md).
 
 ## Predicted card
 
@@ -48,6 +50,14 @@ Najlepsi Z Najlepszych (_Best of the Best_) is an upcoming show by [Fundacja Roz
   - s: Najlepsi Z Najlepszych Tournament
     nc: upcoming
 - - '[Kalyana](@/w/kalyana.md)'
+  - '???'
+  - s: Najlepsi Z Najlepszych Tournament
+    nc: upcoming
+- - '[Dieter Schwarz](@/w/dieter-schwartz.md)'
+  - '???'
+  - s: Najlepsi Z Najlepszych Tournament
+    nc: upcoming
+- - '[Gabriel Queen](@/w/gabriel-queen.md)'
   - '???'
   - s: Najlepsi Z Najlepszych Tournament
     nc: upcoming
