@@ -19,6 +19,7 @@ The sixth show in the "Wrestling w Twoim Mieście" (_Wrestling in Your City_) se
 
 * On 3.12.2026 FRPW announced a number of workers, without further details: [Kalyana](@/w/kalyana.md), [Olgierd](@/w/olgierd.md), [Jakub](@/w/jakub.md), [Goblin](@/w/goblin.md), [Mutant](@/w/mutant.md), [Boro](@/w/boro.md), [Oskar Alexander](@/w/oskar-alexander.md) and [Markus Paskal](@/w/markus-paskal.md).
 * The first match-up, announced on 17.12.2026, was ["Ladykiller" Boro](@/w/boro.md) vs ["Fox" Jakub](@/w/jakub.md).
+* The match between [Mutant](@/w/mutant.md) and [Olgierd](@/w/olgierd.md) in [Radomsko](@/e/frpw/2026-12-19-frpw-radomsko.md) ended in a double count-out, when the opponents kept fighting outside the ring. To determine a clear winner, and to make certain the situation does not repeat, FRPW announced a No Disqualification Match between the two on 29.12.2026.
 
 ## Predicted card
 
@@ -26,16 +27,14 @@ The sixth show in the "Wrestling w Twoim Mieście" (_Wrestling in Your City_) se
 - - '["Fox" Jakub](@/w/jakub.md)'
   - '["Ladykiller" Boro](@/w/boro.md)'
   - nc: upcoming
+- - '[Olgierd](@/w/olgierd.md)'
+  - '[Mutant](@/w/mutant.md)'
+  - s: No Disqualification Match
+    nc: upcoming
 - - '[Kalyana](@/w/kalyana.md)'
   - '???'
   - nc: upcoming
-- - '[Olgierd](@/w/olgierd.md)'
-  - '???'
-  - nc: upcoming
 - - '[Goblin](@/w/goblin.md)'
-  - '???'
-  - nc: upcoming
-- - '[Mutant](@/w/mutant.md)'
   - '???'
   - nc: upcoming
 - - '[Oskar Alexander](@/w/oskar-alexander.md)'
