@@ -1,0 +1,12 @@
+{
+    "type": "Feature",
+    "geometry": {
+        "type": "Point",
+        "coordinates": [21.086226, 52.169234]
+    },
+    "properties": {
+        "type": "historical-venue",
+        "name": "Centrum Sportu Wilanów",
+        "description": "Wilanów Sports Centre in Warsaw, where [FRPW](@/o/frpw.md) held [Nowy Lepszy Świat](@/e/frpw/2027-02-27-frpw-nowy-lepszy-swiat.md)."
+    }
+}
