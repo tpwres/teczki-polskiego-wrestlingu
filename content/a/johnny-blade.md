@@ -49,6 +49,7 @@ During the panel, Konrad Tułak recalled how the team managed to capture footage
 ## References
 
 * [Trailer video](https://www.youtube.com/watch?v=3Oufhsix9EE)
+* [The film on MOJEeKINO VOD service](https://mojeekino.pl/en/vod/vod.3175-watch-shorts-2-bitwa-o-trawnik-johnny-blade)
 * [Angelika Cegielska's actor profile at Teatr Wałbrzych](https://teatr.walbrzych.pl/aktor/angelika-cegielska/)
 * [Studio Munka's article](https://www.studiomunka.pl/aktualnosci,1,2151,Johnny-Blade-na-WATCH-DOCS-Swiatowa-premiera-dokumentu-Studia-Munka-SFP.html)
 * [Movie's Filmweb page](https://www.filmweb.pl/film/Johnny+Blade-2026-10138578)
