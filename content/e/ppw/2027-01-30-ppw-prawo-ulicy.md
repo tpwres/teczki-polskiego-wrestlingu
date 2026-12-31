@@ -42,7 +42,7 @@ has_video = false
 - - '[Mister Z](@/w/mister-z.md)'
   - '[Olgierd](@/w/olgierd.md)'
   - s: W Imię Zmowy Mecz
-  - nc: upcoming
+    nc: upcoming
 {% end %}
 
 ### Highlights
