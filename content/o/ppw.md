@@ -2,7 +2,7 @@
 title = "PpW Ewenement"
 weight = 0
 template = "org_page.html"
-authors = ["Krzysztof Zych", "M3n747"]
+authors = ["Krzysztof Zych", "M3n747", "Szymon Iwulski"]
 [taxonomies]
 chrono_root = ["ppw"]
 [extra]
@@ -67,26 +67,26 @@ At the end of 2024, [PpW Ewenement](@/o/ppw.md) introduced a sponsorship deal wi
 
 ### 2025: PpW becomes a touring brand
 
-#### On Tour
+#### On tour
 
 In Autumn 2025 PpW began a tour of Poland, starting with [Wjazd Na Rewir](@/e/ppw/2025-10-24-ppw-wjazd-na-rewir.md) in Wrocław. At this show the promotion introduced the [PpW Tag Team Championship](@/c/ppw-tag-team-championship.md). 
 
-The tour continued with [a show in Gdynia](@/e/ppw/2026-01-16-ppw-najlepsza-gala-w-miescie-hardcore-edition.md), held at the same time as [KPW Arena 31](@/e/kpw/2026-01-16-kpw-arena-31.md) and very close by. Throughout 2026, PpW also returned to Wrocław multiple times, as well as other new locations:
+The tour continued with [a show in Gdynia](@/e/ppw/2026-01-16-ppw-najlepsza-gala-w-miescie-hardcore-edition.md), held at the same time as [KPW Arena 31](@/e/kpw/2026-01-16-kpw-arena-31.md) and very close by. Throughout 2026, PpW also returned to Wrocław multiple times, as well as visited other new locations:
 
 * Katowice
 * Poznań
 * Kraków
 * Serpelice
 
-The previous 3-tier structure of shows was gone, with mid-size Warsaw shows mostly being replaced by excursions out of the city.
+The previous three-tier structure of shows was gone, with mid-size Warsaw shows mostly being replaced by excursions out of the city.
 
 #### FRPW splits
 
-Throughout 2026, [Ewenement Dojo](@/o/dojo.md) loosened its ties with PpW, establishing [FRPW](@/o/frpw.md) as an operating entity - which quickly became the separate federation. Nevertheless, the two federations do not directly compete and share most of their roster. 
+Throughout 2026 [Ewenement Dojo](@/o/dojo.md) loosened its ties with PpW, establishing [FRPW](@/o/frpw.md) as an operating entity - which quickly became a separate federation. Nevertheless, the two promotions do not directly compete with each other, and share most of their rosters.
 
 #### Women's division
 
-2026 saw a return of women's scene in Poland. In addition to [Agentka Agatka](@/w/agentka-agatka.md), a sole woman in PpW for a while, [Gloria G.Szek](@/w/gloria-g-szek.md) made her debut, followed by other talents. Come autumn, there was enough talents to hold Poland's first all-female Battle Royal at [PpW Brutality](@/e/ppw/2026-10-10-ppw-brutality.md).
+2026 saw a return of women's scene in Poland. In addition to [Agentka Agatka](@/w/agentka-agatka.md), the sole woman in PpW for a while, [Gloria G Szek](@/w/gloria-g-szek.md) made her debut, followed by other talents. Come autumn, there was enough talents to hold Poland's first all-female Battle Royal at [PpW Brutality](@/e/ppw/2026-10-10-ppw-brutality.md).
 
 ## Lost lore
 
