@@ -8,7 +8,7 @@ venue = ["prezero-arena"]
 [extra]
 city = ["Gliwice"]
 toclevel = 2
-highlight = "RtRR Weekend"
+highlight = "WWE Weekend"
 [extra.gallery]
 +++
 
