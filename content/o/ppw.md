@@ -2,7 +2,7 @@
 title = "PpW Ewenement"
 weight = 0
 template = "org_page.html"
-authors = ["Krzysztof Zych", "M3n747"]
+authors = ["Krzysztof Zych", "M3n747", "Szymon Iwulski"]
 [taxonomies]
 chrono_root = ["ppw"]
 [extra]
@@ -48,7 +48,7 @@ In 2023 PpW was recognized by Cagematch, and most of its events and wrestlers ha
 
 In early December 2024, YouTube channel Newonce uploaded an [interview][newonce-pt-1] with some of the PpW talent, recorded around the time of [Co Za Noc](@/e/ppw/2024-10-26-ppw-co-za-noc.md) and in the same location. In it, [Mister Z](@/w/mister-z.md) recalled that he had damaged [Rob Scaffold's](@/w/rob-scaffold.md) spine by performing a Piledriver on him. This prompted Z to realise that the backyard iteration of PpW needed to be destroyed and rebuilt as a professional promotion in order for the group to be able to carry on.
 
-### 2023: Prime Time Transfers, professional ring and expansion
+### 2023-2025: Prime Time Transfers, professional ring and expansion
 
 In 2023, due to tensions in [PTW](@/o/ptw.md), a number of its wrestlers appeared on PpW shows, quitting their promotion openly and criticizing [its owner](@/w/pan-pawlowski.md) on social media. This further boosted PpW's image on the Polish scene as a place dedicated to the joy of wrestling and not commercial endeavors. Later, PpW named this event and the wrestlers "Prime Time Transfers". The first one to appear was [Rafi](@/w/rafi.md), followed by [Samson](@/w/samson.md), [Gabriel Queen](@/w/gabriel-queen.md) and later his tag team partner [Vic Golden](@/w/vic-golden.md).
 
@@ -65,7 +65,28 @@ On the 28th December 2024 PpW launched their [official subscription-based VOD][p
 
 At the end of 2024, [PpW Ewenement](@/o/ppw.md) introduced a sponsorship deal with a Warsaw shooting range, PM Shooter. Unlike PpW's usual partners, the brand quickly got involved in storylines, further described in a [separate article](@/a/pm-shooter-saga.md).
 
-In Autumn 2025 PpW began a tour of Poland, starting with [Wjazd Na Rewir](@/e/ppw/2025-10-24-ppw-wjazd-na-rewir.md) in Wrocław. At this show the promotion introduced the [PpW Tag Team Championship](@/c/ppw-tag-team-championship.md). The tour continued with [a show in Gdynia](@/e/ppw/2026-01-16-ppw-najlepsza-gala-w-miescie-hardcore-edition.md), held at the same time as [KPW Arena 31](@/e/kpw/2026-01-16-kpw-arena-31.md) and very close by.
+### 2025: PpW becomes a touring brand
+
+#### On tour
+
+In Autumn 2025 PpW began a tour of Poland, starting with [Wjazd Na Rewir](@/e/ppw/2025-10-24-ppw-wjazd-na-rewir.md) in Wrocław. At this show the promotion introduced the [PpW Tag Team Championship](@/c/ppw-tag-team-championship.md). 
+
+The tour continued with [a show in Gdynia](@/e/ppw/2026-01-16-ppw-najlepsza-gala-w-miescie-hardcore-edition.md), held at the same time as [KPW Arena 31](@/e/kpw/2026-01-16-kpw-arena-31.md) and very close by. Throughout 2026, PpW also returned to Wrocław multiple times, as well as visited other new locations:
+
+* Katowice
+* Poznań
+* Kraków
+* Serpelice
+
+The previous three-tier structure of shows was gone, with mid-size Warsaw shows mostly being replaced by excursions out of the city.
+
+#### FRPW splits
+
+Throughout 2026 [Ewenement Dojo](@/o/dojo.md) loosened its ties with PpW, establishing [FRPW](@/o/frpw.md) as an operating entity - which quickly became a separate federation. Nevertheless, the two promotions do not directly compete with each other, and share most of their rosters.
+
+#### Women's division
+
+2026 saw a return of women's scene in Poland. In addition to [Agentka Agatka](@/w/agentka-agatka.md), the sole woman in PpW for a while, [Gloria G Szek](@/w/gloria-g-szek.md) made her debut, followed by other talents. Come autumn, there was enough talents to hold Poland's first all-female Battle Royal at [PpW Brutality](@/e/ppw/2026-10-10-ppw-brutality.md).
 
 ## Lost lore
 
