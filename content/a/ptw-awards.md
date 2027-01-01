@@ -15,7 +15,7 @@ The PTW Awards ("Nagrody podsumowujące rok", loosely translated as _End-of-the-
 
 <!-- more -->
 
-The awards were originally planned to be hosted annually, at the end of each year. This plan didn't entirely pan out, however, as there was no 2023/24 edition of the Awards. Instead, after 2022 next edition took place two years later.
+The awards were originally planned to be hosted annually, at the end of each year. This plan didn't entirely pan out, however, as there was no 2023/24 edition of the Awards. Instead, after 2022 the next edition took place two years later.
 
 ## Editions
 
