@@ -25,41 +25,38 @@ Najlepsi Z Najlepszych (_Best of the Best_) is an upcoming show by [Fundacja Roz
 * [Kalyana](@/w/kalyana.md) joined the tournament after she and Max Speed won against Emil Völler & [Oskar Haller](@/w/oskar-haller.md) in [Radomsko](@/e/frpw/2026-12-19-frpw-radomsko.md).
 * Another entrant in the tournament, added on 26.12.2026, was [Dieter Schwarz](@/w/dieter-schwartz.md).
 * On 28.12.2026 he was followed by the announcement of [Gabriel Queen](@/w/gabriel-queen.md).
+* The first tournament match-up, announced on 1.01.2027, was [Dieter Schwarz](@/w/dieter-schwartz.md) vs [Kalyana](@/w/kalyana.md).
 
 ## Predicted card
 
 {% card(predicted=true) %}
+- - '[Dieter Schwarz](@/w/dieter-schwartz.md)'
+  - '[Kalyana](@/w/kalyana.md)'
+  - s: Najlepsi Z Najlepszych Tournament, Round 1
+    nc: upcoming
 - - '[Emil Völler](@/w/emil-voeller.md)'
   - '???'
-  - s: Najlepsi Z Najlepszych Tournament
+  - s: Najlepsi Z Najlepszych Tournament, Round 1
     nc: upcoming
 - - '[Jakub](@/w/jakub.md)'
   - '???'
-  - s: Najlepsi Z Najlepszych Tournament
+  - s: Najlepsi Z Najlepszych Tournament, Round 1
     nc: upcoming
 - - '[Max Speed](@/w/max-speed.md)'
   - '???'
-  - s: Najlepsi Z Najlepszych Tournament
+  - s: Najlepsi Z Najlepszych Tournament, Round 1
     nc: upcoming
 - - '[Oskar Alexander](@/w/oskar-alexander.md)'
   - '???'
-  - s: Najlepsi Z Najlepszych Tournament
+  - s: Najlepsi Z Najlepszych Tournament, Round 1
     nc: upcoming
 - - '[Jacob Crane](@/w/jacob-crane.md)'
   - '???'
-  - s: Najlepsi Z Najlepszych Tournament
-    nc: upcoming
-- - '[Kalyana](@/w/kalyana.md)'
-  - '???'
-  - s: Najlepsi Z Najlepszych Tournament
-    nc: upcoming
-- - '[Dieter Schwarz](@/w/dieter-schwartz.md)'
-  - '???'
-  - s: Najlepsi Z Najlepszych Tournament
+  - s: Najlepsi Z Najlepszych Tournament, Round 1
     nc: upcoming
 - - '[Gabriel Queen](@/w/gabriel-queen.md)'
   - '???'
-  - s: Najlepsi Z Najlepszych Tournament
+  - s: Najlepsi Z Najlepszych Tournament, Round 1
     nc: upcoming
 {% end %}
 
