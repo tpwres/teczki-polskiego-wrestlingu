@@ -367,6 +367,7 @@ The fourth edition of the PTW Awards was [announced][nagrody-2026] on 30.12.2026
 
 - Wrestler Roku (_Wrestler of the Year_)
 - Debiutant Roku (_Newcomer of the Year_)
+- Tag Team Roku (_Tag Team of the Year_)
 
 #### Voting results
 
@@ -380,6 +381,15 @@ The fourth edition of the PTW Awards was [announced][nagrody-2026] on 30.12.2026
 6. TBA
 
 ##### Newcomer of the Year
+
+1. TBA
+2. TBA
+3. TBA
+4. TBA
+5. TBA
+6. TBA
+
+##### Tag Team of the Year
 
 1. TBA
 2. TBA
