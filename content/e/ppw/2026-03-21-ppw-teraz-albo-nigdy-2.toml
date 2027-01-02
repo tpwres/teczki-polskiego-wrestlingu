@@ -13,3 +13,5 @@
 013 = { path = "leon-lato.webp", caption = "Image announcing [Leon Lato](@/w/leon-lato.md).", source = "Official PpW Facebook" }
 014 = { path = "goblin.webp", caption = "Image announcing [Goblin](@/w/goblin.md).", source = "Official PpW Facebook" }
 015 = { path = "gabriel-queen.webp", caption = "Image announcing [Gabriel Queen](@/w/gabriel-queen.md).", source = "Official PpW Facebook" }
+
+801 = { path = "hardy-marek.webp", caption = "[Marco Hardy](@/w/marco-hammers.md) during the Battle Royal. In the background, [Martynka](@/w/gloria-g-szek.md) fights Agentka Agatka.", source = "Official PpW VOD" }
