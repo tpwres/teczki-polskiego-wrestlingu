@@ -15,7 +15,7 @@ The PTW Awards ("Nagrody podsumowujące rok", loosely translated as _End-of-the-
 
 <!-- more -->
 
-The awards were originally planned to be hosted annually, at the end of each year. This plan didn't entirely pan out, however, as there was no 2023/24 edition of the Awards. Instead, after 2022 next edition took place two years later.
+The awards were originally planned to be hosted annually, at the end of each year. This plan didn't entirely pan out, however, as there was no 2023/24 edition of the Awards. Instead, after 2022 the next edition took place two years later.
 
 ## Editions
 
@@ -301,6 +301,7 @@ The third edition of the PTW Awards was [announced][nagrody-2025] on Christmas D
 6. [Vincent Caravaggio](@/w/vincent-caravaggio.md) - Szlachecka Szarża - 7 votes
 
 ##### Hero of the Year
+
 1. [Łukasz Okoński](@/w/lukasz-okonski.md) - 54 votes
 2. [Sigma Boy xD](@/w/sigma-boy.md) - 36 votes
 3. [Spartan](@/w/spartan.md) - 35 votes
@@ -309,6 +310,7 @@ The third edition of the PTW Awards was [announced][nagrody-2025] on Christmas D
 6. [Diana Strong](@/w/diana-strong.md) - 8 votes
 
 ##### Villain of the Year
+
 1. [Arkadiusz Pawłowski](@/w/pan-pawlowski.md) - 62 votes
 2. [Vincent Caravaggio](@/w/vincent-caravaggio.md) - 19 votes
 3. [Puncher](@/w/puncher.md) - 11 votes
@@ -317,15 +319,18 @@ The third edition of the PTW Awards was [announced][nagrody-2025] on Christmas D
 6. [Alex Brave](@/w/alex-brave.md) - 1 vote
 
 ##### Referee of the Year
+
 1. [Sędzia Klaudiusz](@/w/sedzia-klaudiusz.md) - 103 votes
 2. [Sędzia Herno](@/w/sedzia-herno.md) - 96 votes
 
 ##### Voice of the Year
+
 1. [Krystian "Resivny" Smoleń](@/w/resivny.md) - 143 votes
 2. [Krzysztof Skwarczyński](@/w/krzysztof-skwarczynski.md) - 80 votes
 3. [Adam Goldschmidt](@/w/adam-goldschmidt.md) - 29 votes
 
 ##### Feud of the Year
+
 1. [Nietykalni](@/tt/nietykalni.md) vs Team Okoński - 32 votes
 2. [Puncher](@/w/puncher.md) vs [Spartan](@/w/spartan.md) - 16 votes
 3. [Royal Rebels](@/tt/royal-rebels.md) vs Śląskie Zebry - 15 votes
@@ -333,11 +338,13 @@ The third edition of the PTW Awards was [announced][nagrody-2025] on Christmas D
 5. [Nano Lopez](@/w/nano-lopez.md) vs [Daniel Razor](@/w/daniel-razor.md) 9 - votes
 
 ##### Tag Team of the Year
+
 1. [Royal Rebels](@/tt/royal-rebels.md) ([Alex Brave](@/w/alex-brave.md) & [Vincent Caravaggio](@/w/vincent-caravaggio.md)) - 37 votes
 2. [Miyagi Sigma](@/tt/miyagi-sigma.md) ([Miyagi Shida](@/w/miyagi-shida.md) & [Sigma Boy xD](@/w/sigma-boy.md)) - 29 votes
 3. [L'Orda](@/tt/l-orda.md) ([Luca Bjorn](@/w/luca-bjorn.md) & [Rust](@/w/rust.md)) - 10 votes
 
 ##### Shock of the Year
+
 1. [Nano Lopez](@/w/nano-lopez.md) joins [Nietykalni](@/tt/nietykalni.md) - 28 votes
 2. [Sigma Boy xD](@/w/sigma-boy.md) is the son of [Łukasz Okoński](@/w/lukasz-okonski.md) - 14 votes
 3. [Serg Sullivan](@/w/serg-sullivan.md) knocks out [Miyagi Shida](@/w/miyagi-shida.md) by jumping from a ladder - 10 votes
@@ -346,10 +353,50 @@ The third edition of the PTW Awards was [announced][nagrody-2025] on Christmas D
 6. [Łukasz Okoński](@/w/lukasz-okonski.md) picks up [Arkadiusz Pawłowski](@/w/pan-pawlowski.md) - 3 votes
 
 ##### Speaker of the Year
+
 1. [Arkadiusz Pawłowski](@/w/pan-pawlowski.md) - 57 votes
 2. ["The Voice" Daniel Razor](@/w/daniel-razor.md) - 16 votes
 3. [Dawid "Puncher" Seńko](@/w/puncher.md) / [Vincent Caravaggio](@/w/vincent-caravaggio.md) - 9 votes (tie)
 4. [Alex Brave](@/w/alex-brave.md) - 6 votes
+
+### PTW Awards 2026
+
+The fourth edition of the PTW Awards was [announced][nagrody-2026] on 30.12.2026.
+
+#### Categories awarded
+
+- Wrestler Roku (_Wrestler of the Year_)
+- Debiutant Roku (_Newcomer of the Year_)
+- Tag Team Roku (_Tag Team of the Year_)
+
+#### Voting results
+
+##### Wrestler of the Year
+
+1. TBA
+2. TBA
+3. TBA
+4. TBA
+5. TBA
+6. TBA
+
+##### Newcomer of the Year
+
+1. TBA
+2. TBA
+3. TBA
+4. TBA
+5. TBA
+6. TBA
+
+##### Tag Team of the Year
+
+1. TBA
+2. TBA
+3. TBA
+4. TBA
+5. TBA
+6. TBA
 
 ## References
 * [Video: Okoński hands Caravaggio his award at Nowe Porządki](https://www.youtube.com/watch?v=JXaHVjd4WNQ&t=3470) (requires paid subscription)
@@ -358,3 +405,4 @@ The third edition of the PTW Awards was [announced][nagrody-2025] on Christmas D
 
 [10-categories]: https://www.facebook.com/photo/?fbid=629516462734333&set=a.136592408693410
 [nagrody-2025]: https://www.facebook.com/PrimeTimeWrestlingPL/posts/pfbid0J34GtYs1zUAevsuNUqZdftAXKrYMjfcLaEVku5Bwc3zjx7S6Vy9yHd3oiMCmz6mbl
+[nagrody-2026]: https://www.facebook.com/PrimeTimeWrestlingPL/posts/pfbid02PVY7nuBw4yjLsAzAPdYTVkMvMqnvchbBMzfxm8NuapYmQcjB8V5AK7hmW1nmDi2gl
