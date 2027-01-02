@@ -17,9 +17,15 @@ highlight = "WWE Weekend"
 
 ## Build-up
 
-* TBD
+* THe first match was announced on 1.01.2027, pitting [Pierre](@/w/pierre.md) against his former Lucky 8 mentor, [Fabian](@/w/fabian.md).
 
-{{ skip_card() }}
+## Predicted card
+
+{% card(predicted=true) %}
+- - '[Fabian](@/w/fabian.md)'
+  - '[Pierre](@/w/pierre.md)'
+  - nc: upcoming
+{% end %}
 
 ### Highlights
 

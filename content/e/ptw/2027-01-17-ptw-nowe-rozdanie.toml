@@ -18,3 +18,8 @@ caption = """\
     Q♠️&nbsp;Martusia.
     """
 source = "Official PTW Facebook"
+
+[02]
+path = "fabian-vs-pierre.webp"
+caption = "Image announcing [Fabian](@/w/fabian.md) vs [Pierre](@/w/pierre.md)."
+source = "Official PTW Facebook"
