@@ -15,3 +15,8 @@ caption = """\
     [Johnny Blade](@/w/johnny-blade.md)
     """
 source = "Official PpW Facebook"
+
+[03]
+path = "zarost-vs-lysina.webp"
+caption = "Image announcing [Mister Z](@/w/mister-z.md) vs [Olgierd](@/w/olgierd.md)."
+source = "Official PpW Facebook"
